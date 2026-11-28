@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:40:00.448340+00:00",
+  "generated_at": "2026-11-28T22:55:26.112103+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -1041,6 +1041,22 @@
     }
   ],
   "near_misses": [
+    {
+      "key": "https://www.kip.net/berlin/mieten/wohnungen/1::3|101|2190|10179",
+      "title": "Exklusive 3-Zimmer Berlin Mitte zentral mit Loggia",
+      "rooms": 3,
+      "size_qm": 101,
+      "rent": 2190,
+      "price_per_sqm": 21.7,
+      "district": "Mitte",
+      "plz": "10179",
+      "street": null,
+      "url": "https://www.kip.net/berlin/mieten/wohnungen/1",
+      "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
+      "source_name": "kip.net",
+      "found_at": "2026-11-28T22:54:45.676331+00:00",
+      "miss_reason": "miete"
+    },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::3|87|1830|10555",
       "title": "Moderne Wohnung mit eigenem Garten - im beliebten Hansaviertel zwischen Spree und Tiergarten",

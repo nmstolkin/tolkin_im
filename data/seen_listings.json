@@ -303,7 +303,8 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|59|850|12557",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|61|742|13507",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|47|1049|12489",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|35|750|13347"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::1|35|750|13347",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::3|127|2050|12557"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|66|500|12163",
@@ -605,7 +606,8 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|13|500|12459",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::5|205|3000|10965",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|56|1050|12527",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|65|1665|13187"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|65|1665|13187",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|164|2950|13156"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -1482,7 +1484,10 @@
     "https://www.kfh-hv.de/mieten/wohnen/::3|58.0||",
     "https://www.kfh-hv.de/mieten/wohnen/::3|69.2||",
     "https://www.kfh-hv.de/mieten/wohnen/::4|62.5||",
-    "https://www.kfh-hv.de/mieten/wohnen/::2.5|89.4||bahrenfeld"
+    "https://www.kfh-hv.de/mieten/wohnen/::2.5|89.4||bahrenfeld",
+    "https://www.kfh-hv.de/mieten/wohnen/::3|71.3||laatzen",
+    "https://www.kfh-hv.de/mieten/wohnen/::2|52.2||laatzen",
+    "https://www.kfh-hv.de/mieten/wohnen/::2|52.5||laatzen"
   ],
   "https://www.goodlifeimmobilien.de/wohnungsangebote": [],
   "https://www.ivd24immobilien.de/search-photon/?osm_id=62422&osm_key=place&osm_value=city&osm_postcode=&osm_lat=52.5170365&osm_long=13.3888599&nutzungsart_id=&vermarktungsart_id=10000000010&64c7e73484b8c=Berlin&search_term=Berlin&objektart_id=2&anzahl_zimmer=&preis_bis=&groesse_ab=&radius=0": [],
@@ -1750,7 +1755,11 @@
     "https://www.degewo.de/immosuche::2|63.1||schöneberg",
     "https://www.degewo.de/immosuche::2|56.4||lankwitz",
     "https://www.degewo.de/immosuche::1|43.6||altglienicke",
-    "https://www.degewo.de/immosuche::1|42.7||friedrichshagen"
+    "https://www.degewo.de/immosuche::1|42.7||friedrichshagen",
+    "https://www.degewo.de/immosuche::1|47.0||joachim-ringelnatz-siedlung",
+    "https://www.degewo.de/immosuche::1|42.4||friedrichshagen",
+    "https://www.degewo.de/immosuche::2|58.7||marzahn nord-west",
+    "https://www.degewo.de/immosuche::2|75.6||mariengrün"
   ],
   "https://www.buwog-immobilientreuhand.de/immobilien?&property_search%5Bresult_count_only%5D=true&property_search%5Bmarketing_type%5D=rent&property_search%5Bproperty_type%5D=flat&property_search%5Bminimum_total_size%5D=0&property_search%5Bmaximum_total_size%5D=241&property_search%5Bminimum_rent_price%5D=0&property_search%5Bmaximum_rent_price%5D=4165&property_search%5Bzip_code%5D=12527,12555": [],
   "https://stadtundland.de/mieten/": [
@@ -1841,7 +1850,8 @@
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|||12629",
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::2|||13125",
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|||13591",
-    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|||13409"
+    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|||13409",
+    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|82|874|13127"
   ],
   "https://imw-wus.de/": [
     "https://imw-wus.de/::4|121|2900|10707",
@@ -2007,7 +2017,9 @@
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::1|27.2||13055",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::1|23.8||13055",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::1|37.8||13189",
-    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|60.2||13599"
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|60.2||13599",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|61.2||13599",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|75.1||13599"
   ],
   "https://www.wegner-immoconsult.de/vermietung": [],
   "https://ar-immobilien.de/immobilienangebote.html": [],
@@ -2107,7 +2119,8 @@
     "https://www.gesobau.de/mieten/wohnungssuche/::1|33.5||13437",
     "https://www.gesobau.de/mieten/wohnungssuche/::1|28.6||13437",
     "https://www.gesobau.de/mieten/wohnungssuche/::1|26.8||13437",
-    "https://www.gesobau.de/mieten/wohnungssuche/::1|59.7||10709"
+    "https://www.gesobau.de/mieten/wohnungssuche/::1|59.7||10709",
+    "https://www.gesobau.de/mieten/wohnungssuche/::3|104.4||13156"
   ],
   "https://immonexxt.com/de/mietangebote-wohnen": [
     "https://immonexxt.com/de/mietangebote-wohnen::3|75.5|949|berlin",
@@ -2228,7 +2241,11 @@
     "https://immonexxt.com/de/mietangebote-wohnen::2.5|73.4|999|",
     "https://immonexxt.com/de/mietangebote-wohnen::2.5|73.4|999|berlin",
     "https://immonexxt.com/de/mietangebote-wohnen::1.5|55.3|749|berlin",
-    "https://immonexxt.com/de/mietangebote-wohnen::2|62.9|581.2|berlin karow"
+    "https://immonexxt.com/de/mietangebote-wohnen::2|62.9|581.2|berlin karow",
+    "https://immonexxt.com/de/mietangebote-wohnen::1|45.3|569|berlin",
+    "https://immonexxt.com/de/mietangebote-wohnen::1|36.9|589|berlin",
+    "https://immonexxt.com/de/mietangebote-wohnen::4|78.4|1129|berlin",
+    "https://immonexxt.com/de/mietangebote-wohnen::2|60.0|819|berlin"
   ],
   "http://www.esta-haus.de/index.php?option=com_estateagent&act=cat&task=showCE&id=1": [
     "http://www.esta-haus.de/index.php?option=com_estateagent&act=cat&task=showCE&id=1::3||405|letter",
@@ -2241,7 +2258,8 @@
     "https://www.kurtzke-immobilien.de/objektstatus/miete/::https://www.kurtzke-immobilien.de/immobilien/ladenraeume-direkt-am-hamburger-platz-nahe-brotfabrik-spitze-prenzlauer-berg-provisionsfrei-2/",
     "https://www.kurtzke-immobilien.de/objektstatus/miete/::https://www.kurtzke-immobilien.de/immobilien/ihr-eigenes-buero-im-officecenter-wig23-inkl-modernem-konferenzraum-loungebereich-und-kueche-nahe-hamburger-platz-provisionsfrei/",
     "https://www.kurtzke-immobilien.de/objektstatus/miete/::https://www.kurtzke-immobilien.de/immobilien/buero-praxisflaeche-nahe-hamburger-platz-frisch-renoviert-provisionsfrei/",
-    "https://www.kurtzke-immobilien.de/objektstatus/miete/::https://www.kurtzke-immobilien.de/immobilien/ecklage-ladenraeume-in-beliebter-kiezlage-von-lichtenberg-provisionsfrei/"
+    "https://www.kurtzke-immobilien.de/objektstatus/miete/::https://www.kurtzke-immobilien.de/immobilien/ecklage-ladenraeume-in-beliebter-kiezlage-von-lichtenberg-provisionsfrei/",
+    "https://www.kurtzke-immobilien.de/objektstatus/miete/::https://www.kurtzke-immobilien.de/immobilien/helles-ladenlokal-mit-bodentiefen-fenstern-ca-69-m%c2%b2-nahe-ostkreuz-in-friedrichshain/"
   ],
   "https://artvivendi-immobilien.de/aktuele-angebote.html": [],
   "https://www.werz-werz.de/werzimmobilien/": [
@@ -2551,7 +2569,9 @@
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20600-58.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-26276-32.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10564-47.html",
-    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10482-39.html"
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10482-39.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-13487-40.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-31120-19.html"
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/58427637": [
     "https://portal.immobilienscout24.de/ergebnisliste/58427637::2|106|1500|hermsdorf"
@@ -2739,7 +2759,13 @@
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::5|204.6||10965",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|59.2||12557",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1.5|30||10997",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1.5|46.4||10627"
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1.5|46.4||10627",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|50|1250|14052",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|84|750|13347",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1|35|550|13347",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1|42||13587",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|56|1050|12527",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|59.2|850|12557"
   ],
   "https://www.flatbee.de/wohnung-mieten-berlin": [
     "https://www.flatbee.de/wohnung-mieten-berlin::2||552|10967",
@@ -2865,7 +2891,11 @@
     "https://www.flatbee.de/wohnung-mieten-berlin::3|60|590|nordrhein - westfalen",
     "https://www.flatbee.de/wohnung-mieten-berlin::3|77|1206|10247",
     "https://www.flatbee.de/wohnung-mieten-berlin::2.5|75|1700|hamburg - steinwerder",
-    "https://www.flatbee.de/wohnung-mieten-berlin::||950|10829"
+    "https://www.flatbee.de/wohnung-mieten-berlin::||950|10829",
+    "https://www.flatbee.de/wohnung-mieten-berlin::5|138|3310|10117",
+    "https://www.flatbee.de/wohnung-mieten-berlin::2|48|750|münchen - neuhausen - nymphenburg",
+    "https://www.flatbee.de/wohnung-mieten-berlin::4|90|2340|10117",
+    "https://www.flatbee.de/wohnung-mieten-berlin::3||407|12681"
   ],
   "https://www.wohnungssuche-berlin.net/provisionsfrei.html": [
     "https://www.wohnungssuche-berlin.net/provisionsfrei.html::3|70||12555",
@@ -3017,7 +3047,9 @@
     "https://www.adler-group.com/suche/wohnung::3|76.6||13359",
     "https://www.adler-group.com/suche/wohnung::1|33.3||13349",
     "https://www.adler-group.com/suche/wohnung::3|63.9||13587",
-    "https://www.adler-group.com/suche/wohnung::1|41.2||13587"
+    "https://www.adler-group.com/suche/wohnung::1|41.2||13587",
+    "https://www.adler-group.com/suche/wohnung::2|61.7||10551",
+    "https://www.adler-group.com/suche/wohnung::2|66.2||10559"
   ],
   "https://www.berlinhaus.com/mietangebote/": [
     "https://www.berlinhaus.com/mietangebote/::2|56.2|729.6|40227",
@@ -3609,7 +3641,8 @@
     "https://www.von-poll.com/de/wohnung-mieten/berlin::https://www.von-poll.com/de/expose/potsdam/moderne-2-zimmer-wohnung-mit-balkon-in-werder-havel-107001572119",
     "https://www.von-poll.com/de/wohnung-mieten/berlin::https://www.von-poll.com/de/expose/berlin-treptow-koepenick/moderne-3-zimmer-etagenwohnung-mit-hochwertiger-ausstattung-und-balkon-78001561057",
     "https://www.von-poll.com/de/wohnung-mieten/berlin::https://www.von-poll.com/de/expose/berlin-city-west/tradition-pur-luxurios-kernsaniert-zum-erstbezug-nur-wenige-schritte-vom-kurfurstendamm-entfernt-158001573487",
-    "https://www.von-poll.com/de/wohnung-mieten/berlin::https://www.von-poll.com/de/expose/berlin-treptow-koepenick/altbaucharme-neu-erleben-erstbezug-nach-sanierung-4-zimmer-mietwohnung-mit-2-balkonen-terrasse-78001448445"
+    "https://www.von-poll.com/de/wohnung-mieten/berlin::https://www.von-poll.com/de/expose/berlin-treptow-koepenick/altbaucharme-neu-erleben-erstbezug-nach-sanierung-4-zimmer-mietwohnung-mit-2-balkonen-terrasse-78001448445",
+    "https://www.von-poll.com/de/wohnung-mieten/berlin::https://www.von-poll.com/de/expose/berlin-prenzlauer-berg/sofort-bezugsfrei-helle-3-zimmer-wohnung-mit-2-balkonen-aufzug-und-moderner-ausstattung-in-pankow-451001221637"
   ],
   "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien": [
     "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien::4|135||10707",
@@ -3819,7 +3852,8 @@
     "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::2|60|1200|10585",
     "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::2|60|1150|10585",
     "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::3|149|2980|10117",
-    "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::3|87|1830|10555"
+    "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::3|87|1830|10555",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::3|90|2340|10117"
   ],
   "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten": [
     "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten::2|63|1398|10439",
@@ -3891,6 +3925,7 @@
     "http://www.mika-immobilien.de/vermietung-wohnung/::2|90.4|936|mitte",
     "http://www.mika-immobilien.de/vermietung-wohnung/::1|53.5|669|mitte",
     "http://www.mika-immobilien.de/vermietung-wohnung/::2|90.4|936|mitte (ortsteil)",
-    "http://www.mika-immobilien.de/vermietung-wohnung/::1|53.5|669|mitte (ortsteil)"
+    "http://www.mika-immobilien.de/vermietung-wohnung/::1|53.5|669|mitte (ortsteil)",
+    "http://www.mika-immobilien.de/vermietung-wohnung/::1|35|750|westend"
   ]
 }

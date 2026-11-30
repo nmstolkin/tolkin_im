@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:27:13.489411+00:00",
+  "generated_at": "2026-11-30T20:51:55.203105+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -153,8 +153,7 @@
       "source_name": "livinginberlin.de",
       "found_at": "2026-11-23T11:12:39.933193+00:00",
       "frei_ab": "sofort",
-      "still_listed": false,
-      "gone_since": "2026-11-30T10:08:56.991586+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.livinginberlin.de/angebote/mieten::3|103.4|1810|mitte",
@@ -170,8 +169,7 @@
       "site_url": "https://www.livinginberlin.de/angebote/mieten",
       "source_name": "livinginberlin.de",
       "found_at": "2026-11-23T11:12:39.932982+00:00",
-      "still_listed": false,
-      "gone_since": "2026-11-30T10:08:56.991586+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.livinginberlin.de/angebote/mieten::3|100.5|1513|mitte",
@@ -187,8 +185,7 @@
       "site_url": "https://www.livinginberlin.de/angebote/mieten",
       "source_name": "livinginberlin.de",
       "found_at": "2026-11-23T11:12:39.932875+00:00",
-      "still_listed": false,
-      "gone_since": "2026-11-30T10:08:56.991586+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|82|1990|10707",
@@ -207,7 +204,8 @@
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::3|82|1990|10707"
       ],
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-11-30T20:51:55.202855+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|114|2069|10405",
@@ -226,8 +224,7 @@
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::4|114|2069|10405"
       ],
-      "still_listed": false,
-      "gone_since": "2026-11-28T09:20:28.772471+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.tela-immobilien.de/angebote-mietimmobilien::4|135|1831.0|",
@@ -520,8 +517,7 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-07T18:52:40.744055+00:00",
-      "still_listed": false,
-      "gone_since": "2026-11-30T10:08:56.991586+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::4|178||mitte",
@@ -537,8 +533,7 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-07T18:52:40.744015+00:00",
-      "still_listed": false,
-      "gone_since": "2026-11-30T10:08:56.991586+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::3|160||mitte",
@@ -571,8 +566,7 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-07T18:52:40.743943+00:00",
-      "still_listed": false,
-      "gone_since": "2026-11-30T10:08:56.991586+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::3|154||mitte",
@@ -588,8 +582,7 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-07T18:52:40.743894+00:00",
-      "still_listed": false,
-      "gone_since": "2026-11-30T10:08:56.991586+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::3|205||mitte",
@@ -605,8 +598,7 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-07T18:52:40.743847+00:00",
-      "still_listed": false,
-      "gone_since": "2026-11-30T10:08:56.991586+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.caseaberlino.com/immobilien-vermarktungsart/miete/::3|125||mitte",
@@ -1051,6 +1043,40 @@
   ],
   "near_misses": [
     {
+      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::3|90|2340|10117",
+      "title": "NEU Tolle 3 Zimmer Wohnung mit ca. 90m², EBK und sonnigem Südbalkon in Berlin-Mitte!",
+      "rooms": 3,
+      "size_qm": 90,
+      "rent": 2340,
+      "price_per_sqm": 26.0,
+      "district": "Berlin",
+      "plz": "10117",
+      "street": null,
+      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten",
+      "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten",
+      "source_name": "immobilie1.de",
+      "found_at": "2026-11-30T20:51:37.709262+00:00",
+      "miss_reason": "miete",
+      "still_listed": true
+    },
+    {
+      "key": "https://www.flatbee.de/wohnung-mieten-berlin::4|90|2340|10117",
+      "title": "Wunderschöne 4 Zimmer Wohnung in Berlin-Mitte",
+      "rooms": 4,
+      "size_qm": 90,
+      "rent": 2340,
+      "price_per_sqm": 26.0,
+      "district": "Berlin",
+      "plz": "10117",
+      "street": null,
+      "url": "https://www.flatbee.de/wohnung-mieten-berlin",
+      "site_url": "https://www.flatbee.de/wohnung-mieten-berlin",
+      "source_name": "flatbee.de",
+      "found_at": "2026-11-30T20:45:28.204965+00:00",
+      "miss_reason": "miete",
+      "still_listed": true
+    },
+    {
       "key": "https://www.flatbee.de/wohnung-mieten-berlin::3|82|2150|10117",
       "title": "Großer Sonnen-Balkon! Gut geschnittene...",
       "rooms": 3,
@@ -1101,8 +1127,7 @@
       "source_name": "immobilie1.de",
       "found_at": "2026-11-26T09:58:30.833309+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-11-30T10:08:56.991704+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::3|83||moabit",
@@ -1121,8 +1146,7 @@
       "rent_warm": 2132,
       "rent_kalt_geschaetzt": 1883,
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-11-30T10:08:56.991704+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.flatbee.de/wohnung-mieten-berlin::3|83|2150|10117",
@@ -1860,8 +1884,7 @@
       "source_name": "kip.net",
       "found_at": "2026-11-09T23:49:44.323329+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-11-22T18:37:01.198247+00:00"
+      "still_listed": true
     },
     {
       "key": "https://fineandmine.de/immobilien/::https://fineandmine.de/immobilien/wohnung-eigentumswohnung-etagenwohnung-in-berlin-kaufen-fam-108418/",
@@ -2055,7 +2078,8 @@
       "source_name": "kip.net",
       "found_at": "2026-10-28T15:52:32.407074+00:00",
       "miss_reason": "groesse",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-11-30T20:51:55.203003+00:00"
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::4|86||prenzlauer berg",
@@ -2077,8 +2101,8 @@
   ],
   "time_online": {
     "livinginberlin.de": {
-      "median_hours": 103.2,
-      "samples": 6
+      "median_hours": 39.4,
+      "samples": 3
     },
     "kip.net": {
       "median_hours": 505.8,
@@ -2101,8 +2125,8 @@
       "samples": 5
     },
     "engelvoelkers.com": {
-      "median_hours": 543.3,
-      "samples": 14
+      "median_hours": 473.4,
+      "samples": 9
     },
     "caseaberlino.com": {
       "median_hours": 45.3,

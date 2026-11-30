@@ -302,7 +302,8 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|60|900|13053",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|59|850|12557",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|61|742|13507",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|47|1049|12489"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::2|47|1049|12489",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::1|35|750|13347"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|66|500|12163",
@@ -603,7 +604,8 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|25|750|10315",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|13|500|12459",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::5|205|3000|10965",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|56|1050|12527"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|56|1050|12527",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|65|1665|13187"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -659,16 +661,6 @@
     "https://www.core-berlin.de/vermietung::2|78.5||10115"
   ],
   "https://inberlinwohnen.de/wohnungsfinder/": [
-    "https://inberlinwohnen.de/wohnungsfinder/::3|70.0|462.6|13053",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|47.9|380.9|13059",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|32.4|334.0|13439",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|51.7|853.5|13599",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|38.4|422.3|10249",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|51.4|424.3|10115",
-    "https://inberlinwohnen.de/wohnungsfinder/::4|102.0|1503.8|12524",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|68.2|819.4|13053",
-    "https://inberlinwohnen.de/wohnungsfinder/::3|82.1|620.7|12305",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|39.6|722.5|10969",
     "https://inberlinwohnen.de/wohnungsfinder/::3|76.4|1241.5|12439",
     "https://inberlinwohnen.de/wohnungsfinder/::3|74.8|513.8|10367",
     "https://inberlinwohnen.de/wohnungsfinder/::3|68.2|600.3|13355",
@@ -1058,7 +1050,17 @@
     "https://inberlinwohnen.de/wohnungsfinder/::2|55.7|575.2|12587",
     "https://inberlinwohnen.de/wohnungsfinder/::2|49.6|394.5|13125",
     "https://inberlinwohnen.de/wohnungsfinder/::1|45|675|13055",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|59|885|13055"
+    "https://inberlinwohnen.de/wohnungsfinder/::2|59|885|13055",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|61.0|518.3|12347",
+    "https://inberlinwohnen.de/wohnungsfinder/::2.5|73.8|574.5|13435",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|62.6|627.9|10589",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|61.6|449.1|13627",
+    "https://inberlinwohnen.de/wohnungsfinder/::4|70.3|428.0|12627",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|56.6|401.6|12629",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|58.8|910.6|12439",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|58.9|913.0|12439",
+    "https://inberlinwohnen.de/wohnungsfinder/::1|22.9|380|13437",
+    "https://inberlinwohnen.de/wohnungsfinder/::1|22.0|380|13437"
   ],
   "https://www.wbm.de/wohnungen-berlin/angebote/": [
     "https://www.wbm.de/wohnungen-berlin/angebote/::4|99.0||10179",

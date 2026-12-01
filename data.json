@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:51:55.203105+00:00",
+  "generated_at": "2026-12-01T09:02:11.713272+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -598,7 +598,8 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-07T18:52:40.743847+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-01T09:02:11.713014+00:00"
     },
     {
       "key": "https://www.caseaberlino.com/immobilien-vermarktungsart/miete/::3|125||mitte",
@@ -938,7 +939,8 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-10-27T15:28:06.297769+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-01T09:02:11.713014+00:00"
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::6|563||prenzlauer berg",
@@ -1074,7 +1076,8 @@
       "source_name": "flatbee.de",
       "found_at": "2026-11-30T20:45:28.204965+00:00",
       "miss_reason": "miete",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-01T09:02:11.713169+00:00"
     },
     {
       "key": "https://www.flatbee.de/wohnung-mieten-berlin::3|82|2150|10117",
@@ -1232,7 +1235,8 @@
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-23T19:51:38.991470+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-01T09:02:11.713169+00:00"
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|96.3||10179",
@@ -1884,7 +1888,8 @@
       "source_name": "kip.net",
       "found_at": "2026-11-09T23:49:44.323329+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-01T09:02:11.713169+00:00"
     },
     {
       "key": "https://fineandmine.de/immobilien/::https://fineandmine.de/immobilien/wohnung-eigentumswohnung-etagenwohnung-in-berlin-kaufen-fam-108418/",
@@ -2096,7 +2101,8 @@
       "source_name": "engelvoelkers.com",
       "found_at": "2026-10-27T15:28:06.297667+00:00",
       "miss_reason": "groesse",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-01T09:02:11.713169+00:00"
     }
   ],
   "time_online": {
@@ -2125,8 +2131,8 @@
       "samples": 5
     },
     "engelvoelkers.com": {
-      "median_hours": 473.4,
-      "samples": 9
+      "median_hours": 554.0,
+      "samples": 11
     },
     "caseaberlino.com": {
       "median_hours": 45.3,

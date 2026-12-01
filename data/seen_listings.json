@@ -663,14 +663,6 @@
     "https://www.core-berlin.de/vermietung::2|78.5||10115"
   ],
   "https://inberlinwohnen.de/wohnungsfinder/": [
-    "https://inberlinwohnen.de/wohnungsfinder/::3|76.4|1241.5|12439",
-    "https://inberlinwohnen.de/wohnungsfinder/::3|74.8|513.8|10367",
-    "https://inberlinwohnen.de/wohnungsfinder/::3|68.2|600.3|13355",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|30.6|372.7|13435",
-    "https://inberlinwohnen.de/wohnungsfinder/::3|79.8|1116.8|12685",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|66.7|504.8|12305",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|49.8|365.4|13053",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|57.0|741.6|12627",
     "https://inberlinwohnen.de/wohnungsfinder/::1|36|513.6|10249",
     "https://inberlinwohnen.de/wohnungsfinder/::2|52.6|525.8|13589",
     "https://inberlinwohnen.de/wohnungsfinder/::2|52.4|438.2|10319",
@@ -1062,7 +1054,15 @@
     "https://inberlinwohnen.de/wohnungsfinder/::2|58.8|910.6|12439",
     "https://inberlinwohnen.de/wohnungsfinder/::2|58.9|913.0|12439",
     "https://inberlinwohnen.de/wohnungsfinder/::1|22.9|380|13437",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|22.0|380|13437"
+    "https://inberlinwohnen.de/wohnungsfinder/::1|22.0|380|13437",
+    "https://inberlinwohnen.de/wohnungsfinder/::1|32.6|298.6|13051",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|59.0|685.9|10439",
+    "https://inberlinwohnen.de/wohnungsfinder/::1|32.6|272.2|12689",
+    "https://inberlinwohnen.de/wohnungsfinder/::4|111.6|707.7|12689",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|60.6|849.1|12627",
+    "https://inberlinwohnen.de/wohnungsfinder/::4|116.0|1508.7|12629",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|74.3|770.8|12557",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|76|787.5|10249"
   ],
   "https://www.wbm.de/wohnungen-berlin/angebote/": [
     "https://www.wbm.de/wohnungen-berlin/angebote/::4|99.0||10179",
@@ -1759,7 +1759,12 @@
     "https://www.degewo.de/immosuche::1|47.0||joachim-ringelnatz-siedlung",
     "https://www.degewo.de/immosuche::1|42.4||friedrichshagen",
     "https://www.degewo.de/immosuche::2|58.7||marzahn nord-west",
-    "https://www.degewo.de/immosuche::2|75.6||mariengrün"
+    "https://www.degewo.de/immosuche::2|75.6||mariengrün",
+    "https://www.degewo.de/immosuche::2|62.8||spindlersfeld",
+    "https://www.degewo.de/immosuche::2|55.7||friedrichshagen",
+    "https://www.degewo.de/immosuche::2|39.9||kietzer feld",
+    "https://www.degewo.de/immosuche::2|57.2||lankwitz",
+    "https://www.degewo.de/immosuche::2|62.6||charlottenburg"
   ],
   "https://www.buwog-immobilientreuhand.de/immobilien?&property_search%5Bresult_count_only%5D=true&property_search%5Bmarketing_type%5D=rent&property_search%5Bproperty_type%5D=flat&property_search%5Bminimum_total_size%5D=0&property_search%5Bmaximum_total_size%5D=241&property_search%5Bminimum_rent_price%5D=0&property_search%5Bmaximum_rent_price%5D=4165&property_search%5Bzip_code%5D=12527,12555": [],
   "https://stadtundland.de/mieten/": [
@@ -2019,7 +2024,9 @@
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::1|37.8||13189",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|60.2||13599",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|61.2||13599",
-    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|75.1||13599"
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|75.1||13599",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|59.0||10439",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::5|99.6||13599"
   ],
   "https://www.wegner-immoconsult.de/vermietung": [],
   "https://ar-immobilien.de/immobilienangebote.html": [],
@@ -2765,7 +2772,9 @@
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1|35|550|13347",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1|42||13587",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|56|1050|12527",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|59.2|850|12557"
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|59.2|850|12557",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|50||14052",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1|35||13347"
   ],
   "https://www.flatbee.de/wohnung-mieten-berlin": [
     "https://www.flatbee.de/wohnung-mieten-berlin::2||552|10967",
@@ -2895,7 +2904,16 @@
     "https://www.flatbee.de/wohnung-mieten-berlin::5|138|3310|10117",
     "https://www.flatbee.de/wohnung-mieten-berlin::2|48|750|münchen - neuhausen - nymphenburg",
     "https://www.flatbee.de/wohnung-mieten-berlin::4|90|2340|10117",
-    "https://www.flatbee.de/wohnung-mieten-berlin::3||407|12681"
+    "https://www.flatbee.de/wohnung-mieten-berlin::3||407|12681",
+    "https://www.flatbee.de/wohnung-mieten-berlin::2|48|750|neuhausen - nymphenburg",
+    "https://www.flatbee.de/wohnung-mieten-berlin::2.5|75|1700|steinwerder",
+    "https://www.flatbee.de/wohnung-mieten-berlin::2|60|920|st. georg",
+    "https://www.flatbee.de/wohnung-mieten-berlin::2|53|850|ramersdorf - perlach",
+    "https://www.flatbee.de/wohnung-mieten-berlin::2|53|900|neuhausen - nymphenburg",
+    "https://www.flatbee.de/wohnung-mieten-berlin::2|54|550|winterhude",
+    "https://www.flatbee.de/wohnung-mieten-berlin::3|74|750|allach - untermenzing",
+    "https://www.flatbee.de/wohnung-mieten-berlin::4|103|1250|sternschanze",
+    "https://www.flatbee.de/wohnung-mieten-berlin::4|98|1250|au - haidhausen"
   ],
   "https://www.wohnungssuche-berlin.net/provisionsfrei.html": [
     "https://www.wohnungssuche-berlin.net/provisionsfrei.html::3|70||12555",
@@ -3696,7 +3714,8 @@
     "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|60||10585",
     "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|66|1700|10243",
     "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|60|1200|10585",
-    "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|60|1150|10585"
+    "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|60|1150|10585",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::3|149|2980|10117"
   ],
   "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten": [
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::6|203|3427|10589",
@@ -3742,7 +3761,8 @@
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::3|188||10623",
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::3|194||10623",
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::5|211||10711",
-    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::3.5|153||10719"
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::3.5|153||10719",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::2|91||10717"
   ],
   "https://www.immobilie1.de/immobilien/berlin/berlin-schoeneberg/wohnung/mieten": [
     "https://www.immobilie1.de/immobilien/berlin/berlin-schoeneberg/wohnung/mieten::1|43|950|10717",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T05:23:40.344947+00:00",
+  "generated_at": "2026-12-02T16:45:25.366095+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -63,7 +63,8 @@
       "found_at": "2026-11-26T22:37:53.035201+00:00",
       "rent_warm": 1556.6,
       "rent_kalt_geschaetzt": 1312,
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-02T16:45:25.365849+00:00"
     },
     {
       "key": "https://www.livinginberlin.de/angebote/mieten::3|92.5|1527|berlin - mitte",
@@ -1055,10 +1056,28 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-10-26T22:36:26.521291+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-02T16:45:25.365849+00:00"
     }
   ],
   "near_misses": [
+    {
+      "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|85||10115",
+      "title": "Novalisstraße in Berlin-Mitte: 3-Zimmer-Wohnung im 1. OG mit neuem Bad, Einbauküche und Balkon",
+      "rooms": 3,
+      "size_qm": 85,
+      "rent": null,
+      "price_per_sqm": null,
+      "district": "Mitte",
+      "plz": "10115",
+      "street": "Novalisstraße",
+      "url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
+      "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
+      "source_name": "ohne-makler.net",
+      "found_at": "2026-12-02T16:38:56.977946+00:00",
+      "miss_reason": "miete_unklar",
+      "still_listed": true
+    },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::3|90|2340|10117",
       "title": "NEU Tolle 3 Zimmer Wohnung mit ca. 90m², EBK und sonnigem Südbalkon in Berlin-Mitte!",
@@ -1091,8 +1110,7 @@
       "source_name": "flatbee.de",
       "found_at": "2026-11-30T20:45:28.204965+00:00",
       "miss_reason": "miete",
-      "still_listed": false,
-      "gone_since": "2026-12-01T09:02:11.713169+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.flatbee.de/wohnung-mieten-berlin::3|82|2150|10117",
@@ -1232,7 +1250,8 @@
       "source_name": "kip.net",
       "found_at": "2026-11-25T03:07:36.834235+00:00",
       "miss_reason": "groesse",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-02T16:45:25.366011+00:00"
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::5|550||friedrichshain",
@@ -1268,7 +1287,8 @@
       "rent_warm": 2427.77,
       "rent_kalt_geschaetzt": 2139,
       "miss_reason": "miete",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-02T16:45:25.366011+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|78|1972|10439",
@@ -1360,7 +1380,8 @@
       "found_at": "2026-11-18T14:32:43.165434+00:00",
       "frei_ab": "ab sofort",
       "miss_reason": "miete",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-02T16:45:25.366011+00:00"
     },
     {
       "key": "https://www.berlinhaus.com/mietangebote/::3|97.5|1899.3|10629",
@@ -1416,24 +1437,6 @@
       "miss_reason": "groesse",
       "still_listed": false,
       "gone_since": "2026-11-18T17:04:53.395119+00:00"
-    },
-    {
-      "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|101|2190|10179",
-      "title": "Exklusive 3-Zimmer Berlin Mitte zentral mit Loggia",
-      "rooms": 3,
-      "size_qm": 101,
-      "rent": 2190,
-      "price_per_sqm": 21.7,
-      "district": "Mitte",
-      "plz": "10179",
-      "street": null,
-      "url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
-      "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
-      "source_name": "ohne-makler.net",
-      "found_at": "2026-11-17T17:25:14.541249+00:00",
-      "miss_reason": "miete",
-      "still_listed": false,
-      "gone_since": "2026-11-18T14:33:21.135620+00:00"
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|120.7||10179",
@@ -1549,8 +1552,7 @@
       "source_name": "kip.net",
       "found_at": "2026-11-14T20:00:24.268208+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-11-25T18:28:52.003485+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::5|142||10707",
@@ -1698,26 +1700,6 @@
       "rent_kalt_geschaetzt": 1426,
       "miss_reason": "lage_unklar",
       "still_listed": true
-    },
-    {
-      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::3|87||10555",
-      "title": "Tolle Wohnung in modernem Ensemble direkt an der Spree",
-      "rooms": 3,
-      "size_qm": 87,
-      "rent": null,
-      "price_per_sqm": 20.0,
-      "district": null,
-      "plz": "10555",
-      "street": null,
-      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten",
-      "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten",
-      "source_name": "immobilie1.de",
-      "found_at": "2026-11-11T11:13:02.433683+00:00",
-      "rent_warm": 2000,
-      "rent_kalt_geschaetzt": 1739,
-      "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-11-18T14:33:21.135620+00:00"
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::12|718||charlottenburg",
@@ -2063,6 +2045,10 @@
     }
   ],
   "time_online": {
+    "wbm.de": {
+      "median_hours": 298.8,
+      "samples": 6
+    },
     "livinginberlin.de": {
       "median_hours": 39.4,
       "samples": 3
@@ -2072,8 +2058,8 @@
       "samples": 2
     },
     "kip.net": {
-      "median_hours": 270.1,
-      "samples": 5
+      "median_hours": 388.0,
+      "samples": 6
     },
     "habitare-immobilien.de": {
       "median_hours": 499.8,
@@ -2086,10 +2072,6 @@
     "ohne-makler.net": {
       "median_hours": 190.3,
       "samples": 2
-    },
-    "wbm.de": {
-      "median_hours": 335.9,
-      "samples": 5
     },
     "engelvoelkers.com": {
       "median_hours": 513.7,

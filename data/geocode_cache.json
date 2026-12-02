@@ -876,5 +876,9 @@
   },
   "nahe Friedrich-Wilhelm-Platz, 12161, Berlin, Germany": {
     "miss_at": "2026-12-02T05:17:20.939756+00:00"
-  }
+  },
+  "Daumstraße 56, 13599, Berlin, Germany": [
+    52.550831,
+    13.2264388
+  ]
 }

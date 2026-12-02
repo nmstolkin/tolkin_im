@@ -610,7 +610,8 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::5|205|3000|10965",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|56|1050|12527",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|65|1665|13187",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|164|2950|13156"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|164|2950|13156",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|60|536|13357"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -1345,7 +1346,8 @@
     "https://aden-immo.com/immobilien-berlin/wohnung-mieten/::https://aden-immo.com/de/expose/ch-ge-16a/urbanes-wohnen-im-neubau-geraeumiges-1-zimmer-apartment-mit-balkon/",
     "https://aden-immo.com/immobilien-berlin/wohnung-mieten/::https://aden-immo.com/de/expose/ca-ge-01/zentrale-1-zimmer-wohnung-mit-balkon-1300-pauschalmiete/",
     "https://aden-immo.com/immobilien-berlin/wohnung-mieten/::https://aden-immo.com/de/expose/re-ro-01-09/wohnen-am-wasser-moeblierte-3-zimmer-wohnung-mit-wintergarten-parkblick-und-tiefgarage/",
-    "https://aden-immo.com/immobilien-berlin/wohnung-mieten/::https://aden-immo.com/de/expose/de-fo-50/wohnen-im-gruenen-stilvolle-2-zimmer-wohnung-mit-terrasse-garten-1-690-e-all-inclusive/"
+    "https://aden-immo.com/immobilien-berlin/wohnung-mieten/::https://aden-immo.com/de/expose/de-fo-50/wohnen-im-gruenen-stilvolle-2-zimmer-wohnung-mit-terrasse-garten-1-690-e-all-inclusive/",
+    "https://aden-immo.com/immobilien-berlin/wohnung-mieten/::https://aden-immo.com/de/expose/ca-ge-01/city-apartment-mit-balkon-zentral-wohnen-fuer-1-200-e-all-in/"
   ],
   "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/": [
     "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/"
@@ -1490,7 +1492,11 @@
     "https://www.kfh-hv.de/mieten/wohnen/::2.5|89.4||bahrenfeld",
     "https://www.kfh-hv.de/mieten/wohnen/::3|71.3||laatzen",
     "https://www.kfh-hv.de/mieten/wohnen/::2|52.2||laatzen",
-    "https://www.kfh-hv.de/mieten/wohnen/::2|52.5||laatzen"
+    "https://www.kfh-hv.de/mieten/wohnen/::2|52.5||laatzen",
+    "https://www.kfh-hv.de/mieten/wohnen/::2|63.8||",
+    "https://www.kfh-hv.de/mieten/wohnen/::3|71.3||",
+    "https://www.kfh-hv.de/mieten/wohnen/::2|52.2||",
+    "https://www.kfh-hv.de/mieten/wohnen/::2|52.5||"
   ],
   "https://www.goodlifeimmobilien.de/wohnungsangebote": [],
   "https://www.ivd24immobilien.de/search-photon/?osm_id=62422&osm_key=place&osm_value=city&osm_postcode=&osm_lat=52.5170365&osm_long=13.3888599&nutzungsart_id=&vermarktungsart_id=10000000010&64c7e73484b8c=Berlin&search_term=Berlin&objektart_id=2&anzahl_zimmer=&preis_bis=&groesse_ab=&radius=0": [],
@@ -1861,7 +1867,8 @@
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::2|||13125",
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|||13591",
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|||13409",
-    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|82|874|13127"
+    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|82|874|13127",
+    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::1|30|286|10179"
   ],
   "https://imw-wus.de/": [
     "https://imw-wus.de/::4|121|2900|10707",
@@ -2078,7 +2085,8 @@
     "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::4|162.6||",
     "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::2|45||berlin",
     "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::1|24||berlin",
-    "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::2|45||"
+    "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::2|45||",
+    "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::1.5|45|1200|"
   ],
   "https://www.mj-immobilien.de/mietangebote-in-berlin.html": [],
   "https://www.gottschau-immobilien.de/miete.xhtml": [],
@@ -2092,7 +2100,8 @@
     "https://www.hancock-ag.de/wohnungsangebote/::3|86.3|1390|12161",
     "https://www.hancock-ag.de/wohnungsangebote/::3|62.5|395|nennhausen",
     "https://www.hancock-ag.de/wohnungsangebote/::2|62.5|395|nennhausen",
-    "https://www.hancock-ag.de/wohnungsangebote/::2|45|250|friedland"
+    "https://www.hancock-ag.de/wohnungsangebote/::2|45|250|friedland",
+    "https://www.hancock-ag.de/wohnungsangebote/::4|96.6|1200|"
   ],
   "https://www.petruswerk.de/sites/mietobjekte_allgemein_aktuell.php?ort_auswahl=Berlin&such_bezirk=0&objektart=1&wfl_von=&wfl_bis=&anz_zimmer_von=&anz_zimmer_bis=&kaltmiete2=&count=3&page=0": [
     "https://www.petruswerk.de/sites/mietobjekte_allgemein_aktuell.php?ort_auswahl=Berlin&such_bezirk=0&objektart=1&wfl_von=&wfl_bis=&anz_zimmer_von=&anz_zimmer_bis=&kaltmiete2=&count=3&page=0::4|118.3|2949|12051",
@@ -2443,7 +2452,9 @@
     "https://hihc.de/angebote/#/list1::|113.4|2608.2|kreuzberg",
     "https://hihc.de/angebote/#/list1::pflegeimmobilie / betreutes wohnen in dresden – bestandsbetrieb | kurzfristige übernahme möglich",
     "https://hihc.de/angebote/#/list1::pflegeheim (100+ plätze) in bayern – laufender betrieb | betreiberwechsel | kurzfristige übernahme!",
-    "https://hihc.de/angebote/#/list1::pflegeimmobilie in bayern – sondersituation | bestand | betreiberwechsel kurzfristig möglich!"
+    "https://hihc.de/angebote/#/list1::pflegeimmobilie in bayern – sondersituation | bestand | betreiberwechsel kurzfristig möglich!",
+    "https://hihc.de/angebote/#/list1::|507.4|9082.8|charlottenburg",
+    "https://hihc.de/angebote/#/list1::|253.7|4541.4|charlottenburg"
   ],
   "https://tki.berlin/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart=wohnen&typ&ort=berlin&objekt-id#038;vermarktungsart=miete&nutzungsart=wohnen&typ&ort=berlin&objekt-id": [],
   "https://akzent-info.de/angebote_2/": [],
@@ -2594,7 +2605,8 @@
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10564-47.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10482-39.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-13487-40.html",
-    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-31120-19.html"
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-31120-19.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-12341-10.html"
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/58427637": [
     "https://portal.immobilienscout24.de/ergebnisliste/58427637::2|106|1500|hermsdorf"
@@ -3410,7 +3422,8 @@
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::2|54||moabit",
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::3|253||charlottenburg",
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::1|45||charlottenburg",
-    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::6|233||charlottenburg"
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::6|233||charlottenburg",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::6|233|4850|charlottenburg"
   ],
   "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg": [
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::6|563||prenzlauer berg",

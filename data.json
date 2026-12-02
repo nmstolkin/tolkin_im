@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:50:16.707789+00:00",
+  "generated_at": "2026-12-02T05:23:40.344947+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -14,6 +14,22 @@
     ]
   },
   "matches": [
+    {
+      "key": "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::3|100|2000|",
+      "title": "Etagenwohnung 12SB2612-Mommsen",
+      "rooms": 3,
+      "size_qm": 100,
+      "rent": 2000,
+      "price_per_sqm": 20.0,
+      "district": null,
+      "plz": null,
+      "street": "Mommsen",
+      "url": "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html",
+      "site_url": "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html",
+      "source_name": "plaza-immobilien.de",
+      "found_at": "2026-12-02T05:10:25.904917+00:00",
+      "still_listed": true
+    },
     {
       "key": "https://www.adler-group.com/suche/wohnung::3|92.5|1276|10559",
       "title": "Charmante 3-Zimmer-Wohnung in Top-Lage – Ihr neues Zuhause wartet!",
@@ -117,7 +133,8 @@
       "found_at": "2026-11-25T10:57:38.407976+00:00",
       "rent_warm": 2000,
       "rent_kalt_geschaetzt": 1700,
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-02T05:23:40.344693+00:00"
     },
     {
       "key": "https://www.core-berlin.de/vermietung::3|94.5||10439",
@@ -224,7 +241,8 @@
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::4|114|2069|10405"
       ],
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-02T05:23:40.344693+00:00"
     },
     {
       "key": "https://www.tela-immobilien.de/angebote-mietimmobilien::4|135|1831.0|",
@@ -939,8 +957,7 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-10-27T15:28:06.297769+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-01T09:02:11.713014+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::6|563||prenzlauer berg",
@@ -1006,8 +1023,7 @@
       "site_url": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml",
       "source_name": "smartsite2.myonoffice.de",
       "found_at": "2026-10-27T15:24:59.084624+00:00",
-      "still_listed": false,
-      "gone_since": "2026-11-30T10:08:56.991586+00:00"
+      "still_listed": true
     },
     {
       "key": "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::3|94.3|2260|10407",
@@ -1039,8 +1055,7 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-10-26T22:36:26.521291+00:00",
-      "still_listed": false,
-      "gone_since": "2026-11-30T10:08:56.991586+00:00"
+      "still_listed": true
     }
   ],
   "near_misses": [
@@ -1217,8 +1232,7 @@
       "source_name": "kip.net",
       "found_at": "2026-11-25T03:07:36.834235+00:00",
       "miss_reason": "groesse",
-      "still_listed": false,
-      "gone_since": "2026-11-27T17:53:37.878037+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::5|550||friedrichshain",
@@ -1235,8 +1249,7 @@
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-23T19:51:38.991470+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-01T09:02:11.713169+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|96.3||10179",
@@ -1311,8 +1324,7 @@
       "source_name": "smartsite2.myonoffice.de",
       "found_at": "2026-11-22T18:29:41.377440+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": false,
-      "gone_since": "2026-11-30T10:08:56.991704+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|78|2050|10439",
@@ -1365,7 +1377,8 @@
       "source_name": "berlinhaus.com",
       "found_at": "2026-11-18T14:22:43.423160+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-02T05:23:40.344846+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::4|76|1892|10439",
@@ -1421,24 +1434,6 @@
       "miss_reason": "miete",
       "still_listed": false,
       "gone_since": "2026-11-18T14:33:21.135620+00:00"
-    },
-    {
-      "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3.5|75.7||10439",
-      "title": "Barrierefreies Zuhause mit 3,5 Zimmern in Berlin zentral gelegen",
-      "rooms": 3.5,
-      "size_qm": 75.66,
-      "rent": null,
-      "price_per_sqm": null,
-      "district": "Prenzlauer Berg",
-      "plz": "10439",
-      "street": null,
-      "url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
-      "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
-      "source_name": "ohne-makler.net",
-      "found_at": "2026-11-16T17:45:42.551376+00:00",
-      "miss_reason": "groesse",
-      "still_listed": false,
-      "gone_since": "2026-11-17T17:35:12.255677+00:00"
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|120.7||10179",
@@ -1630,8 +1625,7 @@
       "source_name": "smartsite2.myonoffice.de",
       "found_at": "2026-11-14T13:48:39.335278+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-11-30T10:08:56.991704+00:00"
+      "still_listed": true
     },
     {
       "key": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::3|81||10719",
@@ -1648,8 +1642,7 @@
       "source_name": "smartsite2.myonoffice.de",
       "found_at": "2026-11-14T13:48:39.335036+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-11-30T10:08:56.991704+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|76|1892|10439",
@@ -1686,24 +1679,6 @@
       "miss_reason": "miete",
       "still_listed": false,
       "gone_since": "2026-11-18T17:04:53.395119+00:00"
-    },
-    {
-      "key": "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien::4|135|1831|10707",
-      "title": "Besonderer Altbau - Erstbezug in san. AB -Whg. m. Flügeltüren und Parkett! Nahe Olivaer Platz!",
-      "rooms": 4,
-      "size_qm": 135,
-      "rent": 1831,
-      "price_per_sqm": 13.6,
-      "district": null,
-      "plz": "10707",
-      "street": null,
-      "url": "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien",
-      "site_url": "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien",
-      "source_name": "immobilie1.de",
-      "found_at": "2026-11-12T07:05:39.529165+00:00",
-      "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-11-17T17:35:12.255677+00:00"
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::4|135||10707",
@@ -1798,24 +1773,6 @@
       "miss_reason": "lage_unklar",
       "still_listed": false,
       "gone_since": "2026-11-20T16:50:34.580460+00:00"
-    },
-    {
-      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-schoeneberg/wohnung/mieten::4|135|1831|10707",
-      "title": "Besonderer Altbau - Erstbezug in san. AB -Whg. m. Flügeltüren und Parkett! Nahe Olivaer Platz!",
-      "rooms": 4,
-      "size_qm": 135,
-      "rent": 1831,
-      "price_per_sqm": 13.6,
-      "district": null,
-      "plz": "10707",
-      "street": null,
-      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-schoeneberg/wohnung/mieten",
-      "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-schoeneberg/wohnung/mieten",
-      "source_name": "immobilie1.de",
-      "found_at": "2026-11-10T16:45:58.677048+00:00",
-      "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-11-17T17:35:12.255677+00:00"
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::4|135|1831|10707",
@@ -2110,8 +2067,12 @@
       "median_hours": 39.4,
       "samples": 3
     },
+    "plaza-immobilien.de": {
+      "median_hours": 199.1,
+      "samples": 2
+    },
     "kip.net": {
-      "median_hours": 505.8,
+      "median_hours": 270.1,
       "samples": 5
     },
     "habitare-immobilien.de": {
@@ -2131,15 +2092,11 @@
       "samples": 5
     },
     "engelvoelkers.com": {
-      "median_hours": 554.0,
-      "samples": 11
+      "median_hours": 513.7,
+      "samples": 10
     },
     "caseaberlino.com": {
       "median_hours": 45.3,
-      "samples": 2
-    },
-    "smartsite2.myonoffice.de": {
-      "median_hours": 561.6,
       "samples": 2
     }
   }

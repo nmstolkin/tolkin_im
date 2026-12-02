@@ -823,5 +823,58 @@
   "Mittenwalder Straße 10, 12629, Berlin, Germany": [
     52.545892,
     13.5974391
-  ]
+  ],
+  "Tempelhofer Ufer 10, 10963, Berlin, Germany": [
+    52.497339,
+    13.3856884
+  ],
+  "Hagenstraße 33a, Berlin, Germany": [
+    52.5169675,
+    13.4999197
+  ],
+  "Hagenstraße 33b, Berlin, Germany": [
+    52.514693,
+    13.4998489
+  ],
+  "Hagenstraße 33c, Berlin, Germany": [
+    52.4814007,
+    13.2684881
+  ],
+  "Hagenstraße 33d, Berlin, Germany": [
+    52.6129409,
+    13.4771764
+  ],
+  "Hagenstraße 33, Berlin, Germany": [
+    52.4801373,
+    13.2706115
+  ],
+  "Stubenrauchstraße 15, 12161, Berlin, Germany": [
+    52.4708964,
+    13.3244865
+  ],
+  "Turnerstr. 11a, Berlin, Germany": {
+    "miss_at": "2026-12-02T05:08:38.913942+00:00"
+  },
+  "Turnerstr. 11b, Berlin, Germany": {
+    "miss_at": "2026-12-02T05:08:40.348933+00:00"
+  },
+  "Turner Str. 11c, Berlin, Germany": {
+    "miss_at": "2026-12-02T05:08:42.051572+00:00"
+  },
+  "Yorkstraße 38a, Berlin, Germany": {
+    "miss_at": "2026-12-02T05:10:19.458417+00:00"
+  },
+  "Adlershof, 12555, Berlin, Germany": [
+    52.4378932,
+    13.5475496
+  ],
+  "nahe Ludwigkirch- und Fasanenplatz, 10719, Berlin, Germany": {
+    "miss_at": "2026-12-02T05:17:18.116153+00:00"
+  },
+  "nahe Knausplatz+S Feuerbachstraße, 12157, Berlin, Germany": {
+    "miss_at": "2026-12-02T05:17:19.675158+00:00"
+  },
+  "nahe Friedrich-Wilhelm-Platz, 12161, Berlin, Germany": {
+    "miss_at": "2026-12-02T05:17:20.939756+00:00"
+  }
 }

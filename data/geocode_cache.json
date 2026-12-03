@@ -880,5 +880,17 @@
   "Daumstraße 56, 13599, Berlin, Germany": [
     52.550831,
     13.2264388
+  ],
+  "Daumstr. 56, 13599, Berlin, Germany": [
+    52.550831,
+    13.2264388
+  ],
+  "Klara-Weyl-Straße 11, 10365, Berlin, Germany": [
+    52.519306,
+    13.507052
+  ],
+  "Zillestraße, Berlin, Germany": [
+    52.5135714,
+    13.3100178
   ]
 }

@@ -624,7 +624,8 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|42|550|13587",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|51|1200|12557",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::6|204|2550|10318",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::5|201|5200|10719"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::5|201|5200|10719",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|60|1315|13156"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -1522,7 +1523,8 @@
     "https://www.kfh-hv.de/mieten/wohnen/::3|71.3||",
     "https://www.kfh-hv.de/mieten/wohnen/::2|52.2||",
     "https://www.kfh-hv.de/mieten/wohnen/::2|52.5||",
-    "https://www.kfh-hv.de/mieten/wohnen/::3|71.1||"
+    "https://www.kfh-hv.de/mieten/wohnen/::3|71.1||",
+    "https://www.kfh-hv.de/mieten/wohnen/::2|79.7||"
   ],
   "https://www.goodlifeimmobilien.de/wohnungsangebote": [],
   "https://www.ivd24immobilien.de/search-photon/?osm_id=62422&osm_key=place&osm_value=city&osm_postcode=&osm_lat=52.5170365&osm_long=13.3888599&nutzungsart_id=&vermarktungsart_id=10000000010&64c7e73484b8c=Berlin&search_term=Berlin&objektart_id=2&anzahl_zimmer=&preis_bis=&groesse_ab=&radius=0": [],
@@ -1806,7 +1808,8 @@
     "https://www.degewo.de/immosuche::1|32.5||marzahn nord-west",
     "https://www.degewo.de/immosuche::2|36.0||oberschöneweide",
     "https://www.degewo.de/immosuche::1|32.6||marzahn nord-west",
-    "https://www.degewo.de/immosuche::1|34.4||schmargendorf"
+    "https://www.degewo.de/immosuche::1|34.4||schmargendorf",
+    "https://www.degewo.de/immosuche::1|34.0||marzahn"
   ],
   "https://www.buwog-immobilientreuhand.de/immobilien?&property_search%5Bresult_count_only%5D=true&property_search%5Bmarketing_type%5D=rent&property_search%5Bproperty_type%5D=flat&property_search%5Bminimum_total_size%5D=0&property_search%5Bmaximum_total_size%5D=241&property_search%5Bminimum_rent_price%5D=0&property_search%5Bmaximum_rent_price%5D=4165&property_search%5Bzip_code%5D=12527,12555": [],
   "https://stadtundland.de/mieten/": [

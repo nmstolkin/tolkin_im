@@ -908,5 +908,40 @@
   "Münchener Str. 37, Berlin, Germany": [
     52.3845208,
     13.4153675
+  ],
+  "Eylauer Str. 15 a, 10965, Berlin, Germany": [
+    52.485601,
+    13.375513
+  ],
+  "Am Vierling 3, 14163, Berlin, Germany": [
+    52.4451222,
+    13.2414891
+  ],
+  "Teichmummelring 63, 12527, Berlin, Germany": [
+    52.4246582,
+    13.5781213
+  ],
+  "Am Amtsgraben 32, 12559, Berlin, Germany": [
+    52.4424186,
+    13.5846702
+  ],
+  "Christine-Hardt-Straße 13, Berlin, Germany": {
+    "miss_at": "2026-12-04T08:28:51.052949+00:00"
+  },
+  "Sigmund-Bergmann-Str. 2, 13587, Berlin, Germany": [
+    52.558542,
+    13.2171696
+  ],
+  "Münchener Str. 37, 13465, Berlin, Germany": [
+    52.6354682,
+    13.2732254
+  ],
+  "Frankfurter Allee 218, 10365, Berlin, Germany": [
+    52.511139,
+    13.4957013
+  ],
+  "Bürgipfad 34, 12209, Berlin, Germany": [
+    52.4075292,
+    13.3310186
   ]
 }

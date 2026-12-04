@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:02:29.043179+00:00",
+  "generated_at": "2026-12-04T08:52:28.758107+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -14,6 +14,42 @@
     ]
   },
   "matches": [
+    {
+      "key": "https://inberlinwohnen.de/wohnungsfinder/::4|120.8|2072.6|10179",
+      "title": "Köpenicker Straße 109, 10179 Mitte",
+      "rooms": 4,
+      "size_qm": 120.85,
+      "rent": 2072.58,
+      "price_per_sqm": 17.2,
+      "district": "Mitte",
+      "plz": "10179",
+      "street": "Köpenicker Straße 109",
+      "url": "https://inberlinwohnen.de/wohnungsfinder/",
+      "site_url": "https://inberlinwohnen.de/wohnungsfinder/",
+      "source_name": "inberlinwohnen.de",
+      "found_at": "2026-12-04T08:28:21.678664+00:00",
+      "rent_warm": 2580.15,
+      "frei_ab": "04.12.2026",
+      "still_listed": true
+    },
+    {
+      "key": "https://inberlinwohnen.de/wohnungsfinder/::4|105.2|1998.8|10179",
+      "title": "Köpenicker Straße 111, 10179 Mitte",
+      "rooms": 4,
+      "size_qm": 105.2,
+      "rent": 1998.8,
+      "price_per_sqm": 19.0,
+      "district": "Mitte",
+      "plz": "10179",
+      "street": "Köpenicker Straße 111",
+      "url": "https://inberlinwohnen.de/wohnungsfinder/",
+      "site_url": "https://inberlinwohnen.de/wohnungsfinder/",
+      "source_name": "inberlinwohnen.de",
+      "found_at": "2026-12-04T08:28:21.678581+00:00",
+      "rent_warm": 2440.64,
+      "frei_ab": "04.12.2026",
+      "still_listed": true
+    },
     {
       "key": "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::3|100|2000|",
       "title": "Etagenwohnung 12SB2612-Mommsen",
@@ -153,7 +189,8 @@
       "rent_warm": 1663.28,
       "rent_kalt_geschaetzt": 1380,
       "frei_ab": "1. Januar 2027",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-04T08:52:28.757857+00:00"
     },
     {
       "key": "https://www.livinginberlin.de/angebote/mieten::3|92.5|1527|mitte",
@@ -259,7 +296,8 @@
       "source_name": "tela-immobilien.de",
       "found_at": "2026-11-20T16:49:31.602906+00:00",
       "frei_ab": "sofort",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-04T08:52:28.757857+00:00"
     },
     {
       "key": "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::3|100|2000|berlin",
@@ -906,7 +944,8 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-10-27T15:28:06.298159+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-04T08:52:28.757857+00:00"
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::4|178||mitte",
@@ -1061,6 +1100,44 @@
   ],
   "near_misses": [
     {
+      "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|105.2||10179",
+      "title": "Wohnen in Mitte mit eigener Terrasse: Erstbezug 4-Zimmer-Wohnung",
+      "rooms": 4,
+      "size_qm": 105.2,
+      "rent": null,
+      "price_per_sqm": 20.2,
+      "district": "Mitte",
+      "plz": "10179",
+      "street": "Köpenicker Straße 111",
+      "url": "https://www.wbm.de/wohnungen-berlin/angebote/",
+      "site_url": "https://www.wbm.de/wohnungen-berlin/angebote/",
+      "source_name": "wbm.de",
+      "found_at": "2026-12-04T08:33:45.139124+00:00",
+      "rent_warm": 2440.64,
+      "rent_kalt_geschaetzt": 2125,
+      "miss_reason": "miete",
+      "still_listed": true
+    },
+    {
+      "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|120.8||10179",
+      "title": "Maisonette 4-Zimmer-Wohnung mit Terrasse in Mitte",
+      "rooms": 4,
+      "size_qm": 120.85,
+      "rent": null,
+      "price_per_sqm": 18.4,
+      "district": "Mitte",
+      "plz": "10179",
+      "street": "Köpenicker Straße 109",
+      "url": "https://www.wbm.de/wohnungen-berlin/angebote/",
+      "site_url": "https://www.wbm.de/wohnungen-berlin/angebote/",
+      "source_name": "wbm.de",
+      "found_at": "2026-12-04T08:33:45.139079+00:00",
+      "rent_warm": 2580.15,
+      "rent_kalt_geschaetzt": 2218,
+      "miss_reason": "miete",
+      "still_listed": true
+    },
+    {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3.5|75.7||10439",
       "title": "Barrierefreies Zuhause mit 3,5 Zimmern in Berlin zentral gelegen",
       "rooms": 3.5,
@@ -1129,7 +1206,8 @@
       "source_name": "immobilie1.de",
       "found_at": "2026-11-30T20:51:37.709262+00:00",
       "miss_reason": "miete",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-04T08:52:28.758004+00:00"
     },
     {
       "key": "https://www.flatbee.de/wohnung-mieten-berlin::4|90|2340|10117",
@@ -1200,7 +1278,8 @@
       "source_name": "immobilie1.de",
       "found_at": "2026-11-26T09:58:30.833309+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-04T08:52:28.758004+00:00"
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::3|83||moabit",
@@ -1236,7 +1315,8 @@
       "source_name": "flatbee.de",
       "found_at": "2026-11-26T09:51:33.768828+00:00",
       "miss_reason": "miete",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-04T08:52:28.758004+00:00"
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::3|87|1830|10555",
@@ -1416,8 +1496,7 @@
       "found_at": "2026-11-18T14:32:43.165434+00:00",
       "frei_ab": "ab sofort",
       "miss_reason": "miete",
-      "still_listed": false,
-      "gone_since": "2026-12-02T16:45:25.366011+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.berlinhaus.com/mietangebote/::3|97.5|1899.3|10629",
@@ -1494,26 +1573,6 @@
       "miss_reason": "miete",
       "still_listed": false,
       "gone_since": "2026-11-23T11:29:58.365629+00:00"
-    },
-    {
-      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::3|83||moabit",
-      "title": "Quartier Lehrter Straße – Idyllische Wohnoase in Berliner Toplage!",
-      "rooms": 3,
-      "size_qm": 83,
-      "rent": null,
-      "price_per_sqm": 22.7,
-      "district": "Moabit",
-      "plz": null,
-      "street": null,
-      "url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg",
-      "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg",
-      "source_name": "engelvoelkers.com",
-      "found_at": "2026-11-15T21:32:18.993321+00:00",
-      "rent_warm": 2132,
-      "rent_kalt_geschaetzt": 1883,
-      "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-11-19T17:29:34.529483+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|101|2190|10179",
@@ -1995,6 +2054,10 @@
       "median_hours": 199.1,
       "samples": 2
     },
+    "core-berlin.de": {
+      "median_hours": 233.0,
+      "samples": 2
+    },
     "kip.net": {
       "median_hours": 388.0,
       "samples": 6
@@ -2016,8 +2079,8 @@
       "samples": 5
     },
     "engelvoelkers.com": {
-      "median_hours": 473.4,
-      "samples": 9
+      "median_hours": 513.7,
+      "samples": 10
     },
     "caseaberlino.com": {
       "median_hours": 45.3,

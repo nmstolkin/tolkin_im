@@ -319,7 +319,10 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|64|1526|13409",
     "https://www.kip.net/berlin/mieten/wohnungen/1::4|114||13595",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|60|1250|12555",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|60|450|12099"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::3|60|450|12099",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::2|60|536|13357",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::5|201|5200|10719",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::2|60|1315|13156"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|66|500|12163",
@@ -630,7 +633,10 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::6|204|2550|10318",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::5|201|5200|10719",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|60|1315|13156",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|61|782|13507"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|61|782|13507",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|60|450|12099",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|61||13589",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|86|1335|12459"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -689,14 +695,6 @@
     "https://www.core-berlin.de/vermietung::2|76.3||10245"
   ],
   "https://inberlinwohnen.de/wohnungsfinder/": [
-    "https://inberlinwohnen.de/wohnungsfinder/::2|54.9|436.5|10367",
-    "https://inberlinwohnen.de/wohnungsfinder/::4|89.4|685.5|13591",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|30.3|259.2|12679",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|50.0|529.8|10437",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|53.0|514.0|10367",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|38.0|417.3|12353",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|45.4|443.8|12459",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|29.9|255.9|10115",
     "https://inberlinwohnen.de/wohnungsfinder/::3|76.5|543.1|12683",
     "https://inberlinwohnen.de/wohnungsfinder/::2|60|1080|10367",
     "https://inberlinwohnen.de/wohnungsfinder/::1|46.0|644.4|12629",
@@ -1088,7 +1086,15 @@
     "https://inberlinwohnen.de/wohnungsfinder/::2|56.2|554.7|10409",
     "https://inberlinwohnen.de/wohnungsfinder/::3|59.5|587.1|10409",
     "https://inberlinwohnen.de/wohnungsfinder/::1|25.9|362.6|13583",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|36.3|349.5|10409"
+    "https://inberlinwohnen.de/wohnungsfinder/::1|36.3|349.5|10409",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|67.4|910.4|12524",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|48.1|649.9|12524",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|49.3|665.5|12524",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|45.8|354.3|12524",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|90.8|793.3|10315",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|75.1|655.9|10315",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|53.0|527.6|10315",
+    "https://inberlinwohnen.de/wohnungsfinder/::4|81.1|564.6|12557"
   ],
   "https://www.wbm.de/wohnungen-berlin/angebote/": [
     "https://www.wbm.de/wohnungen-berlin/angebote/::4|99.0||10179",
@@ -1269,7 +1275,9 @@
     "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::2|54.4|1550|10407",
     "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::2|60.4|1399|10407",
     "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::3|94.3|2190|10407",
-    "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::1|37.4|999|10407"
+    "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::1|37.4|999|10407",
+    "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::2|54.4|1450|10407",
+    "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::2|52.6|1300|10407"
   ],
   "https://tki.berlin/immobilien-vermarktungsart/miete/": [],
   "https://www.qh-living.com/wohnungen": [],
@@ -1357,7 +1365,9 @@
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::3|88.6|2065|10557",
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::3|87.8|1869|10557",
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::3|88.4|1866|10557",
-    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::3|88.5|1925|10557"
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::3|88.5|1925|10557",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::3|109.3|2460|10557",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::3|88.3|2066|10557"
   ],
   "https://www.mueller-merkle.de/projekte/wasserstadt-berlin-mitte/": [],
   "https://carat24-immobilien.de/zur-miete/": [],
@@ -1396,7 +1406,8 @@
     "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::7||3467.2|13088",
     "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::||990|13469",
     "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::2||1120|13086",
-    "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::|||13469"
+    "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::|||13469",
+    "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::||1074|13469"
   ],
   "https://www.woelki-pm.de/#nean": [
     "https://www.woelki-pm.de/#nean::|67||kreuzberg",
@@ -1544,7 +1555,10 @@
     "https://www.kfh-hv.de/mieten/wohnen/::4|102||melle",
     "https://www.kfh-hv.de/mieten/wohnen/::2|58.4||essen-fischweiher",
     "https://www.kfh-hv.de/mieten/wohnen/::2|69.2||",
-    "https://www.kfh-hv.de/mieten/wohnen/::4|93.3||hannover"
+    "https://www.kfh-hv.de/mieten/wohnen/::4|93.3||hannover",
+    "https://www.kfh-hv.de/mieten/wohnen/::2|60.5||bahrenfeld",
+    "https://www.kfh-hv.de/mieten/wohnen/::2|62.1||",
+    "https://www.kfh-hv.de/mieten/wohnen/::4|102||"
   ],
   "https://www.goodlifeimmobilien.de/wohnungsangebote": [],
   "https://www.ivd24immobilien.de/search-photon/?osm_id=62422&osm_key=place&osm_value=city&osm_postcode=&osm_lat=52.5170365&osm_long=13.3888599&nutzungsart_id=&vermarktungsart_id=10000000010&64c7e73484b8c=Berlin&search_term=Berlin&objektart_id=2&anzahl_zimmer=&preis_bis=&groesse_ab=&radius=0": [],
@@ -1839,7 +1853,11 @@
     "https://www.degewo.de/immosuche::1|32.6||marzahn nord-west",
     "https://www.degewo.de/immosuche::1|34.4||schmargendorf",
     "https://www.degewo.de/immosuche::1|34.0||marzahn",
-    "https://www.degewo.de/immosuche::2|46.6||allendeviertel"
+    "https://www.degewo.de/immosuche::2|46.6||allendeviertel",
+    "https://www.degewo.de/immosuche::2|37.3||köpenick",
+    "https://www.degewo.de/immosuche::2|66.3||charlottenburg",
+    "https://www.degewo.de/immosuche::2|52.0||friedrichshagen",
+    "https://www.degewo.de/immosuche::2|55.0||köpenick"
   ],
   "https://www.buwog-immobilientreuhand.de/immobilien?&property_search%5Bresult_count_only%5D=true&property_search%5Bmarketing_type%5D=rent&property_search%5Bproperty_type%5D=flat&property_search%5Bminimum_total_size%5D=0&property_search%5Bmaximum_total_size%5D=241&property_search%5Bminimum_rent_price%5D=0&property_search%5Bmaximum_rent_price%5D=4165&property_search%5Bzip_code%5D=12527,12555": [],
   "https://stadtundland.de/mieten/": [
@@ -1938,7 +1956,8 @@
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::1|30|286|10179",
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|61|397|12619",
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|54|384|12619",
-    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|75|495|12619"
+    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|75|495|12619",
+    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|57|420|12619"
   ],
   "https://imw-wus.de/": [
     "https://imw-wus.de/::4|121|2900|10707",
@@ -2189,7 +2208,8 @@
     "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::2|45||berlin",
     "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::1|24||berlin",
     "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::2|45||",
-    "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::1.5|45|1200|"
+    "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::1.5|45|1200|",
+    "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::1.5|45|1200|berlin"
   ],
   "https://www.mj-immobilien.de/mietangebote-in-berlin.html": [],
   "https://www.gottschau-immobilien.de/miete.xhtml": [],
@@ -2205,7 +2225,8 @@
     "https://www.hancock-ag.de/wohnungsangebote/::2|62.5|395|nennhausen",
     "https://www.hancock-ag.de/wohnungsangebote/::2|45|250|friedland",
     "https://www.hancock-ag.de/wohnungsangebote/::4|96.6|1200|",
-    "https://www.hancock-ag.de/wohnungsangebote/::4|96.6|1200|mittenwalde"
+    "https://www.hancock-ag.de/wohnungsangebote/::4|96.6|1200|mittenwalde",
+    "https://www.hancock-ag.de/wohnungsangebote/::1|37.7|559|10249"
   ],
   "https://www.petruswerk.de/sites/mietobjekte_allgemein_aktuell.php?ort_auswahl=Berlin&such_bezirk=0&objektart=1&wfl_von=&wfl_bis=&anz_zimmer_von=&anz_zimmer_bis=&kaltmiete2=&count=3&page=0": [
     "https://www.petruswerk.de/sites/mietobjekte_allgemein_aktuell.php?ort_auswahl=Berlin&such_bezirk=0&objektart=1&wfl_von=&wfl_bis=&anz_zimmer_von=&anz_zimmer_bis=&kaltmiete2=&count=3&page=0::4|118.3|2949|12051",
@@ -2257,7 +2278,9 @@
     "https://www.gesobau.de/mieten/wohnungssuche/::1|26.8||13437",
     "https://www.gesobau.de/mieten/wohnungssuche/::1|59.7||10709",
     "https://www.gesobau.de/mieten/wohnungssuche/::3|104.4||13156",
-    "https://www.gesobau.de/mieten/wohnungssuche/::1|42.7||12629"
+    "https://www.gesobau.de/mieten/wohnungssuche/::1|42.7||12629",
+    "https://www.gesobau.de/mieten/wohnungssuche/::4|90.1||12629",
+    "https://www.gesobau.de/mieten/wohnungssuche/::6|181.7||13187"
   ],
   "https://immonexxt.com/de/mietangebote-wohnen": [
     "https://immonexxt.com/de/mietangebote-wohnen::3|75.5|949|berlin",
@@ -2390,7 +2413,9 @@
     "https://immonexxt.com/de/mietangebote-wohnen::1.5|42.2|749|berlin",
     "https://immonexxt.com/de/mietangebote-wohnen::1|68.8|1199|berlin",
     "https://immonexxt.com/de/mietangebote-wohnen::3|73.4|1159|potsdam",
-    "https://immonexxt.com/de/mietangebote-wohnen::3|85.2|1489|berlin"
+    "https://immonexxt.com/de/mietangebote-wohnen::3|85.2|1489|berlin",
+    "https://immonexxt.com/de/mietangebote-wohnen::1|35.6|569|berlin",
+    "https://immonexxt.com/de/mietangebote-wohnen::2|68.8|1199|charlottenburg"
   ],
   "http://www.esta-haus.de/index.php?option=com_estateagent&act=cat&task=showCE&id=1": [
     "http://www.esta-haus.de/index.php?option=com_estateagent&act=cat&task=showCE&id=1::3||405|letter",
@@ -2731,7 +2756,8 @@
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-14563-373.html"
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/58427637": [
-    "https://portal.immobilienscout24.de/ergebnisliste/58427637::2|106|1500|hermsdorf"
+    "https://portal.immobilienscout24.de/ergebnisliste/58427637::2|106|1500|hermsdorf",
+    "https://portal.immobilienscout24.de/ergebnisliste/58427637::1|49.8|440|wünsdorf"
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/25476741": [],
   "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/": [
@@ -2957,7 +2983,8 @@
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::5|181||14193",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::4|172||13156",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|63.6||10179",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1|37||10627"
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1|37||10627",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|57||10243"
   ],
   "https://www.flatbee.de/wohnung-mieten-berlin": [
     "https://www.flatbee.de/wohnung-mieten-berlin::2||552|10967",
@@ -3452,7 +3479,8 @@
     "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::5|250|5351|",
     "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::2|47|1350|friedrichshain",
     "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::2|47||friedrichshain",
-    "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::2|46|1450|"
+    "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::2|46|1450|",
+    "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::3|61||"
   ],
   "https://cap-con.de/immobilien-berlin/": [
     "https://cap-con.de/immobilien-berlin/::4|121|1160|spandau",

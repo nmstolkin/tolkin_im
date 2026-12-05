@@ -641,7 +641,8 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|61|782|13507",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|60|450|12099",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|61||13589",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|86|1335|12459"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|86|1335|12459",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::6.5|204|2550|10318"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -1924,7 +1925,8 @@
     "https://www.beckerundkries.de/mietende/angebote-wohnen/::2|75.4|1584|14197",
     "https://www.beckerundkries.de/mietende/angebote-wohnen/::3|83.0|1915|14197",
     "https://www.beckerundkries.de/mietende/angebote-wohnen/::3|85.7|1920|14197",
-    "https://www.beckerundkries.de/mietende/angebote-wohnen/::4.5|105.7|2339|14197"
+    "https://www.beckerundkries.de/mietende/angebote-wohnen/::4.5|105.7|2339|14197",
+    "https://www.beckerundkries.de/mietende/angebote-wohnen/::3|83.3|2015|14199"
   ],
   "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6": [
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|||13589",
@@ -3171,7 +3173,9 @@
     "https://www.flatbee.de/wohnung-mieten-berlin::2|58|1140|münchen - thalk.obersendl. -...",
     "https://www.flatbee.de/wohnung-mieten-berlin::1||775|12555",
     "https://www.flatbee.de/wohnung-mieten-berlin::2|93|1947|13347",
-    "https://www.flatbee.de/wohnung-mieten-berlin::3|87|1020|frankfurt am main - ostend"
+    "https://www.flatbee.de/wohnung-mieten-berlin::3|87|1020|frankfurt am main - ostend",
+    "https://www.flatbee.de/wohnung-mieten-berlin::2|71|870|10625",
+    "https://www.flatbee.de/wohnung-mieten-berlin::2|59|730|10249"
   ],
   "https://www.wohnungssuche-berlin.net/provisionsfrei.html": [
     "https://www.wohnungssuche-berlin.net/provisionsfrei.html::3|70||12555",
@@ -3990,7 +3994,8 @@
     "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|60|1200|10585",
     "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|60|1150|10585",
     "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::3|149|2980|10117",
-    "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|52||10405"
+    "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|52||10405",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|71|1695|10117"
   ],
   "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten": [
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::6|203|3427|10589",

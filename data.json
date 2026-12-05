@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:01:15.622602+00:00",
+  "generated_at": "2026-12-05T10:00:34.276465+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -421,7 +421,8 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-10T16:04:41.946818+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-05T10:00:34.276236+00:00"
     },
     {
       "key": "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien::4|135|1831|10707",
@@ -1367,8 +1368,7 @@
       "source_name": "kip.net",
       "found_at": "2026-11-25T03:07:36.834235+00:00",
       "miss_reason": "groesse",
-      "still_listed": false,
-      "gone_since": "2026-12-02T16:45:25.366011+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::5|550||friedrichshain",
@@ -1422,8 +1422,7 @@
       "found_at": "2026-11-22T18:43:50.127785+00:00",
       "frei_ab": "2026",
       "miss_reason": "groesse",
-      "still_listed": false,
-      "gone_since": "2026-11-27T17:53:37.878037+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-schoeneberg/wohnung/mieten::5|142||10707",
@@ -1513,8 +1512,7 @@
       "source_name": "berlinhaus.com",
       "found_at": "2026-11-18T14:22:43.423160+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-02T05:23:40.344846+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::4|76|1892|10439",
@@ -1734,7 +1732,8 @@
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-11T11:04:23.267253+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-05T10:00:34.276384+00:00"
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::4|88||10117",
@@ -2004,13 +2003,13 @@
       "median_hours": 190.3,
       "samples": 2
     },
+    "engelvoelkers.com": {
+      "median_hours": 554.0,
+      "samples": 11
+    },
     "wbm.de": {
       "median_hours": 335.9,
       "samples": 5
-    },
-    "engelvoelkers.com": {
-      "median_hours": 513.7,
-      "samples": 10
     },
     "caseaberlino.com": {
       "median_hours": 45.3,

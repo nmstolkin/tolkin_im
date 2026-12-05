@@ -645,7 +645,9 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|60|450|12099",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|61||13589",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|86|1335|12459",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::6.5|204|2550|10318"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::6.5|204|2550|10318",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|45|504|13347",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|114||13595"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -2219,7 +2221,8 @@
     "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::1|24||berlin",
     "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::2|45||",
     "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::1.5|45|1200|",
-    "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::1.5|45|1200|berlin"
+    "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::1.5|45|1200|berlin",
+    "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::1.5|45||berlin"
   ],
   "https://www.mj-immobilien.de/mietangebote-in-berlin.html": [],
   "https://www.gottschau-immobilien.de/miete.xhtml": [],

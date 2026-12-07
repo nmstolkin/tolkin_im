@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:23:11.041801+00:00",
+  "generated_at": "2026-12-07T18:44:20.080393+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -14,6 +14,22 @@
     ]
   },
   "matches": [
+    {
+      "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|80|1760|10439",
+      "title": "Erstbezug: 3-Zimmer-Wohnung in Prenzlauer Berg",
+      "rooms": 3,
+      "size_qm": 80,
+      "rent": 1760,
+      "price_per_sqm": 22.0,
+      "district": "Prenzlauer Berg",
+      "plz": "10439",
+      "street": null,
+      "url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
+      "site_url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
+      "source_name": "kip.net",
+      "found_at": "2026-12-07T18:29:14.497501+00:00",
+      "still_listed": true
+    },
     {
       "key": "https://inberlinwohnen.de/wohnungsfinder/::4|120.8|2072.6|10179",
       "title": "Köpenicker Straße 109, 10179 Mitte",
@@ -102,7 +118,8 @@
       "found_at": "2026-11-26T22:37:53.035201+00:00",
       "rent_warm": 1556.6,
       "rent_kalt_geschaetzt": 1312,
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-07T18:44:20.080197+00:00"
     },
     {
       "key": "https://www.livinginberlin.de/angebote/mieten::3|92.5|1527|berlin - mitte",
@@ -210,7 +227,8 @@
       "source_name": "livinginberlin.de",
       "found_at": "2026-11-23T11:12:39.933193+00:00",
       "frei_ab": "sofort",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-07T18:44:20.080197+00:00"
     },
     {
       "key": "https://www.livinginberlin.de/angebote/mieten::3|103.4|1810|mitte",
@@ -226,7 +244,8 @@
       "site_url": "https://www.livinginberlin.de/angebote/mieten",
       "source_name": "livinginberlin.de",
       "found_at": "2026-11-23T11:12:39.932982+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-07T18:44:20.080197+00:00"
     },
     {
       "key": "https://www.livinginberlin.de/angebote/mieten::3|100.5|1513|mitte",
@@ -242,7 +261,8 @@
       "site_url": "https://www.livinginberlin.de/angebote/mieten",
       "source_name": "livinginberlin.de",
       "found_at": "2026-11-23T11:12:39.932875+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-07T18:44:20.080197+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|82|1990|10707",
@@ -261,7 +281,8 @@
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::3|82|1990|10707"
       ],
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-07T18:44:20.080197+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|114|2069|10405",
@@ -315,8 +336,7 @@
       "site_url": "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html",
       "source_name": "plaza-immobilien.de",
       "found_at": "2026-11-18T13:36:39.322375+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-05T16:50:48.803859+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.habitare-immobilien.de/angebote::3|88.5|1699|10178",
@@ -913,8 +933,7 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
       "source_name": "kip.net",
       "found_at": "2026-10-28T17:50:31.473033+00:00",
-      "still_listed": false,
-      "gone_since": "2026-11-23T11:29:58.365505+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::5|223||mitte",
@@ -964,7 +983,8 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-10-27T15:28:06.298127+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-07T18:44:20.080197+00:00"
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::3|160||mitte",
@@ -1014,7 +1034,8 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-10-27T15:28:06.297703+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-07T18:44:20.080197+00:00"
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::5.5|268||prenzlauer berg",
@@ -1064,7 +1085,8 @@
       "site_url": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml",
       "source_name": "smartsite2.myonoffice.de",
       "found_at": "2026-10-27T15:24:59.084624+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-07T18:44:20.080197+00:00"
     },
     {
       "key": "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::3|94.3|2260|10407",
@@ -1102,6 +1124,23 @@
     }
   ],
   "near_misses": [
+    {
+      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::3|87|1830|10555",
+      "title": "Moderne Wohnung mit eigenem Garten - im beliebten Hansaviertel zwischen Spree und Tiergarten",
+      "rooms": 3,
+      "size_qm": 87,
+      "rent": 1830,
+      "price_per_sqm": 21.0,
+      "district": "Hansaviertel",
+      "plz": "10555",
+      "street": null,
+      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten",
+      "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten",
+      "source_name": "immobilie1.de",
+      "found_at": "2026-12-07T18:39:38.711903+00:00",
+      "miss_reason": "lage_unklar",
+      "still_listed": true
+    },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|105.2||10179",
       "title": "Wohnen in Mitte mit eigener Terrasse: Erstbezug 4-Zimmer-Wohnung",
@@ -1157,7 +1196,8 @@
       "rent_warm": 1892,
       "rent_kalt_geschaetzt": 1665,
       "miss_reason": "groesse",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-07T18:44:20.080319+00:00"
     },
     {
       "key": "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::3|94.3|2190|10407",
@@ -1351,7 +1391,8 @@
       "source_name": "flatbee.de",
       "found_at": "2026-11-25T11:05:42.577433+00:00",
       "miss_reason": "miete",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-07T18:44:20.080319+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::3|78|1972|10439",
@@ -1368,7 +1409,8 @@
       "source_name": "kip.net",
       "found_at": "2026-11-25T03:07:36.834235+00:00",
       "miss_reason": "groesse",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-07T18:44:20.080319+00:00"
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::5|550||friedrichshain",
@@ -1385,7 +1427,8 @@
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-23T19:51:38.991470+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-07T18:44:20.080319+00:00"
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|96.3||10179",
@@ -1422,27 +1465,8 @@
       "found_at": "2026-11-22T18:43:50.127785+00:00",
       "frei_ab": "2026",
       "miss_reason": "groesse",
-      "still_listed": true
-    },
-    {
-      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-schoeneberg/wohnung/mieten::5|142||10707",
-      "title": "Renovierungsbedürftige 5-Zimmer-Wohnung mit Balkon und Aufzug in Berlin-Charlottenburg",
-      "rooms": 5,
-      "size_qm": 142,
-      "rent": null,
-      "price_per_sqm": 12.1,
-      "district": "Charlottenburg",
-      "plz": "10707",
-      "street": null,
-      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-schoeneberg/wohnung/mieten",
-      "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-schoeneberg/wohnung/mieten",
-      "source_name": "immobilie1.de",
-      "found_at": "2026-11-22T18:36:22.598923+00:00",
-      "rent_warm": 2142,
-      "rent_kalt_geschaetzt": 1716,
-      "miss_reason": "lage_unklar",
       "still_listed": false,
-      "gone_since": "2026-11-23T11:29:58.365629+00:00"
+      "gone_since": "2026-12-07T18:44:20.080319+00:00"
     },
     {
       "key": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::4|147||10435",
@@ -1459,7 +1483,8 @@
       "source_name": "smartsite2.myonoffice.de",
       "found_at": "2026-11-22T18:29:41.377440+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-07T18:44:20.080319+00:00"
     },
     {
       "key": "https://www.tela-immobilien.de/angebote-mietimmobilien::4|133|2112|frohnau",
@@ -1494,7 +1519,8 @@
       "source_name": "berlinhaus.com",
       "found_at": "2026-11-18T14:22:43.423160+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-07T18:44:20.080319+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::4|76|1892|10439",
@@ -1513,46 +1539,6 @@
       "miss_reason": "groesse",
       "still_listed": false,
       "gone_since": "2026-11-23T19:59:28.701067+00:00"
-    },
-    {
-      "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|120.7||10179",
-      "title": "Familien-Maisonette-4-Zimmer-Wohnung mit 2 Bädern und Terrasse",
-      "rooms": 4,
-      "size_qm": 120.7,
-      "rent": null,
-      "price_per_sqm": 18.4,
-      "district": "Mitte",
-      "plz": "10179",
-      "street": "Köpenicker Straße 115",
-      "url": "https://www.wbm.de/wohnungen-berlin/angebote/",
-      "site_url": "https://www.wbm.de/wohnungen-berlin/angebote/",
-      "source_name": "wbm.de",
-      "found_at": "2026-11-16T17:26:08.503564+00:00",
-      "rent_warm": 2576.95,
-      "rent_kalt_geschaetzt": 2215,
-      "miss_reason": "miete",
-      "still_listed": false,
-      "gone_since": "2026-11-23T11:29:58.365629+00:00"
-    },
-    {
-      "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|106.1||10179",
-      "title": "Wohnen in Mitte mit eigener Terrasse: Erstbezug 4-Zimmer-Wohnung",
-      "rooms": 4,
-      "size_qm": 106.1,
-      "rent": null,
-      "price_per_sqm": 20.2,
-      "district": "Mitte",
-      "plz": "10179",
-      "street": "Köpenicker Straße 105A",
-      "url": "https://www.wbm.de/wohnungen-berlin/angebote/",
-      "site_url": "https://www.wbm.de/wohnungen-berlin/angebote/",
-      "source_name": "wbm.de",
-      "found_at": "2026-11-16T17:26:08.503524+00:00",
-      "rent_warm": 2461.52,
-      "rent_kalt_geschaetzt": 2143,
-      "miss_reason": "miete",
-      "still_listed": false,
-      "gone_since": "2026-11-23T11:29:58.365629+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|101|2190|10179",
@@ -1626,7 +1612,8 @@
       "rent_warm": 2000,
       "rent_kalt_geschaetzt": 1739,
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-07T18:44:20.080319+00:00"
     },
     {
       "key": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::4|124||10719",
@@ -1643,7 +1630,8 @@
       "source_name": "smartsite2.myonoffice.de",
       "found_at": "2026-11-14T13:48:39.335278+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-07T18:44:20.080319+00:00"
     },
     {
       "key": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::3|81||10719",
@@ -1660,7 +1648,8 @@
       "source_name": "smartsite2.myonoffice.de",
       "found_at": "2026-11-14T13:48:39.335036+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-07T18:44:20.080319+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|76|1892|10439",
@@ -1807,26 +1796,6 @@
       "still_listed": true
     },
     {
-      "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|99.1||10179",
-      "title": "Exklusive 4-Zimmer-Wohnung mit Dachterrasse in Mitte",
-      "rooms": 4,
-      "size_qm": 99.13,
-      "rent": null,
-      "price_per_sqm": 22.2,
-      "district": "Mitte",
-      "plz": "10179",
-      "street": "Köpenicker Straße 107",
-      "url": "https://www.wbm.de/wohnungen-berlin/angebote/",
-      "site_url": "https://www.wbm.de/wohnungen-berlin/angebote/",
-      "source_name": "wbm.de",
-      "found_at": "2026-11-09T15:00:04.650002+00:00",
-      "rent_warm": 2498.07,
-      "rent_kalt_geschaetzt": 2201,
-      "miss_reason": "miete",
-      "still_listed": false,
-      "gone_since": "2026-11-23T11:29:58.365629+00:00"
-    },
-    {
       "key": "https://www.habitare-immobilien.de/angebote::4|121.6|2225.9|10407",
       "title": "Bildschöne, modernisierte Altbauwohnung mit Parkett, EBK und 2 Balkonen!",
       "rooms": 4,
@@ -1912,7 +1881,8 @@
       "source_name": "kip.net",
       "found_at": "2026-11-06T20:14:06.526778+00:00",
       "miss_reason": "groesse",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-07T18:44:20.080319+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::3|82|1990|10707",
@@ -1929,7 +1899,8 @@
       "source_name": "kip.net",
       "found_at": "2026-10-28T15:52:32.407074+00:00",
       "miss_reason": "groesse",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-07T18:44:20.080319+00:00"
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::4|86||prenzlauer berg",
@@ -1956,19 +1927,23 @@
       "samples": 3
     },
     "plaza-immobilien.de": {
-      "median_hours": 162.4,
-      "samples": 3
+      "median_hours": 113.7,
+      "samples": 2
+    },
+    "wbm.de": {
+      "median_hours": 298.8,
+      "samples": 6
     },
     "livinginberlin.de": {
-      "median_hours": 39.4,
-      "samples": 3
+      "median_hours": 191.4,
+      "samples": 6
     },
     "core-berlin.de": {
       "median_hours": 233.0,
       "samples": 2
     },
     "kip.net": {
-      "median_hours": 505.8,
+      "median_hours": 360.0,
       "samples": 5
     },
     "habitare-immobilien.de": {
@@ -1984,15 +1959,15 @@
       "samples": 2
     },
     "engelvoelkers.com": {
-      "median_hours": 554.0,
-      "samples": 11
-    },
-    "wbm.de": {
-      "median_hours": 335.9,
-      "samples": 5
+      "median_hours": 566.2,
+      "samples": 13
     },
     "caseaberlino.com": {
       "median_hours": 45.3,
+      "samples": 2
+    },
+    "smartsite2.myonoffice.de": {
+      "median_hours": 649.9,
       "samples": 2
     }
   }

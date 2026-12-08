@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:18:21.045246+00:00",
+  "generated_at": "2026-12-08T19:45:09.020307+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -14,6 +14,23 @@
     ]
   },
   "matches": [
+    {
+      "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|80||10439",
+      "title": "Erstbezug: 3-Zimmer-Wohnung in Prenzlauer Berg",
+      "rooms": 3,
+      "size_qm": 80,
+      "rent": null,
+      "price_per_sqm": 19.0,
+      "district": "Prenzlauer Berg",
+      "plz": "10439",
+      "street": null,
+      "url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
+      "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
+      "source_name": "ohne-makler.net",
+      "found_at": "2026-12-08T19:41:28.141709+00:00",
+      "rent_warm": 1760,
+      "rent_kalt_geschaetzt": 1520
+    },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::3|80|1760|10439",
       "title": "Erstbezug: 3-Zimmer-Wohnung in Prenzlauer Berg",
@@ -1127,6 +1144,56 @@
     }
   ],
   "near_misses": [
+    {
+      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::3|83|2150|10117",
+      "title": "Großer Sonnen-Balkon! Gut geschnittene 3 Zimmer Wohnung mit ca. 82m² und EBK in Mitte!",
+      "rooms": 3,
+      "size_qm": 83,
+      "rent": 2150,
+      "price_per_sqm": 25.9,
+      "district": "Mitte",
+      "plz": "10117",
+      "street": null,
+      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten",
+      "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten",
+      "source_name": "immobilie1.de",
+      "found_at": "2026-12-08T19:42:24.753812+00:00",
+      "miss_reason": "miete"
+    },
+    {
+      "key": "https://www.kip.net/berlin/mieten/wohnungen/1::4|76|1892|10439",
+      "title": "Barrierefreies Zuhause mit 3,5 Zimmern in Berlin zentral gelegen",
+      "rooms": 4,
+      "size_qm": 76,
+      "rent": 1892,
+      "price_per_sqm": 24.9,
+      "district": null,
+      "plz": "10439",
+      "street": null,
+      "url": "https://www.kip.net/berlin/mieten/wohnungen/1",
+      "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
+      "source_name": "kip.net",
+      "found_at": "2026-12-08T19:41:48.085535+00:00",
+      "miss_reason": "groesse"
+    },
+    {
+      "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|92||10557",
+      "title": "Gegenüber Innenministerium - 3-Zi. /92 m² mit großem Balkon im 4. OG",
+      "rooms": 3,
+      "size_qm": 92,
+      "rent": null,
+      "price_per_sqm": 14.9,
+      "district": "Moabit",
+      "plz": "10557",
+      "street": null,
+      "url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
+      "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
+      "source_name": "ohne-makler.net",
+      "found_at": "2026-12-08T19:41:28.141661+00:00",
+      "rent_warm": 1650,
+      "rent_kalt_geschaetzt": 1374,
+      "miss_reason": "lage_unklar"
+    },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|80|2180|10439",
       "title": "Erstbezug: 3-Zimmer-Wohnung in Prenzlauer Berg",

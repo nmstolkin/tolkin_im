@@ -975,5 +975,16 @@
   "An den Rohrbruchwiesen 27, 13599, Berlin, Germany": [
     52.5585542,
     13.2287922
-  ]
+  ],
+  "12161 Berlin, 12161, Berlin, Germany": [
+    52.4794366,
+    13.3399688
+  ],
+  "Alsterweg 46A, 14167, Berlin, Germany": [
+    52.4156234,
+    13.2734095
+  ],
+  "Groß Hundorf, Berlin, Germany": {
+    "miss_at": "2026-12-08T20:07:28.917251+00:00"
+  }
 }

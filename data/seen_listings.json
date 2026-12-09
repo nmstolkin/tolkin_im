@@ -737,15 +737,6 @@
     "https://www.core-berlin.de/vermietung::2|76||10245"
   ],
   "https://inberlinwohnen.de/wohnungsfinder/": [
-    "https://inberlinwohnen.de/wohnungsfinder/::3|79.8|558.6|13055",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|55.6|574.4|12459",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|35.7|347.8|12489",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|33.5|335.1|10249",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|67.2|1092|12439",
-    "https://inberlinwohnen.de/wohnungsfinder/::3|67.6|439.5|10405",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|48.5|447.3|12557",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|69.1|673.0|12359",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|54.0|471.9|12249",
     "https://inberlinwohnen.de/wohnungsfinder/::3|73.8|1257.1|10409",
     "https://inberlinwohnen.de/wohnungsfinder/::3|65|533|13055",
     "https://inberlinwohnen.de/wohnungsfinder/::1|30.3|344.1|10315",
@@ -1136,7 +1127,16 @@
     "https://inberlinwohnen.de/wohnungsfinder/::2|66.0|530.8|13595",
     "https://inberlinwohnen.de/wohnungsfinder/::2|63.0|506.3|13595",
     "https://inberlinwohnen.de/wohnungsfinder/::2.5|68.7|552.5|13595",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|32.1|295.2|12557"
+    "https://inberlinwohnen.de/wohnungsfinder/::1|32.1|295.2|12557",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|75.8|1514.4|10825",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|56.2|422.8|12437",
+    "https://inberlinwohnen.de/wohnungsfinder/::1|40.8|410.9|14197",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|48.5|777.0|12557",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|83.1|806.2|10713",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|81.9|1251.6|12349",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|64.0|559.4|13593",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|61.4|555.7|12683",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|67.8|664.9|12683"
   ],
   "https://www.wbm.de/wohnungen-berlin/angebote/": [
     "https://www.wbm.de/wohnungen-berlin/angebote/::4|99.0||10179",
@@ -2267,7 +2267,16 @@
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|47.4||10409",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::4|86.0||13599",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|54.8||10435",
-    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|50.5||10319"
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|50.5||10319",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|53.7||12207",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|40.1||13055",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|88.3||10319",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|67.9||10319",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::4|99.7||10319",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|66.6||10319",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::1|45.0||10319",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|75.8||10319",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|75.5||10319"
   ],
   "https://www.wegner-immoconsult.de/vermietung": [],
   "https://ar-immobilien.de/immobilienangebote.html": [],
@@ -2574,7 +2583,9 @@
     "https://www.tela-immobilien.de/angebote-mietimmobilien::jenaer! beliebte lage zw. bayr. + prager pl. , nb-dg v. 2021, sehr gute aus., lift bis 4.og!",
     "https://www.tela-immobilien.de/angebote-mietimmobilien::besonderer altbau - erstbezug in san. ab -whg. m. flügeltüren und parkett! nahe olivaer platz!",
     "https://www.tela-immobilien.de/angebote-mietimmobilien::singlewhg. - zw. prager + bay. pl.! - loftähnl. gestaltetes dg, hochwert. aus! sportlich? kein lift!",
-    "https://www.tela-immobilien.de/angebote-mietimmobilien::3|121|1478.6|"
+    "https://www.tela-immobilien.de/angebote-mietimmobilien::3|121|1478.6|",
+    "https://www.tela-immobilien.de/angebote-mietimmobilien::2|91|1999.6|",
+    "https://www.tela-immobilien.de/angebote-mietimmobilien::2|70|1017.8|"
   ],
   "https://www.foelske.de/hausverwaltung-berlin/angebote.html": [],
   "https://www.caseaberlino.com/immobilien-vermarktungsart/miete/": [
@@ -3150,7 +3161,14 @@
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1.5|51.8||10589",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|50|900|13405",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|90||10249",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|56.4|1650|10245"
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|56.4|1650|10245",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|40|620|10997",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|95.2||13088",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|70||12247",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1|35||10365",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::4|101.6||12557",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|95||10629",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|82||12527"
   ],
   "https://www.flatbee.de/wohnung-mieten-berlin": [
     "https://www.flatbee.de/wohnung-mieten-berlin::2||552|10967",
@@ -3340,7 +3358,8 @@
     "https://www.flatbee.de/wohnung-mieten-berlin::2|54|1370|10117",
     "https://www.flatbee.de/wohnung-mieten-berlin::3|77|1588|13125",
     "https://www.flatbee.de/wohnung-mieten-berlin::1|31|430|12103",
-    "https://www.flatbee.de/wohnung-mieten-berlin::5|349|5351|10117"
+    "https://www.flatbee.de/wohnung-mieten-berlin::5|349|5351|10117",
+    "https://www.flatbee.de/wohnung-mieten-berlin::2|54|1370|mitte"
   ],
   "https://www.wohnungssuche-berlin.net/provisionsfrei.html": [
     "https://www.wohnungssuche-berlin.net/provisionsfrei.html::3|70||12555",
@@ -4192,7 +4211,10 @@
     "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|54|1370|10117",
     "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::3|83|2150|10117",
     "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|61|1350|10243",
-    "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|52|1150|10405"
+    "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|52|1150|10405",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|61||10243",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|54||10117",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|71||10117"
   ],
   "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten": [
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::6|203|3427|10589",

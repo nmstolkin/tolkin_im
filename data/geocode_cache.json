@@ -495,70 +495,10 @@
     52.5040208,
     13.3706216
   ],
-  "2-Zi-Wohnung, Air/con, Garage, Top Lage, 10787, Berlin, Germany": {
-    "miss_at": "2026-11-09T11:37:06.462849+00:00"
-  },
-  "Exklusive Designerwohnung mit Balkon – Neubau mit Altbaucharme in Bestlage am Potsdamer Platz, 10785, Berlin, Germany": {
-    "miss_at": "2026-11-09T11:37:07.824706+00:00"
-  },
-  "Zentrale 1-Zimmer-Wohnung mit Balkon, 10777, Berlin, Germany": {
-    "miss_at": "2026-11-09T11:39:43.784731+00:00"
-  },
-  "Helle Dachgeschosswohnung mit 2 Terrassen in bester Lage nahe Kurfürstendamm – 3,5 Zimmer, 10707, Berlin, Germany": {
-    "miss_at": "2026-11-09T11:39:45.316240+00:00"
-  },
-  "+++ 3 Zimmer und 2 Terrassen in zentraler Lage  – mitten im Herzen von Charlottenburg +++, 10623, Berlin, Germany": {
-    "miss_at": "2026-11-09T11:39:46.806963+00:00"
-  },
-  "++ Bezugsfreie 2,5 Zimmerwohnung mit Balkon am Volkspark Wilmersdorf ++, 10825, Berlin, Germany": {
-    "miss_at": "2026-11-09T11:39:48.149100+00:00"
-  },
-  "++ Möblierte bezugsfreie Singlewohnung mit Balkon freut sich auf einen neuen Eigentümer ++, 10777, Berlin, Germany": {
-    "miss_at": "2026-11-09T11:39:49.498505+00:00"
-  },
-  "++ Bezugsfreies Apartment mit TG-Stellplatz in zentraler Schöneberger Lage ++, 10827, Berlin, Germany": {
-    "miss_at": "2026-11-09T11:39:51.051211+00:00"
-  },
-  "++ Gut geschnittene und vermietete 1-Zimmerwohnung mit Balkon in zentraler Schöneberger Lage ++, 10827, Berlin, Germany": {
-    "miss_at": "2026-11-09T11:39:52.576577+00:00"
-  },
-  "++ Bezugfreie 3-Zimmer-Wohnung in gefragter zentraler Lage in Schöneberg ++, 10825, Berlin, Germany": {
-    "miss_at": "2026-11-09T11:39:54.076907+00:00"
-  },
-  "+ Perfekte 1-Zimmer-Wohnung für Singles &amp; Studenten – Vollständig saniert und sofort bezugsfertig +, 10825, Berlin, Germany": {
-    "miss_at": "2026-11-09T11:39:55.602615+00:00"
-  },
-  "++ Gut geschnittene 1 Zimmer Singlewohnung im beliebten Nollendorfkiez ++, 10777, Berlin, Germany": {
-    "miss_at": "2026-11-09T11:39:57.124833+00:00"
-  },
-  "++ Gut geschnittene 1 Zimmer Singlewohnung im beliebten Motzstraßenkiez ++, 10777, Berlin, Germany": {
-    "miss_at": "2026-11-09T11:39:58.628388+00:00"
-  },
-  "++ Helle und gut geschnittene 1 Zimmer Singlewohnung im beliebten Motzstraßenkiez ++, 10777, Berlin, Germany": {
-    "miss_at": "2026-11-09T11:40:00.152225+00:00"
-  },
-  "++ Helle und gut geschnittene 1 Zimmer Singlewohnung im beliebten Fuggerkiez ++, 10777, Berlin, Germany": {
-    "miss_at": "2026-11-09T11:40:01.656176+00:00"
-  },
-  "++ Gut geschnittenes 1-Zimmerapartment im coolen Teil Schönebergs ++, 10777, Berlin, Germany": {
-    "miss_at": "2026-11-09T11:40:03.176910+00:00"
-  },
-  "+ Moderniserte, gut geschnittene 1 Zimmer Singlewohnung im beliebten Schöneberger Motzstraßenkiez +, 10777, Berlin, Germany": {
-    "miss_at": "2026-11-09T11:40:04.387508+00:00"
-  },
-  "++ Geräumige Zweizimmerwohnung mit ansprechendem Bad im begehrten Motzstraßenkiez ++, 10777, Berlin, Germany": {
-    "miss_at": "2026-11-09T11:40:05.702226+00:00"
-  },
-  "Repräsentatives Altbau-Juwel im beliebten Winterfeldtkiez: Großzügige 4-Zimmer-Wohnung mit Balkon, 10777, Berlin, Germany": {
-    "miss_at": "2026-11-09T11:40:07.251746+00:00"
-  },
   "Prinzenallee 21, Berlin, Berlin, Germany": [
     52.5554978,
     13.3842423
   ],
-  "Turnerstraße 11, Berlin, Germany": {
-    "miss_at": "2026-11-09T15:18:43.068141+00:00"
-  },
   "und Fasanenplatz 2, 10719, Berlin, Germany": {
     "miss_at": "2026-11-10T16:03:53.866220+00:00"
   },
@@ -998,5 +938,29 @@
   "Berlin, 12489, Berlin, Germany": [
     52.5054546,
     13.4398378
+  ],
+  "Zernseestr. 6, 13599, Berlin, Germany": [
+    52.5566855,
+    13.2252239
+  ],
+  "Dolgenseestr. 9, 10319, Berlin, Germany": [
+    52.4930389,
+    13.5067288
+  ],
+  "Dolgenseestr. 8c, 10319, Berlin, Germany": [
+    52.4943304,
+    13.5069969
+  ],
+  "Dolgenseestr. 9e, 10319, Berlin, Germany": [
+    52.4928364,
+    13.5077203
+  ],
+  "Dolgenseestr. 9a, 10319, Berlin, Germany": [
+    52.4936084,
+    13.5066495
+  ],
+  "In den Bauerngärten 11, 12349, Berlin, Germany": [
+    52.414234,
+    13.4353526
   ]
 }

@@ -986,5 +986,17 @@
   ],
   "Groß Hundorf, Berlin, Germany": {
     "miss_at": "2026-12-08T20:07:28.917251+00:00"
-  }
+  },
+  "Berlin, 10557, Berlin, Germany": [
+    52.5202262,
+    13.3704874
+  ],
+  "Berlin, 13127, Berlin, Germany": [
+    52.503379,
+    13.3386522
+  ],
+  "Berlin, 12489, Berlin, Germany": [
+    52.5054546,
+    13.4398378
+  ]
 }

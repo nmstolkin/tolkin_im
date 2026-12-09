@@ -962,5 +962,30 @@
   "In den Bauerngärten 11, 12349, Berlin, Germany": [
     52.414234,
     13.4353526
-  ]
+  ],
+  "Turnerstraße 11, Berlin, Germany": {
+    "miss_at": "2026-12-09T22:53:46.447314+00:00"
+  },
+  "12161 Berlin, Friedenau, 12161, Berlin, Germany": {
+    "miss_at": "2026-12-09T22:56:03.769500+00:00"
+  },
+  "Buschkrugallee 64D, 12359, Berlin, Germany": [
+    52.4581749,
+    13.4442052
+  ],
+  "Buschkrugallee 64E, 12359, Berlin, Germany": [
+    52.4581216,
+    13.443739
+  ],
+  "Strausberger Straße 9, 13055, Berlin, Germany": [
+    52.5403628,
+    13.4907322
+  ],
+  "Küstriner Straße 60, 13055, Berlin, Germany": [
+    52.5404193,
+    13.4902041
+  ],
+  "Wilhelminestraße 20, Berlin, Germany": {
+    "miss_at": "2026-12-09T23:04:06.928868+00:00"
+  }
 }

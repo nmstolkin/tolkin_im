@@ -499,9 +499,6 @@
     52.5554978,
     13.3842423
   ],
-  "und Fasanenplatz 2, 10719, Berlin, Germany": {
-    "miss_at": "2026-11-10T16:03:53.866220+00:00"
-  },
   "Olivaer Platz, Berlin, Germany": [
     52.4994489,
     13.3146303
@@ -987,5 +984,24 @@
   ],
   "Wilhelminestraße 20, Berlin, Germany": {
     "miss_at": "2026-12-09T23:04:06.928868+00:00"
+  },
+  "Rhinstraße 143B, 10315, Berlin, Germany": [
+    52.5318552,
+    13.5164861
+  ],
+  "Knyphausenweg 8, 12349, Berlin, Germany": [
+    52.4164768,
+    13.4375952
+  ],
+  "Rhinstr. 143 B, 10315, Berlin, Germany": [
+    52.5318552,
+    13.5164861
+  ],
+  "Petersburger Str. 67, 10249, Berlin, Germany": [
+    52.5200094,
+    13.4524613
+  ],
+  "und Fasanenplatz 2, 10719, Berlin, Germany": {
+    "miss_at": "2026-12-10T20:18:31.593021+00:00"
   }
 }

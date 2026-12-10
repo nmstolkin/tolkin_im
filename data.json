@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:09:29.289305+00:00",
+  "generated_at": "2026-12-10T20:26:41.679290+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -28,7 +28,8 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-12-09T10:51:10.746151+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-10T20:26:41.679042+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::3|92|1650|10557",
@@ -82,8 +83,7 @@
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|80|1760|10439"
       ],
-      "still_listed": false,
-      "gone_since": "2026-12-08T20:09:40.177201+00:00"
+      "still_listed": true
     },
     {
       "key": "https://inberlinwohnen.de/wohnungsfinder/::4|120.8|2072.6|10179",
@@ -281,8 +281,7 @@
       "source_name": "livinginberlin.de",
       "found_at": "2026-11-23T11:12:39.933193+00:00",
       "frei_ab": "sofort",
-      "still_listed": false,
-      "gone_since": "2026-12-07T18:44:20.080197+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.livinginberlin.de/angebote/mieten::3|103.4|1810|mitte",
@@ -298,8 +297,7 @@
       "site_url": "https://www.livinginberlin.de/angebote/mieten",
       "source_name": "livinginberlin.de",
       "found_at": "2026-11-23T11:12:39.932982+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-07T18:44:20.080197+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.livinginberlin.de/angebote/mieten::3|100.5|1513|mitte",
@@ -315,8 +313,7 @@
       "site_url": "https://www.livinginberlin.de/angebote/mieten",
       "source_name": "livinginberlin.de",
       "found_at": "2026-11-23T11:12:39.932875+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-07T18:44:20.080197+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|82|1990|10707",
@@ -355,8 +352,7 @@
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::4|114|2069|10405"
       ],
-      "still_listed": false,
-      "gone_since": "2026-12-02T05:23:40.344693+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.tela-immobilien.de/angebote-mietimmobilien::4|135|1831.0|",
@@ -426,7 +422,8 @@
       "found_at": "2026-11-15T21:38:41.009628+00:00",
       "rent_warm": 1831,
       "rent_kalt_geschaetzt": 1426,
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-10T20:26:41.679042+00:00"
     },
     {
       "key": "https://www.mueller-merkle.de/projekte/europacity-ensembles/::4|125.3|1628|",
@@ -1177,6 +1174,40 @@
   ],
   "near_misses": [
     {
+      "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|80||10439",
+      "title": "Erstbezug: 3-Zimmer-Wohnung in Prenzlauer Berg",
+      "rooms": 3,
+      "size_qm": 80,
+      "rent": null,
+      "price_per_sqm": null,
+      "district": "Prenzlauer Berg",
+      "plz": "10439",
+      "street": null,
+      "url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
+      "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
+      "source_name": "ohne-makler.net",
+      "found_at": "2026-12-10T20:18:02.558500+00:00",
+      "miss_reason": "miete_unklar",
+      "still_listed": true
+    },
+    {
+      "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::4|114.6||10117",
+      "title": "4-Zimmer Wohnung am Spittelmarkt",
+      "rooms": 4,
+      "size_qm": 114.6,
+      "rent": null,
+      "price_per_sqm": null,
+      "district": "Mitte",
+      "plz": "10117",
+      "street": null,
+      "url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
+      "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
+      "source_name": "ohne-makler.net",
+      "found_at": "2026-12-10T20:18:02.557804+00:00",
+      "miss_reason": "miete_unklar",
+      "still_listed": true
+    },
+    {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::3|92|1650|10557",
       "title": "Gegenüber Innenministerium - 3-Zi. /92 m² mit großem Balkon im 4. OG",
       "rooms": 3,
@@ -1318,7 +1349,8 @@
       "source_name": "immobilie1.de",
       "found_at": "2026-12-07T18:39:38.711903+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-10T20:26:41.679197+00:00"
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|105.2||10179",
@@ -1751,7 +1783,8 @@
       "rent_warm": 1831,
       "rent_kalt_geschaetzt": 1426,
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-10T20:26:41.679197+00:00"
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::3|87||10555",
@@ -1878,7 +1911,8 @@
       "rent_warm": 2500,
       "rent_kalt_geschaetzt": 2236,
       "miss_reason": "miete",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-10T20:26:41.679197+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|118|1890|10551",
@@ -2071,14 +2105,13 @@
       "source_name": "engelvoelkers.com",
       "found_at": "2026-10-27T15:28:06.297667+00:00",
       "miss_reason": "groesse",
-      "still_listed": false,
-      "gone_since": "2026-12-01T09:02:11.713169+00:00"
+      "still_listed": true
     }
   ],
   "time_online": {
     "kip.net": {
-      "median_hours": 327.8,
-      "samples": 8
+      "median_hours": 385.4,
+      "samples": 7
     },
     "inberlinwohnen.de": {
       "median_hours": 13.6,
@@ -2089,8 +2122,8 @@
       "samples": 6
     },
     "livinginberlin.de": {
-      "median_hours": 191.4,
-      "samples": 6
+      "median_hours": 39.4,
+      "samples": 3
     },
     "plaza-immobilien.de": {
       "median_hours": 417.4,
@@ -2105,8 +2138,8 @@
       "samples": 3
     },
     "immobilie1.de": {
-      "median_hours": 95.0,
-      "samples": 2
+      "median_hours": 169.7,
+      "samples": 3
     },
     "ohne-makler.net": {
       "median_hours": 190.3,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:26:41.679290+00:00",
+  "generated_at": "2026-12-10T20:38:54.443186+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -1168,8 +1168,7 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-10-26T22:36:26.521291+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-02T16:45:25.365849+00:00"
+      "still_listed": true
     }
   ],
   "near_misses": [
@@ -1331,8 +1330,7 @@
       "source_name": "kip.net",
       "found_at": "2026-12-07T21:09:11.630285+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-09T23:09:29.289233+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::3|87|1830|10555",
@@ -2110,8 +2108,8 @@
   ],
   "time_online": {
     "kip.net": {
-      "median_hours": 385.4,
-      "samples": 7
+      "median_hours": 285.6,
+      "samples": 6
     },
     "inberlinwohnen.de": {
       "median_hours": 13.6,

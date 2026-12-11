@@ -1003,5 +1003,9 @@
   ],
   "und Fasanenplatz 2, 10719, Berlin, Germany": {
     "miss_at": "2026-12-10T20:18:31.593021+00:00"
-  }
+  },
+  "Friedenau, 12161, Berlin, Germany": [
+    52.472075,
+    13.3296424
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:09:52.948335+00:00",
+  "generated_at": "2026-12-12T13:24:34.616043+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -355,8 +355,7 @@
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::4|114|2069|10405"
       ],
-      "still_listed": false,
-      "gone_since": "2026-12-11T01:01:03.964351+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.tela-immobilien.de/angebote-mietimmobilien::4|135|1831.0|",
@@ -1279,7 +1278,8 @@
       "source_name": "kip.net",
       "found_at": "2026-12-08T19:41:48.085535+00:00",
       "miss_reason": "groesse",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-12T13:24:34.615953+00:00"
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|92||10557",
@@ -1751,24 +1751,6 @@
       "gone_since": "2026-12-07T18:44:20.080319+00:00"
     },
     {
-      "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|101|2190|10179",
-      "title": "Exklusive 3-Zimmer zentral in Mitte mit Loggia",
-      "rooms": 3,
-      "size_qm": 101,
-      "rent": 2190,
-      "price_per_sqm": 21.7,
-      "district": "Mitte",
-      "plz": "10179",
-      "street": null,
-      "url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
-      "site_url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
-      "source_name": "kip.net",
-      "found_at": "2026-11-15T21:25:35.477271+00:00",
-      "miss_reason": "miete",
-      "still_listed": false,
-      "gone_since": "2026-11-28T09:20:28.772598+00:00"
-    },
-    {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::4|118|1890|10551",
       "title": "Stuckaltbau im Wiclefkiez, Sonnenbalkon, grün, ruhig, hohe Decken",
       "rooms": 4,
@@ -1873,7 +1855,8 @@
       "source_name": "kip.net",
       "found_at": "2026-11-12T22:49:30.107246+00:00",
       "miss_reason": "groesse",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-12T13:24:34.615953+00:00"
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::4|135||10707",
@@ -2110,8 +2093,8 @@
   ],
   "time_online": {
     "kip.net": {
-      "median_hours": 385.4,
-      "samples": 9
+      "median_hours": 285.6,
+      "samples": 8
     },
     "inberlinwohnen.de": {
       "median_hours": 13.6,

@@ -720,7 +720,12 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|82|1449|12527",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|35|750|13347",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|45|470|13589",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|78|2283|13086"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|78|2283|13086",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|16|684|10713",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|156|2800|10249",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|65|1220|12527",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|10|520|12557",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|50|1170|12557"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -3041,7 +3046,8 @@
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-31130-229.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20132-24.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-26305-9.html",
-    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-12886-43.html"
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-12886-43.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-31130-442.html"
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/58427637": [
     "https://portal.immobilienscout24.de/ergebnisliste/58427637::2|106|1500|hermsdorf",

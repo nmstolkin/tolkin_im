@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:44:01.606726+00:00",
+  "generated_at": "2026-12-12T01:09:52.948335+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -138,7 +138,8 @@
       "site_url": "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html",
       "source_name": "plaza-immobilien.de",
       "found_at": "2026-12-02T05:10:25.904917+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-12T01:09:52.948123+00:00"
     },
     {
       "key": "https://www.adler-group.com/suche/wohnung::3|92.5|1276|10559",
@@ -298,7 +299,8 @@
       "site_url": "https://www.livinginberlin.de/angebote/mieten",
       "source_name": "livinginberlin.de",
       "found_at": "2026-11-23T11:12:39.932982+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-12T01:09:52.948123+00:00"
     },
     {
       "key": "https://www.livinginberlin.de/angebote/mieten::3|100.5|1513|mitte",
@@ -388,8 +390,7 @@
       "site_url": "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html",
       "source_name": "plaza-immobilien.de",
       "found_at": "2026-11-18T13:36:39.322375+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-08T20:09:40.177201+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.habitare-immobilien.de/angebote::3|88.5|1699|10178",
@@ -1020,8 +1021,7 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-10-27T15:28:06.298159+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-11T11:16:53.077294+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::4|178||mitte",
@@ -1088,8 +1088,7 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-10-27T15:28:06.297703+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-11T11:16:53.077294+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::5.5|268||prenzlauer berg",
@@ -1280,8 +1279,7 @@
       "source_name": "kip.net",
       "found_at": "2026-12-08T19:41:48.085535+00:00",
       "miss_reason": "groesse",
-      "still_listed": false,
-      "gone_since": "2026-12-08T20:09:40.177355+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|92||10557",
@@ -1371,7 +1369,8 @@
       "source_name": "immobilie1.de",
       "found_at": "2026-12-07T18:39:38.711903+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-12T01:09:52.948246+00:00"
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|105.2||10179",
@@ -1658,8 +1657,7 @@
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-23T19:51:38.991470+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-11T11:16:53.077439+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|96.3||10179",
@@ -1824,8 +1822,7 @@
       "rent_warm": 2000,
       "rent_kalt_geschaetzt": 1739,
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-07T18:44:20.080319+00:00"
+      "still_listed": true
     },
     {
       "key": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::4|124||10719",
@@ -1876,8 +1873,7 @@
       "source_name": "kip.net",
       "found_at": "2026-11-12T22:49:30.107246+00:00",
       "miss_reason": "groesse",
-      "still_listed": false,
-      "gone_since": "2026-12-09T11:02:29.610546+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::4|135||10707",
@@ -1968,7 +1964,8 @@
       "source_name": "fineandmine.de",
       "found_at": "2026-11-09T15:50:30.960222+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-12T01:09:52.948246+00:00"
     },
     {
       "key": "https://guthmann.estate/de/immobilien/::https://guthmann.estate/de/immobilien/projekte/sophie-charlotten-strasse-22a/",
@@ -2058,24 +2055,6 @@
       "gone_since": "2026-12-03T09:14:19.831692+00:00"
     },
     {
-      "key": "https://www.core-berlin.de/vermietung::3|86.5||10115",
-      "title": "möbliertes Apartment nahe U-Bhf Schwarzkopfstraße",
-      "rooms": 3,
-      "size_qm": 86.5,
-      "rent": null,
-      "price_per_sqm": null,
-      "district": "Mitte",
-      "plz": "10115",
-      "street": "Wöhlertstraße 18",
-      "url": "https://www.core-berlin.de/vermietung",
-      "site_url": "https://www.core-berlin.de/vermietung",
-      "source_name": "core-berlin.de",
-      "found_at": "2026-11-07T18:23:39.597176+00:00",
-      "miss_reason": "groesse",
-      "still_listed": false,
-      "gone_since": "2026-11-27T17:03:18.447280+00:00"
-    },
-    {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|82|1990|10707",
       "title": "ERSTBEZUG - 3 Zimmer - Olivaer Platz",
       "rooms": 3,
@@ -2126,8 +2105,7 @@
       "source_name": "engelvoelkers.com",
       "found_at": "2026-10-27T15:28:06.297667+00:00",
       "miss_reason": "groesse",
-      "still_listed": false,
-      "gone_since": "2026-12-11T11:16:53.077439+00:00"
+      "still_listed": true
     }
   ],
   "time_online": {
@@ -2139,17 +2117,17 @@
       "median_hours": 13.6,
       "samples": 3
     },
+    "plaza-immobilien.de": {
+      "median_hours": 292.1,
+      "samples": 2
+    },
     "wbm.de": {
       "median_hours": 298.8,
       "samples": 6
     },
     "livinginberlin.de": {
       "median_hours": 39.4,
-      "samples": 3
-    },
-    "plaza-immobilien.de": {
-      "median_hours": 417.4,
-      "samples": 2
+      "samples": 4
     },
     "core-berlin.de": {
       "median_hours": 233.0,
@@ -2168,8 +2146,8 @@
       "samples": 2
     },
     "engelvoelkers.com": {
-      "median_hours": 566.2,
-      "samples": 13
+      "median_hours": 554.0,
+      "samples": 11
     },
     "caseaberlino.com": {
       "median_hours": 45.3,

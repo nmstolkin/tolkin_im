@@ -358,7 +358,9 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::1|30|870|10315",
     "https://www.kip.net/berlin/mieten/wohnungen/1::1.5|41|1080|13088",
     "https://www.kip.net/berlin/mieten/wohnungen/1::1|42|500|13587",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|57|1780|10243"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::2|57|1780|10243",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::2|56|1700|10625",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::4|172|2650|13156"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|66|500|12163",
@@ -707,7 +709,10 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|38|1100|10625",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|42|500|13587",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|91|570|12355",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|90|1048|10119"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|90|1048|10119",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|179|2950|13156",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|56|1700|10625",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|30|870|10315"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -1457,7 +1462,9 @@
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::3|65.7|1530|13055",
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::2|57.5|1335|13055",
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::3|105.5|1531|",
-    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::4|112.9|2640|frankfurt am main"
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::4|112.9|2640|frankfurt am main",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::1|47.3|1267|10557",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::2|50.9|1350|10557"
   ],
   "https://www.mueller-merkle.de/projekte/wasserstadt-berlin-mitte/": [],
   "https://carat24-immobilien.de/zur-miete/": [],
@@ -1576,7 +1583,17 @@
     "https://www.grandcityproperty.de/wohnung-berlin::2|37|951|tegel",
     "https://www.grandcityproperty.de/wohnung-berlin::2|46|735|",
     "https://www.grandcityproperty.de/wohnung-berlin::2|74|2590|charlottenburg",
-    "https://www.grandcityproperty.de/wohnung-berlin::2|122|2001|wedding"
+    "https://www.grandcityproperty.de/wohnung-berlin::2|122|2001|wedding",
+    "https://www.grandcityproperty.de/wohnung-berlin::4|102|1161|berlin",
+    "https://www.grandcityproperty.de/wohnung-berlin::3|37|951|berlin",
+    "https://www.grandcityproperty.de/wohnung-berlin::4|77|520|berlin",
+    "https://www.grandcityproperty.de/wohnung-berlin::3|99|953|berlin",
+    "https://www.grandcityproperty.de/wohnung-berlin::4|33|305|berlin",
+    "https://www.grandcityproperty.de/wohnung-berlin::1|69|615|berlin",
+    "https://www.grandcityproperty.de/wohnung-berlin::|42|525|rangsdorf",
+    "https://www.grandcityproperty.de/wohnung-berlin::6|47|375|berlin",
+    "https://www.grandcityproperty.de/wohnung-berlin::5|74|2590|berlin",
+    "https://www.grandcityproperty.de/wohnung-berlin::|122|2001|berlin"
   ],
   "https://www.hausverwaltung-bauriedel.de/de/wohungen-mieten.php": [
     "https://www.hausverwaltung-bauriedel.de/de/wohungen-mieten.php::1.5|||mahlsdorf",
@@ -1695,7 +1712,12 @@
     "https://www.kfh-hv.de/mieten/wohnen/::1|30.1||",
     "https://www.kfh-hv.de/mieten/wohnen/::3|71.8||sielkamp",
     "https://www.kfh-hv.de/mieten/wohnen/::3|76.5||marktplatz",
-    "https://www.kfh-hv.de/mieten/wohnen/::3|70.6||marktplatz"
+    "https://www.kfh-hv.de/mieten/wohnen/::3|70.6||marktplatz",
+    "https://www.kfh-hv.de/mieten/wohnen/::2|33.7||dortmund",
+    "https://www.kfh-hv.de/mieten/wohnen/::3|66.5||",
+    "https://www.kfh-hv.de/mieten/wohnen/::3|76.5||laatzen",
+    "https://www.kfh-hv.de/mieten/wohnen/::3|70.6||laatzen",
+    "https://www.kfh-hv.de/mieten/wohnen/::3|74.1||laatzen"
   ],
   "https://www.goodlifeimmobilien.de/wohnungsangebote": [],
   "https://www.ivd24immobilien.de/search-photon/?osm_id=62422&osm_key=place&osm_value=city&osm_postcode=&osm_lat=52.5170365&osm_long=13.3888599&nutzungsart_id=&vermarktungsart_id=10000000010&64c7e73484b8c=Berlin&search_term=Berlin&objektart_id=2&anzahl_zimmer=&preis_bis=&groesse_ab=&radius=0": [],
@@ -2015,7 +2037,8 @@
     "https://www.degewo.de/immosuche::1|53.9||mariengrün",
     "https://www.degewo.de/immosuche::1|43.6||lankwitz",
     "https://www.degewo.de/immosuche::1|35.4||gropiusstadt",
-    "https://www.degewo.de/immosuche::2|52.9||lankwitz"
+    "https://www.degewo.de/immosuche::2|52.9||lankwitz",
+    "https://www.degewo.de/immosuche::2|63.3||marzahn süd"
   ],
   "https://www.buwog-immobilientreuhand.de/immobilien?&property_search%5Bresult_count_only%5D=true&property_search%5Bmarketing_type%5D=rent&property_search%5Bproperty_type%5D=flat&property_search%5Bminimum_total_size%5D=0&property_search%5Bmaximum_total_size%5D=241&property_search%5Bminimum_rent_price%5D=0&property_search%5Bmaximum_rent_price%5D=4165&property_search%5Bzip_code%5D=12527,12555": [],
   "https://stadtundland.de/mieten/": [
@@ -2635,7 +2658,9 @@
     "https://immonexxt.com/de/mietangebote-wohnen::3|79.8|1129|berlin",
     "https://immonexxt.com/de/mietangebote-wohnen::3|73.5|1099|berlin",
     "https://immonexxt.com/de/mietangebote-wohnen::2|68.8|1199|berlin",
-    "https://immonexxt.com/de/mietangebote-wohnen::2|67.8|847.8|berlin"
+    "https://immonexxt.com/de/mietangebote-wohnen::2|67.8|847.8|berlin",
+    "https://immonexxt.com/de/mietangebote-wohnen::3|88|1188|erfurt",
+    "https://immonexxt.com/de/mietangebote-wohnen::1|36.1|506|erfurt"
   ],
   "http://www.esta-haus.de/index.php?option=com_estateagent&act=cat&task=showCE&id=1": [
     "http://www.esta-haus.de/index.php?option=com_estateagent&act=cat&task=showCE&id=1::3||405|letter",
@@ -2821,7 +2846,8 @@
     "https://hihc.de/angebote/#/list1::|507.4|9082.8|charlottenburg",
     "https://hihc.de/angebote/#/list1::|253.7|4541.4|charlottenburg",
     "https://hihc.de/angebote/#/list1::pflegeimmobilie / betreutes wohnen in dresden",
-    "https://hihc.de/angebote/#/list1::pflegeheim (100+ plätze) in bayern"
+    "https://hihc.de/angebote/#/list1::pflegeheim (100+ plätze) in bayern",
+    "https://hihc.de/angebote/#/list1::|128.0|2047.2|prenzlauer berg"
   ],
   "https://tki.berlin/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart=wohnen&typ&ort=berlin&objekt-id#038;vermarktungsart=miete&nutzungsart=wohnen&typ&ort=berlin&objekt-id": [],
   "https://akzent-info.de/angebote_2/": [],
@@ -3003,7 +3029,11 @@
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-12812-24.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-14555-262.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-14555-566.html",
-    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::2|65.8|838.8|12207"
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::2|65.8|838.8|12207",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-31130-229.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20132-24.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-26305-9.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-12886-43.html"
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/58427637": [
     "https://portal.immobilienscout24.de/ergebnisliste/58427637::2|106|1500|hermsdorf",
@@ -3881,7 +3911,8 @@
     "https://fineandmine.de/immobilien/::https://fineandmine.de/immobilien/wohnung-etagenwohnung-in-berlin-mieten-fam-108387/",
     "https://fineandmine.de/immobilien/::https://fineandmine.de/immobilien/wohnung-eigentumswohnung-etagenwohnung-in-berlin-kaufen-fam-108431/",
     "https://fineandmine.de/immobilien/::https://fineandmine.de/immobilien/wohnung-etagenwohnung-in-berlin-mieten-fam-108412/",
-    "https://fineandmine.de/immobilien/::https://fineandmine.de/immobilien/wohnung-etagenwohnung-in-berlin-mieten-fam-108398/"
+    "https://fineandmine.de/immobilien/::https://fineandmine.de/immobilien/wohnung-etagenwohnung-in-berlin-mieten-fam-108398/",
+    "https://fineandmine.de/immobilien/::https://fineandmine.de/immobilien/wohnung-etagenwohnung-in-berlin-mieten-fam-108302/"
   ],
   "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte": [
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::2|107||mitte",
@@ -4413,7 +4444,8 @@
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::3|87|1830|10555",
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::5|213|5050|10711",
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::2|78|1400|14057",
-    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::1|40|476|10719"
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::1|40|476|10719",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::2|78||14057"
   ],
   "https://www.immobilie1.de/immobilien/berlin/berlin-schoeneberg/wohnung/mieten": [
     "https://www.immobilie1.de/immobilien/berlin/berlin-schoeneberg/wohnung/mieten::1|43|950|10717",
@@ -4611,7 +4643,8 @@
     "https://fineandmine.de/immobilien/feed/::https://fineandmine.de/immobilien/wohnung-etagenwohnung-in-berlin-mieten-fam-108415/",
     "https://fineandmine.de/immobilien/feed/::https://fineandmine.de/immobilien/wohnung-etagenwohnung-in-berlin-mieten-fam-108387/",
     "https://fineandmine.de/immobilien/feed/::https://fineandmine.de/immobilien/wohnung-etagenwohnung-in-berlin-mieten-fam-108412/",
-    "https://fineandmine.de/immobilien/feed/::https://fineandmine.de/immobilien/wohnung-etagenwohnung-in-berlin-mieten-fam-108398/"
+    "https://fineandmine.de/immobilien/feed/::https://fineandmine.de/immobilien/wohnung-etagenwohnung-in-berlin-mieten-fam-108398/",
+    "https://fineandmine.de/immobilien/feed/::https://fineandmine.de/immobilien/wohnung-etagenwohnung-in-berlin-mieten-fam-108302/"
   ],
   "http://www.mika-immobilien.de/vermietung-wohnung/": [
     "http://www.mika-immobilien.de/vermietung-wohnung/::4.5|154|2656.5|westend",

@@ -511,25 +511,10 @@
     52.5111756,
     13.4064476
   ],
-  "Juri-Gagarin-Ring 156, Berlin, Germany": {
-    "miss_at": "2026-11-13T22:46:03.497529+00:00"
-  },
   "Schmollerstraße 65, Berlin, Germany": [
     52.4885419,
     13.4458201
   ],
-  "Anna-Amalie-Straße 7, Berlin, Germany": {
-    "miss_at": "2026-11-13T22:46:06.445255+00:00"
-  },
-  "Anna-Amalie-Straße 8, Berlin, Germany": {
-    "miss_at": "2026-11-13T22:46:07.768541+00:00"
-  },
-  "Happelstraße 41, Berlin, Germany": {
-    "miss_at": "2026-11-13T22:46:08.975601+00:00"
-  },
-  "Eichenring 48, Berlin, Germany": {
-    "miss_at": "2026-11-14T13:43:50.101814+00:00"
-  },
   "Robert-Stolz-Str. 11, Berlin, Germany": {
     "miss_at": "2026-11-17T00:57:35.328472+00:00"
   },
@@ -1016,5 +1001,9 @@
   "Ku´Damm, 10711, Berlin, Germany": [
     52.4963291,
     13.2867702
+  ],
+  "Mudrastraße 11, 12249, Berlin, Germany": [
+    52.4290236,
+    13.3558057
   ]
 }

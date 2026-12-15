@@ -42,41 +42,40 @@
     "run_type": "voll"
   },
   "schnell": {
-    "generated_at": "2026-12-12T23:16:56.305459+00:00",
-    "listings_seen": 369,
+    "generated_at": "2026-12-15T03:58:04.801534+00:00",
+    "listings_seen": 350,
     "matches": 0,
     "rejected": {
       "zeitmiete": 7,
-      "moebliert": 27,
-      "zimmer": 153,
-      "groesse": 193,
-      "miete": 168,
+      "moebliert": 29,
+      "zimmer": 138,
+      "groesse": 186,
+      "miete": 161,
       "wbs": 29,
-      "lage": 49,
-      "wg_zimmer": 5,
+      "lage": 47,
+      "wg_zimmer": 8,
       "miete_unklar": 45,
       "gewerbe": 6,
-      "lage_unklar": 4
+      "lage_unklar": 3
     },
-    "rejected_total": 686,
+    "rejected_total": 659,
     "sites_total": 20,
     "sites_with_errors": 0,
     "ohne_ki": 2,
-    "aus_cache": 12,
+    "aus_cache": 0,
     "vorfilter": 1,
-    "ki_aufrufe": 6,
+    "ki_aufrufe": 24,
     "ki_abgeschnitten": 0,
     "quellen_nach_art": {
-      "cache": 12,
-      "ki": 5,
+      "ki": 17,
       "feed": 1,
-      "browser_uebersprungen": 1,
+      "browser_uebersprungen": 2,
       "vorfilter": 1,
       "json-ld": 1
     },
-    "near_misses": 11,
+    "near_misses": 8,
     "quota_exhausted": false,
-    "laufzeit_min": 1.0,
+    "laufzeit_min": 2.7,
     "run_type": "schnell"
   }
 }

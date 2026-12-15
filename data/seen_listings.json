@@ -367,7 +367,11 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|70|679|12247",
     "https://www.kip.net/berlin/mieten/wohnungen/1::3|85|1450|10318",
     "https://www.kip.net/berlin/mieten/wohnungen/1::3|74|1440|13088",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|65|1100|13585"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::2|65|1100|13585",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::2|51|1446|13086",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::2|64|1350|10179",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::3|100||10627",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::1|64|760|13409"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|66|500|12163",
@@ -728,7 +732,10 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|156|2800|10249",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|65|1220|12527",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|10|520|12557",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|50|1170|12557"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|50|1170|12557",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|65|1888|10627",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|87|1566|14055",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|60|1200|12555"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -1481,7 +1488,8 @@
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::3|105.5|1531|",
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::4|112.9|2640|frankfurt am main",
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::1|47.3|1267|10557",
-    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::2|50.9|1350|10557"
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::2|50.9|1350|10557",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::3|109.5|2580|10557"
   ],
   "https://www.mueller-merkle.de/projekte/wasserstadt-berlin-mitte/": [],
   "https://carat24-immobilien.de/zur-miete/": [],
@@ -1610,7 +1618,8 @@
     "https://www.grandcityproperty.de/wohnung-berlin::|42|525|rangsdorf",
     "https://www.grandcityproperty.de/wohnung-berlin::6|47|375|berlin",
     "https://www.grandcityproperty.de/wohnung-berlin::5|74|2590|berlin",
-    "https://www.grandcityproperty.de/wohnung-berlin::|122|2001|berlin"
+    "https://www.grandcityproperty.de/wohnung-berlin::|122|2001|berlin",
+    "https://www.grandcityproperty.de/wohnung-berlin::1|29|457|"
   ],
   "https://www.hausverwaltung-bauriedel.de/de/wohungen-mieten.php": [
     "https://www.hausverwaltung-bauriedel.de/de/wohungen-mieten.php::1.5|||mahlsdorf",
@@ -1734,7 +1743,15 @@
     "https://www.kfh-hv.de/mieten/wohnen/::3|66.5||",
     "https://www.kfh-hv.de/mieten/wohnen/::3|76.5||laatzen",
     "https://www.kfh-hv.de/mieten/wohnen/::3|70.6||laatzen",
-    "https://www.kfh-hv.de/mieten/wohnen/::3|74.1||laatzen"
+    "https://www.kfh-hv.de/mieten/wohnen/::3|74.1||laatzen",
+    "https://www.kfh-hv.de/mieten/wohnen/::2|47.7||",
+    "https://www.kfh-hv.de/mieten/wohnen/::2|50.9||",
+    "https://www.kfh-hv.de/mieten/wohnen/::4|125||",
+    "https://www.kfh-hv.de/mieten/wohnen/::3|64.8||",
+    "https://www.kfh-hv.de/mieten/wohnen/::1|29.8||",
+    "https://www.kfh-hv.de/mieten/wohnen/::2.5|79||",
+    "https://www.kfh-hv.de/mieten/wohnen/::3|59.8||",
+    "https://www.kfh-hv.de/mieten/wohnen/::4|87.9||12555"
   ],
   "https://www.goodlifeimmobilien.de/wohnungsangebote": [],
   "https://www.ivd24immobilien.de/search-photon/?osm_id=62422&osm_key=place&osm_value=city&osm_postcode=&osm_lat=52.5170365&osm_long=13.3888599&nutzungsart_id=&vermarktungsart_id=10000000010&64c7e73484b8c=Berlin&search_term=Berlin&objektart_id=2&anzahl_zimmer=&preis_bis=&groesse_ab=&radius=0": [],
@@ -2055,7 +2072,9 @@
     "https://www.degewo.de/immosuche::1|43.6||lankwitz",
     "https://www.degewo.de/immosuche::1|35.4||gropiusstadt",
     "https://www.degewo.de/immosuche::2|52.9||lankwitz",
-    "https://www.degewo.de/immosuche::2|63.3||marzahn süd"
+    "https://www.degewo.de/immosuche::2|63.3||marzahn süd",
+    "https://www.degewo.de/immosuche::2|50.4||oberschöneweide",
+    "https://www.degewo.de/immosuche::2|42.5||rudow"
   ],
   "https://www.buwog-immobilientreuhand.de/immobilien?&property_search%5Bresult_count_only%5D=true&property_search%5Bmarketing_type%5D=rent&property_search%5Bproperty_type%5D=flat&property_search%5Bminimum_total_size%5D=0&property_search%5Bmaximum_total_size%5D=241&property_search%5Bminimum_rent_price%5D=0&property_search%5Bmaximum_rent_price%5D=4165&property_search%5Bzip_code%5D=12527,12555": [],
   "https://stadtundland.de/mieten/": [
@@ -2160,7 +2179,8 @@
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::4|91|589|12629",
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|69|450|12629",
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::5|96|727|12685",
-    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::5|100|830|10315"
+    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::5|100|830|10315",
+    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::1|38|340|13589"
   ],
   "https://imw-wus.de/": [
     "https://imw-wus.de/::4|121|2900|10707",
@@ -2452,7 +2472,8 @@
     "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::1.5|45|1200|berlin",
     "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::1.5|45||berlin",
     "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::1.5|45||",
-    "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::3|104|1500|dahlem"
+    "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::3|104|1500|dahlem",
+    "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::8|152.4||"
   ],
   "https://www.mj-immobilien.de/mietangebote-in-berlin.html": [],
   "https://www.gottschau-immobilien.de/miete.xhtml": [],
@@ -2528,7 +2549,9 @@
     "https://www.gesobau.de/mieten/wohnungssuche/::4|90.1||12629",
     "https://www.gesobau.de/mieten/wohnungssuche/::6|181.7||13187",
     "https://www.gesobau.de/mieten/wohnungssuche/::1|22.1||13437",
-    "https://www.gesobau.de/mieten/wohnungssuche/::1|23.9||13437"
+    "https://www.gesobau.de/mieten/wohnungssuche/::1|23.9||13437",
+    "https://www.gesobau.de/mieten/wohnungssuche/::2|66.7||13158",
+    "https://www.gesobau.de/mieten/wohnungssuche/::3|95.8||13158"
   ],
   "https://immonexxt.com/de/mietangebote-wohnen": [
     "https://immonexxt.com/de/mietangebote-wohnen::3|75.5|949|berlin",
@@ -3057,7 +3080,20 @@
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20132-24.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-26305-9.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-12886-43.html",
-    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-31130-442.html"
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-31130-442.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-14555-239.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-31125-574.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20320-72.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-12782-22.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10101-30.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10262-14.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10316-13.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-11330-39.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-24031-134.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-24041-11.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1910-33120-45.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-31100-39.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-31110-120.html"
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/58427637": [
     "https://portal.immobilienscout24.de/ergebnisliste/58427637::2|106|1500|hermsdorf",
@@ -4294,7 +4330,11 @@
     "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2|61.0||12169",
     "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2.5|66.1||13587",
     "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2|54.7||13587",
-    "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::1.5|52.3||14197"
+    "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::1.5|52.3||14197",
+    "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2.5|65.8||13587",
+    "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2.5|62.5||13587",
+    "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::1.5|50.6||13587",
+    "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2|53.6||14059"
   ],
   "https://abg-paradies.de/wohnungsangebote/": [],
   "https://www.bwv-zk.de/wohnen-bauen/vermietungsangebote.html": [],
@@ -4329,7 +4369,8 @@
     "https://portal.immobilienscout24.de/ergebnisliste/92830022::3|76.6|954|köpenick",
     "https://portal.immobilienscout24.de/ergebnisliste/92830022::3|87.3|1950|westend",
     "https://portal.immobilienscout24.de/ergebnisliste/92830022::5|157.3|2150|reinickendorf",
-    "https://portal.immobilienscout24.de/ergebnisliste/92830022::2|43.1|1125|westend"
+    "https://portal.immobilienscout24.de/ergebnisliste/92830022::2|43.1|1125|westend",
+    "https://portal.immobilienscout24.de/ergebnisliste/92830022::2.5|73.2|890.7|köpenick"
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/80994727/1?sid=vsbj3s4otoa9fq2jff6c483n13": [],
   "https://www.von-poll.com/de/wohnung-mieten/berlin": [
@@ -4394,7 +4435,9 @@
     "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien::2|58|1163|10999",
     "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien::2|71|1379|12059",
     "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien::4|126|1400|10249",
-    "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien::3|86|1719|10999"
+    "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien::3|86|1719|10999",
+    "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien::1|37|509|10555",
+    "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien::2|56|650|12247"
   ],
   "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten": [
     "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|42||10117",
@@ -4495,7 +4538,8 @@
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::5|213|5050|10711",
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::2|78|1400|14057",
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::1|40|476|10719",
-    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::2|78||14057"
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::2|78||14057",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::1|37||10555"
   ],
   "https://www.immobilie1.de/immobilien/berlin/berlin-schoeneberg/wohnung/mieten": [
     "https://www.immobilie1.de/immobilien/berlin/berlin-schoeneberg/wohnung/mieten::1|43|950|10717",
@@ -4585,7 +4629,8 @@
     "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::2|60||10585",
     "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::2|60|1100|10585",
     "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::1|40|476|10719",
-    "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::3|115|2219|10115"
+    "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::3|115|2219|10115",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::1|37|509|10555"
   ],
   "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten": [
     "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::5|198|4950|10117",

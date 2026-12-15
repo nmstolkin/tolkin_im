@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:26:41.709697+00:00",
+  "generated_at": "2026-12-15T10:09:19.090498+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -283,7 +283,8 @@
       "source_name": "livinginberlin.de",
       "found_at": "2026-11-23T11:12:39.933193+00:00",
       "frei_ab": "sofort",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-15T10:09:19.090303+00:00"
     },
     {
       "key": "https://www.livinginberlin.de/angebote/mieten::3|103.4|1810|mitte",
@@ -316,7 +317,8 @@
       "site_url": "https://www.livinginberlin.de/angebote/mieten",
       "source_name": "livinginberlin.de",
       "found_at": "2026-11-23T11:12:39.932875+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-15T10:09:19.090303+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|82|1990|10707",
@@ -1232,7 +1234,8 @@
       "source_name": "ohne-makler.net",
       "found_at": "2026-12-10T20:18:02.557804+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-15T10:09:19.090429+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::3|92|1650|10557",
@@ -1892,24 +1895,6 @@
       "gone_since": "2026-12-10T20:26:41.679197+00:00"
     },
     {
-      "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|118|1890|10551",
-      "title": "Etagenwohnung Typ Stuckaltbau im Wiclefkiez, Sonnenbalkon, grün, ruhig, hohe Decken",
-      "rooms": 4,
-      "size_qm": 118,
-      "rent": 1890,
-      "price_per_sqm": 16.0,
-      "district": "Wiclefkiez",
-      "plz": "10551",
-      "street": null,
-      "url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
-      "site_url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
-      "source_name": "kip.net",
-      "found_at": "2026-11-09T23:49:44.323329+00:00",
-      "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-01T09:02:11.713169+00:00"
-    },
-    {
       "key": "https://fineandmine.de/immobilien/::https://fineandmine.de/immobilien/wohnung-eigentumswohnung-etagenwohnung-in-berlin-kaufen-fam-108418/",
       "title": "4 Zimmer Wohnung mit Balkon in Charlottenburg",
       "rooms": 4,
@@ -2068,8 +2053,8 @@
       "samples": 6
     },
     "livinginberlin.de": {
-      "median_hours": 39.4,
-      "samples": 4
+      "median_hours": 242.7,
+      "samples": 6
     },
     "plaza-immobilien.de": {
       "median_hours": 493.5,

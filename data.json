@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:03:46.475772+00:00",
+  "generated_at": "2026-12-16T03:30:12.560180+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -45,8 +45,7 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-12-09T10:51:09.293754+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-11T11:16:53.077294+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|80||10439",
@@ -428,8 +427,7 @@
       "found_at": "2026-11-15T21:38:41.009628+00:00",
       "rent_warm": 1831,
       "rent_kalt_geschaetzt": 1426,
-      "still_listed": false,
-      "gone_since": "2026-12-15T04:26:41.709458+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.mueller-merkle.de/projekte/europacity-ensembles/::4|125.3|1628|",
@@ -653,8 +651,7 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-07T18:52:40.744055+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-15T04:26:41.709458+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::4|178||mitte",
@@ -704,8 +701,7 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-07T18:52:40.743943+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-15T04:26:41.709458+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::3|154||mitte",
@@ -721,8 +717,7 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-07T18:52:40.743894+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-15T04:26:41.709458+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::3|205||mitte",
@@ -1184,6 +1179,40 @@
   ],
   "near_misses": [
     {
+      "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|99|1432|14059",
+      "title": "Dreieinhalb Zimmer Altbauwohnung mit Balkon in Charlottenburg",
+      "rooms": 4,
+      "size_qm": 99,
+      "rent": 1432,
+      "price_per_sqm": 14.5,
+      "district": "Charlottenburg",
+      "plz": "14059",
+      "street": null,
+      "url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
+      "site_url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
+      "source_name": "kip.net",
+      "found_at": "2026-12-16T03:22:42.925659+00:00",
+      "miss_reason": "lage_unklar",
+      "still_listed": true
+    },
+    {
+      "key": "https://www.kip.net/berlin/mieten/wohnungen/1::4|99|1432|14059",
+      "title": "Dreieinhalb Zimmer Altbauwohnung mit Balkon in Charlottenburg",
+      "rooms": 4,
+      "size_qm": 99,
+      "rent": 1432,
+      "price_per_sqm": 14.5,
+      "district": "Charlottenburg",
+      "plz": "14059",
+      "street": null,
+      "url": "https://www.kip.net/berlin/mieten/wohnungen/1",
+      "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
+      "source_name": "kip.net",
+      "found_at": "2026-12-16T03:19:09.326752+00:00",
+      "miss_reason": "lage_unklar",
+      "still_listed": true
+    },
+    {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::3.5|76|1892|10439",
       "title": "Barrierefreies Zuhause mit 3,5 Zimmern in Berlin zentral gelegen",
       "rooms": 3.5,
@@ -1252,8 +1281,7 @@
       "source_name": "kip.net",
       "found_at": "2026-12-08T19:52:59.553369+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-11T11:16:53.077439+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::3|83|2150|10117",
@@ -1270,8 +1298,7 @@
       "source_name": "immobilie1.de",
       "found_at": "2026-12-08T19:42:24.753812+00:00",
       "miss_reason": "miete",
-      "still_listed": false,
-      "gone_since": "2026-12-09T11:02:29.610546+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::4|76|1892|10439",
@@ -1288,8 +1315,7 @@
       "source_name": "kip.net",
       "found_at": "2026-12-08T19:41:48.085535+00:00",
       "miss_reason": "groesse",
-      "still_listed": false,
-      "gone_since": "2026-12-15T04:26:41.709612+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|92||10557",
@@ -1400,7 +1426,8 @@
       "rent_warm": 2440.64,
       "rent_kalt_geschaetzt": 2125,
       "miss_reason": "miete",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-16T03:30:12.560089+00:00"
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|120.8||10179",
@@ -1419,7 +1446,8 @@
       "rent_warm": 2580.15,
       "rent_kalt_geschaetzt": 2218,
       "miss_reason": "miete",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-16T03:30:12.560089+00:00"
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3.5|75.7||10439",
@@ -1546,8 +1574,7 @@
       "rent_warm": 2132,
       "rent_kalt_geschaetzt": 1883,
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-15T04:26:41.709612+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.flatbee.de/wohnung-mieten-berlin::3|83|2150|10117",
@@ -1582,7 +1609,8 @@
       "source_name": "immobilie1.de",
       "found_at": "2026-11-25T18:28:00.450526+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-16T03:30:12.560089+00:00"
     },
     {
       "key": "https://www.flatbee.de/wohnung-mieten-berlin::3|90|2340|10117",
@@ -1654,7 +1682,8 @@
       "rent_warm": 2427.77,
       "rent_kalt_geschaetzt": 2139,
       "miss_reason": "miete",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-16T03:30:12.560089+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|78|1972|10439",
@@ -1763,8 +1792,7 @@
       "rent_warm": 1831,
       "rent_kalt_geschaetzt": 1426,
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-15T04:26:41.709612+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::3|87||10555",
@@ -1944,7 +1972,8 @@
       "source_name": "imw-wus.de",
       "found_at": "2026-11-09T15:29:57.390884+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-16T03:30:12.560089+00:00"
     },
     {
       "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
@@ -2037,8 +2066,8 @@
   ],
   "time_online": {
     "kip.net": {
-      "median_hours": 505.8,
-      "samples": 9
+      "median_hours": 517.1,
+      "samples": 8
     },
     "ohne-makler.net": {
       "median_hours": 152.8,
@@ -2069,12 +2098,12 @@
       "samples": 3
     },
     "immobilie1.de": {
-      "median_hours": 169.7,
-      "samples": 3
+      "median_hours": 95.0,
+      "samples": 2
     },
     "engelvoelkers.com": {
-      "median_hours": 644.5,
-      "samples": 14
+      "median_hours": 554.0,
+      "samples": 11
     },
     "caseaberlino.com": {
       "median_hours": 45.3,

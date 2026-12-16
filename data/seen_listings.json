@@ -753,7 +753,12 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2.5|60|780|10557",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|30|750|12489",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|36||12169",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|77|1310|12524"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|77|1310|12524",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|66||10711",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|81|1600|10179",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|87|1213|13589",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|81|1288|14059",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|90|1575|12555"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -2156,7 +2161,13 @@
     "https://www.agas-immobilien.de/immobilien/::2|47|1350|friedrichshain",
     "https://www.agas-immobilien.de/immobilien/::2|46|1450|",
     "https://www.agas-immobilien.de/immobilien/::3|61|1820|",
-    "https://www.agas-immobilien.de/immobilien/::|82|2518|"
+    "https://www.agas-immobilien.de/immobilien/::|82|2518|",
+    "https://www.agas-immobilien.de/immobilien/::|61|1820|",
+    "https://www.agas-immobilien.de/immobilien/::|250|5351|",
+    "https://www.agas-immobilien.de/immobilien/::|78|1800|",
+    "https://www.agas-immobilien.de/immobilien/::|54|1490|",
+    "https://www.agas-immobilien.de/immobilien/::|141|3600|",
+    "https://www.agas-immobilien.de/immobilien/::|46|1450|"
   ],
   "https://immodo-berlin.de/immobilien/": [],
   "https://www.beckerundkries.de/mietende/angebote-wohnen/": [
@@ -2213,7 +2224,8 @@
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::5|100|830|10315",
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::1|38|340|13589",
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::1.5|44|509|12559",
-    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::2|65|694|13587"
+    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::2|65|694|13587",
+    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|85|820|12349"
   ],
   "https://imw-wus.de/": [
     "https://imw-wus.de/::4|121|2900|10707",
@@ -4470,7 +4482,8 @@
     "https://www.von-poll.com/de/wohnung-mieten/berlin::https://www.von-poll.com/de/expose/berlin-treptow-koepenick/moderne-3-zimmer-etagenwohnung-mit-hochwertiger-ausstattung-und-balkon-78001561057",
     "https://www.von-poll.com/de/wohnung-mieten/berlin::https://www.von-poll.com/de/expose/berlin-city-west/tradition-pur-luxurios-kernsaniert-zum-erstbezug-nur-wenige-schritte-vom-kurfurstendamm-entfernt-158001573487",
     "https://www.von-poll.com/de/wohnung-mieten/berlin::https://www.von-poll.com/de/expose/berlin-treptow-koepenick/altbaucharme-neu-erleben-erstbezug-nach-sanierung-4-zimmer-mietwohnung-mit-2-balkonen-terrasse-78001448445",
-    "https://www.von-poll.com/de/wohnung-mieten/berlin::https://www.von-poll.com/de/expose/berlin-prenzlauer-berg/sofort-bezugsfrei-helle-3-zimmer-wohnung-mit-2-balkonen-aufzug-und-moderner-ausstattung-in-pankow-451001221637"
+    "https://www.von-poll.com/de/wohnung-mieten/berlin::https://www.von-poll.com/de/expose/berlin-prenzlauer-berg/sofort-bezugsfrei-helle-3-zimmer-wohnung-mit-2-balkonen-aufzug-und-moderner-ausstattung-in-pankow-451001221637",
+    "https://www.von-poll.com/de/wohnung-mieten/berlin::https://www.von-poll.com/de/expose/koenigs-wusterhausen/sonnige-3-zimmer-wohnung-mit-terrasse-und-eigenem-garten-in-zeesen-206001583311"
   ],
   "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien": [
     "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien::4|135||10707",
@@ -4500,7 +4513,8 @@
     "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien::4|126|1400|10249",
     "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien::3|86|1719|10999",
     "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien::1|37|509|10555",
-    "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien::2|56|650|12247"
+    "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien::2|56|650|12247",
+    "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien::2|72|878|10555"
   ],
   "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten": [
     "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|42||10117",
@@ -4602,7 +4616,9 @@
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::2|78|1400|14057",
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::1|40|476|10719",
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::2|78||14057",
-    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::1|37||10555"
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::1|37||10555",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::2|72|878|10555",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::1|37|509|10555"
   ],
   "https://www.immobilie1.de/immobilien/berlin/berlin-schoeneberg/wohnung/mieten": [
     "https://www.immobilie1.de/immobilien/berlin/berlin-schoeneberg/wohnung/mieten::1|43|950|10717",

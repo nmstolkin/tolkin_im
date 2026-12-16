@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:04:13.909562+00:00",
+  "generated_at": "2026-12-16T18:13:37.936473+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -14,6 +14,21 @@
     ]
   },
   "matches": [
+    {
+      "key": "https://www.berlinhaus.com/mietangebote/::https://www.berlinhaus.com/mietangebote/",
+      "title": "Viel Platz für die ganze Familie – 6-Zimmer-Wohnung mit Balkon",
+      "rooms": 6,
+      "size_qm": 122.16,
+      "rent": 1399,
+      "price_per_sqm": 11.5,
+      "district": "Bärenkämpen",
+      "plz": null,
+      "street": "Leibnizstr. 1",
+      "url": "https://www.berlinhaus.com/mietangebote/",
+      "site_url": "https://www.berlinhaus.com/mietangebote/",
+      "source_name": "berlinhaus.com",
+      "found_at": "2026-12-16T18:12:52.465850+00:00"
+    },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::4|126|2100|13127",
       "title": "Charmante 4-Zimmer-Wohnung in Französisch Buchholz",
@@ -1184,6 +1199,22 @@
     }
   ],
   "near_misses": [
+    {
+      "key": "https://www.berlinhaus.com/mietangebote/::https://www.berlinhaus.com/mietangebote/",
+      "title": "Erstbezug in eines der exklusivsten Dachgeschosse am Kurfürstendamm",
+      "rooms": null,
+      "size_qm": 700,
+      "rent": null,
+      "price_per_sqm": null,
+      "district": "Charlottenburg",
+      "plz": "10707",
+      "street": "Kurfürstendamm 185",
+      "url": "https://www.berlinhaus.com/mietangebote/",
+      "site_url": "https://www.berlinhaus.com/mietangebote/",
+      "source_name": "berlinhaus.com",
+      "found_at": "2026-12-16T18:12:00.370593+00:00",
+      "miss_reason": "miete_unklar"
+    },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3.5|99.2||14059",
       "title": "Dreieinhalb Zimmer Altbauwohnung mit Balkon in Charlottenburg",

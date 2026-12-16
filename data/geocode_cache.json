@@ -1017,5 +1017,161 @@
   "Berlin-Spandau, 13587, Berlin, Germany": [
     52.5347694,
     13.1956287
+  ],
+  "14059 Berlin, 14059, Berlin, Germany": {
+    "miss_at": "2026-12-16T18:10:59.889526+00:00"
+  },
+  "13589 Berlin, 13589, Berlin, Germany": [
+    52.5451556,
+    13.1562905
+  ],
+  "13088 Berlin, 13088, Berlin, Germany": [
+    52.5589879,
+    13.4877549
+  ],
+  "13086 Berlin, 13086, Berlin, Germany": [
+    52.5567489,
+    13.4484295
+  ],
+  "12051 Berlin, 12051, Berlin, Germany": [
+    52.4811497,
+    13.4353501
+  ],
+  "12557 Berlin, 12557, Berlin, Germany": [
+    52.4161941,
+    13.5825206
+  ],
+  "12527 Berlin, 12527, Berlin, Germany": [
+    52.4161941,
+    13.5825206
+  ],
+  "12559 Berlin, 12559, Berlin, Germany": [
+    52.4161941,
+    13.5825206
+  ],
+  "Gumbertstr. 180-182, Berlin, Germany": {
+    "miss_at": "2026-12-16T18:11:50.852717+00:00"
+  },
+  "Goltzstraße 38, 12307, Berlin, Germany": [
+    52.3869076,
+    13.4090465
+  ],
+  "Uhlandstr. 88/90, 10717, Berlin, Germany": [
+    52.493296,
+    13.3234672
+  ],
+  "Deichstr. 48/50, Berlin, Germany": {
+    "miss_at": "2026-12-16T18:11:55.779599+00:00"
+  },
+  "Karl-Marx-Str. 188, 12043, Berlin, Germany": [
+    52.4734058,
+    13.4405484
+  ],
+  "Wilhelmstr. 20, Berlin, Germany": [
+    52.5031924,
+    13.3883155
+  ],
+  "Kurfürstendamm 185, 10707, Berlin, Germany": [
+    52.5005713,
+    13.3144765
+  ],
+  "Kaiserdamm 40, 14057, Berlin, Germany": [
+    52.5097985,
+    13.2746316
+  ],
+  "Rheinstr. 23, 12161, Berlin, Germany": [
+    52.4683322,
+    13.3315785
+  ],
+  "Hermannstr. 256-258, 12049, Berlin, Germany": [
+    52.4860364,
+    13.4245294
+  ],
+  "Potsdamer Str. 68, 10785, Berlin, Germany": [
+    52.5048732,
+    13.3664487
+  ],
+  "Holtenklinkerstr. 3B, Berlin, Germany": {
+    "miss_at": "2026-12-16T18:12:08.069492+00:00"
+  },
+  "Caspar-David-Friedrich-Straße 12, Berlin, Germany": {
+    "miss_at": "2026-12-16T18:12:09.807541+00:00"
+  },
+  "Schöneberger Ufer 59, 10785, Berlin, Germany": [
+    52.5056134,
+    13.3659977
+  ],
+  "Schloßallee 24 c, Berlin, Germany": [
+    52.5834193,
+    13.4278675
+  ],
+  "Berliner Str. 1-3/Clayallee 356, 14169, Berlin, Germany": {
+    "miss_at": "2026-12-16T18:12:16.002148+00:00"
+  },
+  "Markt 2/3, 13597, Berlin, Germany": [
+    52.5370546,
+    13.2042425
+  ],
+  "Hansastr. 37, Berlin, Germany": [
+    52.5507449,
+    13.4760282
+  ],
+  "Demianiplatz 10, Berlin, Germany": {
+    "miss_at": "2026-12-16T18:12:20.685820+00:00"
+  },
+  "Potsdamer Str. 70, 10785, Berlin, Germany": [
+    52.5046189,
+    13.366602
+  ],
+  "Königstr. 12, Berlin, Germany": [
+    52.4330476,
+    13.2504207
+  ],
+  "Mainzer Landstr. 405, Berlin, Germany": {
+    "miss_at": "2026-12-16T18:12:27.230327+00:00"
+  },
+  "Radilostraße 21, Berlin, Germany": {
+    "miss_at": "2026-12-16T18:12:28.907276+00:00"
+  },
+  "Lilienthalstr. 27, Berlin, Germany": [
+    52.4875938,
+    13.4080968
+  ],
+  "Lilienthalstr. 25, Berlin, Germany": [
+    52.4868206,
+    13.4079901
+  ],
+  "Bei der Apostelkirche 12, Berlin, Germany": {
+    "miss_at": "2026-12-16T18:12:37.712152+00:00"
+  },
+  "Rahlstedter Str. 70, Berlin, Germany": {
+    "miss_at": "2026-12-16T18:12:39.336441+00:00"
+  },
+  "Kieler Str. 389a, Berlin, Germany": [
+    52.5242585,
+    13.6308288
+  ],
+  "Am Finkenacker 8, Berlin, Germany": {
+    "miss_at": "2026-12-16T18:12:42.353622+00:00"
+  },
+  "Liebigstr. 3f, Berlin, Germany": [
+    52.5186639,
+    13.4576357
+  ],
+  "Leibnizstr. 1, Berlin, Germany": [
+    52.5141349,
+    13.3152729
+  ],
+  "Liebigstr. 3c, Berlin, Germany": [
+    52.5164584,
+    13.457112
+  ],
+  "Albrechtstr. 11, 12165, Berlin, Germany": [
+    52.4554663,
+    13.3250092
+  ],
+  "Mariendorfer Damm 69, 12109, Berlin, Germany": [
+    52.4465168,
+    13.3858901
   ]
 }

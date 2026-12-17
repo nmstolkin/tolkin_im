@@ -164,3 +164,15 @@ def test_plz_statt_umkreis_uebergeht_geocodierung_nicht(monkeypatch):
     l = basis(plz="14057", street="Kaiserdamm 100", title="Wohnung Charlottenburg")
     ok, g = k.matches_criteria(l)
     assert not ok and g == ["lage"]
+
+
+def test_polygon_sauber_hat_keine_kreuzungen():
+    quadrat = [[52.50, 13.30], [52.50, 13.40], [52.55, 13.40], [52.55, 13.30]]
+    assert k.polygon_ueberschneidungen(quadrat) == []
+
+
+def test_polygon_schleife_wird_erkannt():
+    # Schleife: Punkte 1 und 3 vertauscht -> Kanten kreuzen sich
+    schleife = [[52.50, 13.30], [52.55, 13.40], [52.55, 13.30], [52.50, 13.40]]
+    assert k.polygon_ueberschneidungen(schleife) != []
+

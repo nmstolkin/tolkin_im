@@ -659,6 +659,14 @@ def _lade_config():
     print(f"Aktive Kriterien: {c['min_rooms']}+ Zimmer, {c['min_size_qm']}+ qm, "
           f"{c['min_rent']}-{c['max_rent']} €, Gebiete: "
           f"{[a for a, an in c['areas'].items() if an]}")
+    ca = c.get("custom_area") or {}
+    if ca.get("enabled"):
+        kreuzungen = kriterien.polygon_ueberschneidungen(ca.get("points"))
+        if kreuzungen:
+            print(f"WARNUNG: Eigenes Gebiet überschneidet sich selbst "
+                  f"({len(kreuzungen)} Kreuzung(en), Kanten {kreuzungen[:4]}). "
+                  f"Adressen im Gebiet können fälschlich als 'Lage außerhalb' "
+                  f"aussortiert werden - Gebiet in der App neu zeichnen.")
     S["cooldown"] = bool(config.get("cooldown_enabled", DEFAULT_COOLDOWN_ENABLED))
     S["ki_cache"] = bool(config.get("ki_cache", True))
     S["cache_h"] = float(config.get("ki_cache_stunden", KI_CACHE_STUNDEN))

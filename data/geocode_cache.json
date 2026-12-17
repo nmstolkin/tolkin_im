@@ -1177,5 +1177,18 @@
   ],
   "10318 Berlin, 10318, Berlin, Germany": {
     "miss_at": "2026-12-17T00:59:44.778436+00:00"
+  },
+  "Dolgenseestr. 9b, 10319, Berlin, Germany": [
+    52.4935492,
+    13.5073898
+  ],
+  "Juri-Gagarin-Ring 156, Berlin, Germany": {
+    "miss_at": "2026-12-17T14:47:04.935279+00:00"
+  },
+  "Anna-Amalie-Straße 7, Berlin, Germany": {
+    "miss_at": "2026-12-17T14:47:06.363418+00:00"
+  },
+  "Anna-Amalie-Straße 8, Berlin, Germany": {
+    "miss_at": "2026-12-17T14:47:08.198372+00:00"
   }
 }

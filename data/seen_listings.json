@@ -1521,7 +1521,11 @@
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::4|112.9|2640|frankfurt am main",
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::1|47.3|1267|10557",
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::2|50.9|1350|10557",
-    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::3|109.5|2580|10557"
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::3|109.5|2580|10557",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::4|114.4|1676|",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::2|59.0|845|",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::2|65.5|1820|12051",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::2|66.9|1850|12051"
   ],
   "https://www.mueller-merkle.de/projekte/wasserstadt-berlin-mitte/": [],
   "https://carat24-immobilien.de/zur-miete/": [],
@@ -2490,7 +2494,8 @@
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|59.8||10439",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|82.5||13595",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|74.8||12107",
-    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|64.8||13599"
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|64.8||13599",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|53.2||10319"
   ],
   "https://www.wegner-immoconsult.de/vermietung": [],
   "https://ar-immobilien.de/immobilienangebote.html": [],
@@ -2614,7 +2619,8 @@
     "https://www.gesobau.de/mieten/wohnungssuche/::1|45.1||12629",
     "https://www.gesobau.de/mieten/wohnungssuche/::2|66.6||13158",
     "https://www.gesobau.de/mieten/wohnungssuche/::1|23.0||12627",
-    "https://www.gesobau.de/mieten/wohnungssuche/::1|23.1||12627"
+    "https://www.gesobau.de/mieten/wohnungssuche/::1|23.1||12627",
+    "https://www.gesobau.de/mieten/wohnungssuche/::1|44.8||12629"
   ],
   "https://immonexxt.com/de/mietangebote-wohnen": [
     "https://immonexxt.com/de/mietangebote-wohnen::3|75.5|949|berlin",
@@ -4150,7 +4156,8 @@
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::5|289||mitte",
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::4|149||mitte",
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::4|99||moabit",
-    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::2|56||moabit"
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::2|56||moabit",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::2|67||mitte"
   ],
   "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg": [
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::6|212||wilmersdorf",

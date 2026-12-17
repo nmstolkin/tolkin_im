@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:32:47.719389+00:00",
+  "generated_at": "2026-12-17T14:52:04.625579+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -1210,7 +1210,8 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-10-26T22:36:26.521291+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-17T14:52:04.625397+00:00"
     }
   ],
   "near_misses": [
@@ -1229,7 +1230,8 @@
       "source_name": "ohne-makler.net",
       "found_at": "2026-12-17T12:50:35.860051+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-17T14:52:04.625516+00:00"
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|81.0|1288|14059",
@@ -1246,7 +1248,8 @@
       "source_name": "ohne-makler.net",
       "found_at": "2026-12-17T12:50:35.859624+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-17T14:52:04.625516+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|81|1288|14059",
@@ -1300,8 +1303,7 @@
       "rent_warm": 1566,
       "rent_kalt_geschaetzt": 1269,
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-17T10:29:41.720845+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|99|1432|14059",
@@ -1390,8 +1392,7 @@
       "source_name": "ohne-makler.net",
       "found_at": "2026-12-10T20:18:02.557804+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-17T10:29:41.720845+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::3|92|1650|10557",
@@ -1703,7 +1704,8 @@
       "source_name": "immobilie1.de",
       "found_at": "2026-11-25T18:28:00.450526+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-17T14:52:04.625516+00:00"
     },
     {
       "key": "https://www.flatbee.de/wohnung-mieten-berlin::3|90|2340|10117",
@@ -2125,8 +2127,8 @@
   ],
   "time_online": {
     "kip.net": {
-      "median_hours": 359.7,
-      "samples": 8
+      "median_hours": 505.8,
+      "samples": 9
     },
     "ohne-makler.net": {
       "median_hours": 152.8,

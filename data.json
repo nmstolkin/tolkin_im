@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:52:04.625579+00:00",
+  "generated_at": "2026-12-17T19:53:18.075573+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -14,6 +14,41 @@
     ]
   },
   "matches": [
+    {
+      "key": "https://inberlinwohnen.de/wohnungsfinder/::3|89.1|1731.8|10439",
+      "title": "Dachgeschoss mit offener Küche",
+      "rooms": 3,
+      "size_qm": 89.13,
+      "rent": 1731.8,
+      "price_per_sqm": 19.4,
+      "district": "Pankow",
+      "plz": "10439",
+      "street": "Schönhauser Allee 102",
+      "url": "https://inberlinwohnen.de/wohnungsfinder/",
+      "site_url": "https://inberlinwohnen.de/wohnungsfinder/",
+      "source_name": "inberlinwohnen.de",
+      "found_at": "2026-12-17T19:52:22.551921+00:00",
+      "rent_warm": 2028.8,
+      "frei_ab": "01.12.2026"
+    },
+    {
+      "key": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|89.1||10439",
+      "title": "Schönhauser Allee 102",
+      "rooms": 3,
+      "size_qm": 89.13,
+      "rent": null,
+      "price_per_sqm": 19.8,
+      "district": "Prenzlauer Berg",
+      "plz": "10439",
+      "street": "Schönhauser Allee 102",
+      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung",
+      "site_url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung",
+      "source_name": "gewobag.de",
+      "found_at": "2026-12-17T19:52:11.284864+00:00",
+      "rent_warm": 2028.8,
+      "rent_kalt_geschaetzt": 1761,
+      "frei_ab": "01.12.2026"
+    },
     {
       "key": "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::3||2011|10115",
       "title": "Ruhig wohnen in Mitte: 3 Zimmer im Neubau-Gartenhaus mit zwei Balkonen und Einbauküche",

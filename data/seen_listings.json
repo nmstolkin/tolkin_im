@@ -759,7 +759,8 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|81|1600|10179",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|87|1213|13589",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|81|1288|14059",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|90|1575|12555"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|90|1575|12555",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|124|3399|14199"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -1564,7 +1565,8 @@
     "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::||990|13469",
     "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::2||1120|13086",
     "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::|||13469",
-    "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::||1074|13469"
+    "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::||1074|13469",
+    "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::3||2011|10115"
   ],
   "https://www.woelki-pm.de/#nean": [
     "https://www.woelki-pm.de/#nean::|67||kreuzberg",
@@ -1650,7 +1652,9 @@
     "https://www.grandcityproperty.de/wohnung-berlin::|122|2001|berlin",
     "https://www.grandcityproperty.de/wohnung-berlin::1|29|457|",
     "https://www.grandcityproperty.de/wohnung-berlin::2|29|457|potsdam",
-    "https://www.grandcityproperty.de/wohnung-berlin::2|46|735|potsdam"
+    "https://www.grandcityproperty.de/wohnung-berlin::2|46|735|potsdam",
+    "https://www.grandcityproperty.de/wohnung-berlin::2|37|951|",
+    "https://www.grandcityproperty.de/wohnung-berlin::2|99|953|alt-friedrichsfeld"
   ],
   "https://www.hausverwaltung-bauriedel.de/de/wohungen-mieten.php": [
     "https://www.hausverwaltung-bauriedel.de/de/wohungen-mieten.php::1.5|||mahlsdorf",
@@ -1953,7 +1957,8 @@
     "https://www.livinginberlin.de/angebote/mieten::3|79.8|1099|",
     "https://www.livinginberlin.de/angebote/mieten::2|73.1|1249|rüdersdorf",
     "https://www.livinginberlin.de/angebote/mieten::2|56|1499|prenzlauer berg",
-    "https://www.livinginberlin.de/angebote/mieten::5|121.4|1499|steglitz"
+    "https://www.livinginberlin.de/angebote/mieten::5|121.4|1499|steglitz",
+    "https://www.livinginberlin.de/angebote/mieten::3|64.3|719|neuenhagen"
   ],
   "https://www.degewo.de/immosuche": [
     "https://www.degewo.de/immosuche::1|45.5||köpenick",
@@ -3151,7 +3156,9 @@
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-31100-39.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-31110-120.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-31100-1.html",
-    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-31110-292.html"
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-31110-292.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-14564-15.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20603-64.html"
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/58427637": [
     "https://portal.immobilienscout24.de/ergebnisliste/58427637::2|106|1500|hermsdorf",
@@ -3842,7 +3849,8 @@
     "https://www.adler-group.com/suche/wohnung::1|36.5||14558",
     "https://www.adler-group.com/suche/wohnung::2|62.2||12351",
     "https://www.adler-group.com/suche/wohnung::2|63.5||12207",
-    "https://www.adler-group.com/suche/wohnung::1|37.4||14109"
+    "https://www.adler-group.com/suche/wohnung::1|37.4||14109",
+    "https://www.adler-group.com/suche/wohnung::2|55.0|503|10319"
   ],
   "https://www.berlinhaus.com/mietangebote/": [
     "https://www.berlinhaus.com/mietangebote/::2|56.2|729.6|40227",
@@ -4415,7 +4423,8 @@
     "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2.5|65.8||13587",
     "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2.5|62.5||13587",
     "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::1.5|50.6||13587",
-    "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2|53.6||14059"
+    "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2|53.6||14059",
+    "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2|49||13587"
   ],
   "https://abg-paradies.de/wohnungsangebote/": [],
   "https://www.bwv-zk.de/wohnen-bauen/vermietungsangebote.html": [],
@@ -4715,7 +4724,8 @@
     "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::2|60|1100|10585",
     "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::1|40|476|10719",
     "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::3|115|2219|10115",
-    "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::1|37|509|10555"
+    "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::1|37|509|10555",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::2|72|878|10555"
   ],
   "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten": [
     "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::5|198|4950|10117",

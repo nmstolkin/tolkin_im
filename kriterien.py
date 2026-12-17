@@ -217,6 +217,30 @@ def point_in_polygon(lat, lon, polygon_points):
     return inside
 
 
+def polygon_ueberschneidungen(polygon_points):
+    """Paare (i, j) von Kanten, die sich kreuzen. Leer = Polygon ist sauber.
+
+    Ein selbst gezeichnetes Gebiet mit gekreuzten Kanten bekommt bei der
+    Even-odd-Pruefung in point_in_polygon "Loecher": Adressen mitten im
+    Gebiet gelten dann als ausserhalb."""
+    pts = polygon_points or []
+    n = len(pts)
+
+    def ccw(a, b, c):
+        return (c[0] - a[0]) * (b[1] - a[1]) - (b[0] - a[0]) * (c[1] - a[1])
+
+    treffer = []
+    for i in range(n):
+        a, b = pts[i], pts[(i + 1) % n]
+        for j in range(i + 2, n):
+            if i == 0 and j == n - 1:   # Schlusskante grenzt an Kante 0
+                continue
+            c, d = pts[j], pts[(j + 1) % n]
+            if ccw(a, c, d) * ccw(b, c, d) < 0 and ccw(a, b, c) * ccw(a, b, d) < 0:
+                treffer.append((i, j))
+    return treffer
+
+
 # ---------------------------------------------------------------------------
 # Geocoding (OpenStreetMap: Nominatim, Rueckfall Photon)
 # ---------------------------------------------------------------------------

@@ -1,6 +1,6 @@
 # Wohnungssuche Berlin
 
-Überwacht automatisch 123 Hausverwaltungs-/Makler-Webseiten in Berlin auf neue
+Überwacht automatisch rund 150 Hausverwaltungs-/Makler-Webseiten in Berlin auf neue
 Mietwohnungsinserate und schickt bei Treffern eine Push-Benachrichtigung ans
 iPhone.
 
@@ -19,7 +19,7 @@ dir eine Push-Nachricht, sobald etwas Passendes gefunden wurde.
 ### Schritt 1: GitHub-Repository anlegen
 1. Auf [github.com](https://github.com) kostenlos registrieren, falls noch
    nicht vorhanden.
-2. Neues **privates** Repository anlegen, z. B. `immo-watcher`.
+2. Neues **öffentliches** Repository anlegen (nötig für GitHub Pages im kostenlosen Tarif, siehe Hinweis in Schritt 4), z. B. `immo-watcher`.
 3. Alle Dateien aus diesem Ordner in das Repository hochladen (per
    Drag&Drop im Browser über "Add file → Upload files", oder per `git push`,
    falls du mit Git vertraut bist).

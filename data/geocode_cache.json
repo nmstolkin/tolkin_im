@@ -515,9 +515,6 @@
     52.4885419,
     13.4458201
   ],
-  "Robert-Stolz-Str. 11, Berlin, Germany": {
-    "miss_at": "2026-11-17T00:57:35.328472+00:00"
-  },
   "Münchener Str., Berlin, Germany": [
     52.4949263,
     13.3418183
@@ -1177,5 +1174,8 @@
   "Spandauer Forst, 13589, Berlin, Germany": [
     52.5699102,
     13.1864076
-  ]
+  ],
+  "10318 Berlin, 10318, Berlin, Germany": {
+    "miss_at": "2026-12-17T00:59:44.778436+00:00"
+  }
 }

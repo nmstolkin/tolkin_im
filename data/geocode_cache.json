@@ -1190,5 +1190,16 @@
   },
   "Anna-Amalie-Straße 8, Berlin, Germany": {
     "miss_at": "2026-12-17T14:47:08.198372+00:00"
-  }
+  },
+  "Ottomar-Geschke-Straße 25A, 12555, Berlin, Germany": [
+    52.4479949,
+    13.5647265
+  ],
+  "Falkensee - Finkenkrug, Berlin, Germany": {
+    "miss_at": "2026-12-18T13:10:00.799241+00:00"
+  },
+  "Rheinstr. 22, 12161, Berlin, Germany": [
+    52.468429,
+    13.3316981
+  ]
 }

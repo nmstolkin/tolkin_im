@@ -1201,5 +1201,12 @@
   "Rheinstr. 22, 12161, Berlin, Germany": [
     52.468429,
     13.3316981
-  ]
+  ],
+  "Langer-See-Straße 9, 13599, Berlin, Germany": [
+    52.5583735,
+    13.2252279
+  ],
+  "Juri-Gagarin-Ring 154, Berlin, Germany": {
+    "miss_at": "2026-12-18T14:33:44.379257+00:00"
+  }
 }

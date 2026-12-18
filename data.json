@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:12:03.329734+00:00",
+  "generated_at": "2026-12-18T14:33:44.457493+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -30,7 +30,8 @@
       "found_at": "2026-12-17T19:52:22.551921+00:00",
       "rent_warm": 2028.8,
       "frei_ab": "01.12.2026",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-18T14:33:44.457288+00:00"
     },
     {
       "key": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|89.1||10439",
@@ -49,7 +50,8 @@
       "rent_warm": 2028.8,
       "rent_kalt_geschaetzt": 1761,
       "frei_ab": "01.12.2026",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-18T14:33:44.457288+00:00"
     },
     {
       "key": "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::3||2011|10115",
@@ -427,8 +429,7 @@
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::4|114|2069|10405"
       ],
-      "still_listed": false,
-      "gone_since": "2026-12-12T23:37:47.408714+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.tela-immobilien.de/angebote-mietimmobilien::4|135|1831.0|",
@@ -924,8 +925,7 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-11-06T16:08:11.487455+00:00",
-      "still_listed": false,
-      "gone_since": "2026-11-27T17:53:37.877908+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|120.7||10179",
@@ -1301,8 +1301,7 @@
       "source_name": "kip.net",
       "found_at": "2026-12-16T18:33:38.055469+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-17T12:56:14.695639+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.berlinhaus.com/mietangebote/::https://www.berlinhaus.com/mietangebote/",
@@ -1356,8 +1355,7 @@
       "source_name": "kip.net",
       "found_at": "2026-12-16T03:22:42.925659+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-16T11:04:13.909477+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::4|99|1432|14059",
@@ -2155,16 +2153,20 @@
     }
   ],
   "time_online": {
+    "inberlinwohnen.de": {
+      "median_hours": 16.2,
+      "samples": 4
+    },
+    "gewobag.de": {
+      "median_hours": 10.1,
+      "samples": 2
+    },
     "kip.net": {
-      "median_hours": 505.8,
-      "samples": 9
+      "median_hours": 213.6,
+      "samples": 7
     },
     "ohne-makler.net": {
       "median_hours": 152.8,
-      "samples": 3
-    },
-    "inberlinwohnen.de": {
-      "median_hours": 13.6,
       "samples": 3
     },
     "plaza-immobilien.de": {

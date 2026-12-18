@@ -1,1 +1,5 @@
-{}
+{
+  "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten": "500 Server Error: Internal Server Error for url: https://www.immobilie1.de",
+  "https://www.immobilie1.de/immobilien/berlin/berlin-schoeneberg/wohnung/mieten": "500 Server Error: Internal Server Error for url: https://www.immobilie1.de",
+  "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten": "500 Server Error: Internal Server Error for url: https://www.immobilie1.de"
+}

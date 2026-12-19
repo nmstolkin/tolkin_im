@@ -395,7 +395,9 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|50|1170|12557",
     "https://www.kip.net/berlin/mieten/wohnungen/1::4|118|2200|12524",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|81|1600|10179",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|41|1080|13088"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::2|41|1080|13088",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::2|66|1369|10585",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::1|13|375|14057"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|66|500|12163",
@@ -782,7 +784,9 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|41|1080|13088",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|95|1895|12557",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|85|1450|10318",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|128|2600|10243"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|128|2600|10243",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|64|760|13409",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|13|375|14057"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",

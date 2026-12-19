@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:47:48.171907+00:00",
+  "generated_at": "2026-12-19T18:01:12.373462+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -447,8 +447,7 @@
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::4|114|2069|10405"
       ],
-      "still_listed": false,
-      "gone_since": "2026-12-19T15:57:32.408220+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.tela-immobilien.de/angebote-mietimmobilien::4|135|1831.0|",
@@ -1284,8 +1283,7 @@
       "source_name": "kip.net",
       "found_at": "2026-12-19T13:42:22.222868+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-19T15:57:32.408331+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|82.4|1310|14059",
@@ -1302,7 +1300,8 @@
       "source_name": "ohne-makler.net",
       "found_at": "2026-12-19T13:28:27.767609+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-19T18:01:12.373387+00:00"
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3.5|99.2|1432|14059",
@@ -2213,8 +2212,8 @@
       "samples": 4
     },
     "kip.net": {
-      "median_hours": 591.8,
-      "samples": 9
+      "median_hours": 402.7,
+      "samples": 8
     },
     "ohne-makler.net": {
       "median_hours": 152.8,

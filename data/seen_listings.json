@@ -835,10 +835,6 @@
     "https://www.core-berlin.de/vermietung::2|62.5||10247"
   ],
   "https://inberlinwohnen.de/wohnungsfinder/": [
-    "https://inberlinwohnen.de/wohnungsfinder/::2|65.9|803.5|12587",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|49|347.9|13053",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|50|424.1|10365",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|60|1002|10319",
     "https://inberlinwohnen.de/wohnungsfinder/::3|76|1238.8|10319",
     "https://inberlinwohnen.de/wohnungsfinder/::3|76|1216|10319",
     "https://inberlinwohnen.de/wohnungsfinder/::3|76|1269.2|10319",
@@ -1234,7 +1230,11 @@
     "https://inberlinwohnen.de/wohnungsfinder/::3|79.0|824.3|12353",
     "https://inberlinwohnen.de/wohnungsfinder/::1|37.5|309.1|12053",
     "https://inberlinwohnen.de/wohnungsfinder/::3|74.0|1221.3|13599",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|122.4|2227.3|10709"
+    "https://inberlinwohnen.de/wohnungsfinder/::1|122.4|2227.3|10709",
+    "https://inberlinwohnen.de/wohnungsfinder/::4|84|1428|10367",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|45.1|705.4|12439",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|84.9|1400.7|13599",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|59.9|987.5|13599"
   ],
   "https://www.wbm.de/wohnungen-berlin/angebote/": [
     "https://www.wbm.de/wohnungen-berlin/angebote/::4|99.0||10179",
@@ -2516,7 +2516,9 @@
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|64.8||13599",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|53.2||10319",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|89.1||10439",
-    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|63.8||13057"
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|63.8||13057",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|84.9||13599",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|74.0||13599"
   ],
   "https://www.wegner-immoconsult.de/vermietung": [],
   "https://ar-immobilien.de/immobilienangebote.html": [],
@@ -3530,7 +3532,13 @@
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|66||10585",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|65|2000|10627",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1.5|34||10551",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1|42|500|13587"
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1|42|500|13587",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1.5|36.8|899|12524",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|76|990|10707",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::4|118|2200|12524",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|95|1895|12557",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|67.6||12205",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|82.4|1310|14059"
   ],
   "https://www.flatbee.de/wohnung-mieten-berlin": [
     "https://www.flatbee.de/wohnung-mieten-berlin::2||552|10967",
@@ -4633,7 +4641,9 @@
     "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|61||10243",
     "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|54||10117",
     "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|71||10117",
-    "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|60|1450|10249"
+    "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|60|1450|10249",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|60||10249",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::3|83||10117"
   ],
   "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten": [
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::6|203|3427|10589",

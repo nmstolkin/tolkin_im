@@ -1205,5 +1205,21 @@
   ],
   "Juri-Gagarin-Ring 154, Berlin, Germany": {
     "miss_at": "2026-12-18T14:33:44.379257+00:00"
-  }
+  },
+  "Langer-See-Str. 8, 13599, Berlin, Germany": [
+    52.5585611,
+    13.2257802
+  ],
+  "Langer-See-Str. 9, 13599, Berlin, Germany": [
+    52.5583735,
+    13.2252279
+  ],
+  "Elli-Voigt-Straße 24, 10367, Berlin, Germany": [
+    52.5307379,
+    13.4842861
+  ],
+  "Langer-See-Straße 8, 13599, Berlin, Germany": [
+    52.5585611,
+    13.2257802
+  ]
 }

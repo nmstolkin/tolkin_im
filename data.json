@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:56:03.215750+00:00",
+  "generated_at": "2026-12-19T13:29:19.123796+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -14,6 +14,23 @@
     ]
   },
   "matches": [
+    {
+      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::3|83||10117",
+      "title": "Großer Sonnen-Balkon! Gut geschnittene 3 Zimmer Wohnung mit ca. 82m² und EBK in Mitte!",
+      "rooms": 3,
+      "size_qm": 83,
+      "rent": null,
+      "price_per_sqm": 22.9,
+      "district": "Mitte",
+      "plz": "10117",
+      "street": null,
+      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten",
+      "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten",
+      "source_name": "immobilie1.de",
+      "found_at": "2026-12-19T13:28:33.141624+00:00",
+      "rent_warm": 2150,
+      "rent_kalt_geschaetzt": 1901
+    },
     {
       "key": "https://inberlinwohnen.de/wohnungsfinder/::3|89.1|1731.8|10439",
       "title": "Dachgeschoss mit offener Küche",
@@ -1250,6 +1267,22 @@
     }
   ],
   "near_misses": [
+    {
+      "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|82.4|1310|14059",
+      "title": "3-Zimmer Dachgeschosswohnung in Charlottenburg",
+      "rooms": 3,
+      "size_qm": 82.37,
+      "rent": 1310,
+      "price_per_sqm": 15.9,
+      "district": "Charlottenburg",
+      "plz": "14059",
+      "street": null,
+      "url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
+      "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
+      "source_name": "ohne-makler.net",
+      "found_at": "2026-12-19T13:28:27.767609+00:00",
+      "miss_reason": "lage_unklar"
+    },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3.5|99.2|1432|14059",
       "title": "Dreieinhalb Zimmer Altbauwohnung mit Balkon in Charlottenburg",

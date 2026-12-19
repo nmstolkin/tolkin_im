@@ -389,7 +389,9 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::3|87|1260|14169",
     "https://www.kip.net/berlin/mieten/wohnungen/1::1|16|684|12459",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|66||10711",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|46|713|12689"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::2|46|713|12689",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::1|37|1070|10243",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::3|82|1310|14059"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|66|500|12163",
@@ -771,7 +773,9 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|66|1369|10585",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|16|684|12459",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|37|1070|10243",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|87|1260|14169"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|87|1260|14169",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|76|990|10707",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|41|1080|13088"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -1568,7 +1572,8 @@
     "https://aden-immo.com/immobilien-berlin/wohnung-mieten/::https://aden-immo.com/de/expose/be-fe-52/penthouse-maisonette-mit-dachterrasse-blick-auf-die-zionskirche-voll-moebliert-ab-sofort/",
     "https://aden-immo.com/immobilien-berlin/wohnung-mieten/::https://aden-immo.com/de/expose/ko-th-37/exklusives-vollmoebliertes-loft-mit-grosszuegiger-suedwest-terrasse-in-berlin-friedrichshain/",
     "https://aden-immo.com/immobilien-berlin/wohnung-mieten/::https://aden-immo.com/de/expose/be-ha-30/moderne-moeblierte-city-wohnung-in-der-haubachstrasse-4-og/",
-    "https://aden-immo.com/immobilien-berlin/wohnung-mieten/::https://aden-immo.com/de/expose/ca-ge-01/city-apartment-mit-balkon-zentral-wohnen-fuer-1-100-e-all-in/"
+    "https://aden-immo.com/immobilien-berlin/wohnung-mieten/::https://aden-immo.com/de/expose/ca-ge-01/city-apartment-mit-balkon-zentral-wohnen-fuer-1-100-e-all-in/",
+    "https://aden-immo.com/immobilien-berlin/wohnung-mieten/::https://aden-immo.com/de/expose/foe-st-07/moebliert-an-der-karl-marx-allee-2-zimmer-mit-blick-6-og-mit-aufzug-1-680-e-alles-inklusive/"
   ],
   "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/": [
     "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/"
@@ -1677,7 +1682,9 @@
     "https://www.grandcityproperty.de/wohnung-berlin::2|37|951|",
     "https://www.grandcityproperty.de/wohnung-berlin::2|99|953|alt-friedrichsfeld",
     "https://www.grandcityproperty.de/wohnung-berlin::4|99|953|berlin",
-    "https://www.grandcityproperty.de/wohnung-berlin::3|77|520|berlin"
+    "https://www.grandcityproperty.de/wohnung-berlin::3|77|520|berlin",
+    "https://www.grandcityproperty.de/wohnung-berlin::3|77|520|",
+    "https://www.grandcityproperty.de/wohnung-berlin::3|99|953|alt-friedrichsfeld"
   ],
   "https://www.hausverwaltung-bauriedel.de/de/wohungen-mieten.php": [
     "https://www.hausverwaltung-bauriedel.de/de/wohungen-mieten.php::1.5|||mahlsdorf",
@@ -1813,7 +1820,12 @@
     "https://www.kfh-hv.de/mieten/wohnen/::1|39.7||",
     "https://www.kfh-hv.de/mieten/wohnen/::3|72.4||",
     "https://www.kfh-hv.de/mieten/wohnen/::2|50.9||frankfurt am main",
-    "https://www.kfh-hv.de/mieten/wohnen/::3|59.8||vehlefanz"
+    "https://www.kfh-hv.de/mieten/wohnen/::3|59.8||vehlefanz",
+    "https://www.kfh-hv.de/mieten/wohnen/::1|14.6||",
+    "https://www.kfh-hv.de/mieten/wohnen/::1|22.4||zentrum",
+    "https://www.kfh-hv.de/mieten/wohnen/::1|18.2||",
+    "https://www.kfh-hv.de/mieten/wohnen/::1|31.8||",
+    "https://www.kfh-hv.de/mieten/wohnen/::3|72||lütgendortmund"
   ],
   "https://www.goodlifeimmobilien.de/wohnungsangebote": [],
   "https://www.ivd24immobilien.de/search-photon/?osm_id=62422&osm_key=place&osm_value=city&osm_postcode=&osm_lat=52.5170365&osm_long=13.3888599&nutzungsart_id=&vermarktungsart_id=10000000010&64c7e73484b8c=Berlin&search_term=Berlin&objektart_id=2&anzahl_zimmer=&preis_bis=&groesse_ab=&radius=0": [],
@@ -2139,7 +2151,11 @@
     "https://www.degewo.de/immosuche::2|50.4||oberschöneweide",
     "https://www.degewo.de/immosuche::2|42.5||rudow",
     "https://www.degewo.de/immosuche::1|56.0||brunnenviertel",
-    "https://www.degewo.de/immosuche::1|43.1||schlange"
+    "https://www.degewo.de/immosuche::1|43.1||schlange",
+    "https://www.degewo.de/immosuche::2|51.4||brunnenviertel",
+    "https://www.degewo.de/immosuche::2|40.4||friedrichshagen",
+    "https://www.degewo.de/immosuche::2|58.6||reinickendorf",
+    "https://www.degewo.de/immosuche::2|62.8||mariengrün"
   ],
   "https://www.buwog-immobilientreuhand.de/immobilien?&property_search%5Bresult_count_only%5D=true&property_search%5Bmarketing_type%5D=rent&property_search%5Bproperty_type%5D=flat&property_search%5Bminimum_total_size%5D=0&property_search%5Bmaximum_total_size%5D=241&property_search%5Bminimum_rent_price%5D=0&property_search%5Bmaximum_rent_price%5D=4165&property_search%5Bzip_code%5D=12527,12555": [],
   "https://stadtundland.de/mieten/": [
@@ -2800,7 +2816,10 @@
     "https://immonexxt.com/de/mietangebote-wohnen::2|68.8|1199|berlin",
     "https://immonexxt.com/de/mietangebote-wohnen::2|67.8|847.8|berlin",
     "https://immonexxt.com/de/mietangebote-wohnen::3|88|1188|erfurt",
-    "https://immonexxt.com/de/mietangebote-wohnen::1|36.1|506|erfurt"
+    "https://immonexxt.com/de/mietangebote-wohnen::1|36.1|506|erfurt",
+    "https://immonexxt.com/de/mietangebote-wohnen::1|36.1|506|",
+    "https://immonexxt.com/de/mietangebote-wohnen::3|88|1188|",
+    "https://immonexxt.com/de/mietangebote-wohnen::2|67.8|847.8|"
   ],
   "http://www.esta-haus.de/index.php?option=com_estateagent&act=cat&task=showCE&id=1": [
     "http://www.esta-haus.de/index.php?option=com_estateagent&act=cat&task=showCE&id=1::3||405|letter",
@@ -2987,7 +3006,8 @@
     "https://hihc.de/angebote/#/list1::|253.7|4541.4|charlottenburg",
     "https://hihc.de/angebote/#/list1::pflegeimmobilie / betreutes wohnen in dresden",
     "https://hihc.de/angebote/#/list1::pflegeheim (100+ plätze) in bayern",
-    "https://hihc.de/angebote/#/list1::|128.0|2047.2|prenzlauer berg"
+    "https://hihc.de/angebote/#/list1::|128.0|2047.2|prenzlauer berg",
+    "https://hihc.de/angebote/#/list1::|167.5|2640|"
   ],
   "https://tki.berlin/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart=wohnen&typ&ort=berlin&objekt-id#038;vermarktungsart=miete&nutzungsart=wohnen&typ&ort=berlin&objekt-id": [],
   "https://akzent-info.de/angebote_2/": [],
@@ -3196,7 +3216,8 @@
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-31110-292.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-14564-15.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20603-64.html",
-    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::2|69|1655.5|14163"
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::2|69|1655.5|14163",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-12691-57.html"
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/58427637": [
     "https://portal.immobilienscout24.de/ergebnisliste/58427637::2|106|1500|hermsdorf",
@@ -4878,7 +4899,8 @@
     "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten::1.5|44||13086",
     "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten::2|60||10249",
     "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten::3|115||10115",
-    "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten::2|42|1600|10557"
+    "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten::2|42|1600|10557",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten::2|61|1340|10243"
   ],
   "https://www.core-berlin.de/de/component/jea/?format=feed&type=rss": [],
   "https://vineta98.de/wohnungen/feed/": [],

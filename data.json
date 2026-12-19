@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:29:19.123796+00:00",
+  "generated_at": "2026-12-19T13:49:17.981224+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -29,7 +29,8 @@
       "source_name": "immobilie1.de",
       "found_at": "2026-12-19T13:28:33.141624+00:00",
       "rent_warm": 2150,
-      "rent_kalt_geschaetzt": 1901
+      "rent_kalt_geschaetzt": 1901,
+      "still_listed": true
     },
     {
       "key": "https://inberlinwohnen.de/wohnungsfinder/::3|89.1|1731.8|10439",
@@ -67,8 +68,7 @@
       "rent_warm": 2028.8,
       "rent_kalt_geschaetzt": 1761,
       "frei_ab": "01.12.2026",
-      "still_listed": false,
-      "gone_since": "2026-12-18T14:33:44.457288+00:00"
+      "still_listed": true
     },
     {
       "key": "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::3||2011|10115",
@@ -335,7 +335,8 @@
       "found_at": "2026-11-25T10:57:38.407976+00:00",
       "rent_warm": 2000,
       "rent_kalt_geschaetzt": 1700,
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-19T13:49:17.981002+00:00"
     },
     {
       "key": "https://www.core-berlin.de/vermietung::3|94.5||10439",
@@ -942,7 +943,8 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-11-06T16:08:11.487455+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-19T13:49:17.981002+00:00"
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|120.7||10179",
@@ -1111,8 +1113,7 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-10-27T15:28:06.298159+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-16T11:04:13.909333+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::4|178||mitte",
@@ -1268,6 +1269,23 @@
   ],
   "near_misses": [
     {
+      "key": "https://www.kip.net/berlin/mieten/wohnungen/1::3|82|1310|14059",
+      "title": "3-Zimmer Dachgeschosswohnung in Charlottenburg",
+      "rooms": 3,
+      "size_qm": 82,
+      "rent": 1310,
+      "price_per_sqm": 16.0,
+      "district": "Charlottenburg",
+      "plz": "14059",
+      "street": null,
+      "url": "https://www.kip.net/berlin/mieten/wohnungen/1",
+      "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
+      "source_name": "kip.net",
+      "found_at": "2026-12-19T13:42:22.222868+00:00",
+      "miss_reason": "lage_unklar",
+      "still_listed": true
+    },
+    {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|82.4|1310|14059",
       "title": "3-Zimmer Dachgeschosswohnung in Charlottenburg",
       "rooms": 3,
@@ -1281,7 +1299,8 @@
       "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
       "source_name": "ohne-makler.net",
       "found_at": "2026-12-19T13:28:27.767609+00:00",
-      "miss_reason": "lage_unklar"
+      "miss_reason": "lage_unklar",
+      "still_listed": true
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3.5|99.2|1432|14059",
@@ -1334,7 +1353,8 @@
       "source_name": "kip.net",
       "found_at": "2026-12-16T18:33:38.055469+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-19T13:49:17.981151+00:00"
     },
     {
       "key": "https://www.berlinhaus.com/mietangebote/::https://www.berlinhaus.com/mietangebote/",
@@ -1388,7 +1408,8 @@
       "source_name": "kip.net",
       "found_at": "2026-12-16T03:22:42.925659+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-19T13:49:17.981151+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::4|99|1432|14059",
@@ -1495,7 +1516,8 @@
       "source_name": "immobilie1.de",
       "found_at": "2026-12-08T19:42:24.753812+00:00",
       "miss_reason": "miete",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-19T13:49:17.981151+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::4|76|1892|10439",
@@ -1604,8 +1626,7 @@
       "source_name": "immobilie1.de",
       "found_at": "2026-12-07T18:39:38.711903+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-17T12:56:14.695639+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|105.2||10179",
@@ -1952,7 +1973,8 @@
       "rent_warm": 2000,
       "rent_kalt_geschaetzt": 1739,
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-19T13:49:17.981151+00:00"
     },
     {
       "key": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::4|124||10719",
@@ -2023,8 +2045,7 @@
       "rent_warm": 1831,
       "rent_kalt_geschaetzt": 1426,
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-15T04:26:41.709612+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::12|718||charlottenburg",
@@ -2060,8 +2081,7 @@
       "rent_warm": 2500,
       "rent_kalt_geschaetzt": 2236,
       "miss_reason": "miete",
-      "still_listed": false,
-      "gone_since": "2026-12-10T20:26:41.679197+00:00"
+      "still_listed": true
     },
     {
       "key": "https://fineandmine.de/immobilien/::https://fineandmine.de/immobilien/wohnung-eigentumswohnung-etagenwohnung-in-berlin-kaufen-fam-108418/",
@@ -2190,21 +2210,17 @@
       "median_hours": 16.2,
       "samples": 4
     },
-    "gewobag.de": {
-      "median_hours": 10.1,
-      "samples": 2
-    },
     "kip.net": {
-      "median_hours": 213.6,
-      "samples": 7
+      "median_hours": 402.7,
+      "samples": 8
     },
     "ohne-makler.net": {
       "median_hours": 152.8,
       "samples": 3
     },
     "plaza-immobilien.de": {
-      "median_hours": 515.5,
-      "samples": 2
+      "median_hours": 578.9,
+      "samples": 3
     },
     "wbm.de": {
       "median_hours": 298.8,
@@ -2227,8 +2243,8 @@
       "samples": 2
     },
     "engelvoelkers.com": {
-      "median_hours": 560.1,
-      "samples": 12
+      "median_hours": 554.0,
+      "samples": 11
     },
     "caseaberlino.com": {
       "median_hours": 45.3,

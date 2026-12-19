@@ -1,7 +1,1 @@
-{
-  "https://www.beckerundkries.de/mietende/angebote-wohnen/": "HTTPSConnectionPool(host='www.beckerundkries.de', port=443): Max retries exceeded with url: /mietende/angebote-wohnen/ (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
-  "https://www.gottschau-immobilien.de/miete.xhtml": "HTTPSConnectionPool(host='www.gottschau-immobilien.de', port=443): Max retries exceeded with url: /miete.xhtml (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
-  "https://cap-con.de/immobilien-berlin/": "HTTPSConnectionPool(host='cap-con.de', port=443): Max retries exceeded with url: /immobilien-berlin/ (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
-  "https://www.immoagenten.de/startseite.xhtml": "HTTPSConnectionPool(host='www.immoagenten.de', port=443): Max retries exceeded with url: /startseite.xhtml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.immoagenten.de', port=443) at 0x7f55bccd4290>, 'Connection to www.immoagenten.de timed out. (connect timeout=8)'))",
-  "https://www.borcherthv.de/": "HTTPSConnectionPool(host='www.borcherthv.de', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.borcherthv.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-}
+{}

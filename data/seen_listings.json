@@ -790,7 +790,10 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|64|760|13409",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|13|375|14057",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|47|1117|12524",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|51|1159|14059"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|51|1159|14059",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|82|1310|14059",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3.5|90|1990|12621",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|118|2140|12524"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -2171,7 +2174,9 @@
     "https://www.degewo.de/immosuche::2|51.4||brunnenviertel",
     "https://www.degewo.de/immosuche::2|40.4||friedrichshagen",
     "https://www.degewo.de/immosuche::2|58.6||reinickendorf",
-    "https://www.degewo.de/immosuche::2|62.8||mariengrün"
+    "https://www.degewo.de/immosuche::2|62.8||mariengrün",
+    "https://www.degewo.de/immosuche::1|30.3||marzahn süd",
+    "https://www.degewo.de/immosuche::1|34.1||marzahn mitte"
   ],
   "https://www.buwog-immobilientreuhand.de/immobilien?&property_search%5Bresult_count_only%5D=true&property_search%5Bmarketing_type%5D=rent&property_search%5Bproperty_type%5D=flat&property_search%5Bminimum_total_size%5D=0&property_search%5Bmaximum_total_size%5D=241&property_search%5Bminimum_rent_price%5D=0&property_search%5Bmaximum_rent_price%5D=4165&property_search%5Bzip_code%5D=12527,12555": [],
   "https://stadtundland.de/mieten/": [
@@ -2191,7 +2196,8 @@
     "https://deinhart-immobilien.de/immobilien-fenster/::2|61|639.5|14476",
     "https://deinhart-immobilien.de/immobilien-fenster/::3|74|772.8|14548",
     "https://deinhart-immobilien.de/immobilien-fenster/::2|67|679.3|14547",
-    "https://deinhart-immobilien.de/immobilien-fenster/::||150|10249"
+    "https://deinhart-immobilien.de/immobilien-fenster/::||150|10249",
+    "https://deinhart-immobilien.de/immobilien-fenster/::|||10249"
   ],
   "https://www.kwco.de/de": [],
   "https://www.dydo.de/": [
@@ -3233,7 +3239,13 @@
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-14564-15.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20603-64.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::2|69|1655.5|14163",
-    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-12691-57.html"
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-12691-57.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20547-207.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1950-33542-108.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1950-33542-158.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20805-67.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-14555-480.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20541-50.html"
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/58427637": [
     "https://portal.immobilienscout24.de/ergebnisliste/58427637::2|106|1500|hermsdorf",
@@ -4142,7 +4154,8 @@
     "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::2|47||friedrichshain",
     "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::2|46|1450|",
     "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::3|61||",
-    "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::3|61|1820|"
+    "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::3|61|1820|",
+    "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::2|55||"
   ],
   "https://cap-con.de/immobilien-berlin/": [
     "https://cap-con.de/immobilien-berlin/::4|121|1160|spandau",
@@ -4551,7 +4564,16 @@
     "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2.5|62.5||13587",
     "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::1.5|50.6||13587",
     "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2|53.6||14059",
-    "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2|49||13587"
+    "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2|49||13587",
+    "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2.5|64.5||13587",
+    "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::1|42.3||13585",
+    "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::1|33.8||14059",
+    "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2.5|73.3||13403",
+    "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::4.5|113.6||14197",
+    "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2.5|68.2||13583",
+    "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2.5|68.7||13403",
+    "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::|46.1||13583",
+    "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2.5|62.6||13587"
   ],
   "https://abg-paradies.de/wohnungsangebote/": [],
   "https://www.bwv-zk.de/wohnen-bauen/vermietungsangebote.html": [],
@@ -4625,7 +4647,8 @@
     "https://www.von-poll.com/de/wohnung-mieten/berlin::https://www.von-poll.com/de/expose/berlin-city-west/tradition-pur-luxurios-kernsaniert-zum-erstbezug-nur-wenige-schritte-vom-kurfurstendamm-entfernt-158001573487",
     "https://www.von-poll.com/de/wohnung-mieten/berlin::https://www.von-poll.com/de/expose/berlin-treptow-koepenick/altbaucharme-neu-erleben-erstbezug-nach-sanierung-4-zimmer-mietwohnung-mit-2-balkonen-terrasse-78001448445",
     "https://www.von-poll.com/de/wohnung-mieten/berlin::https://www.von-poll.com/de/expose/berlin-prenzlauer-berg/sofort-bezugsfrei-helle-3-zimmer-wohnung-mit-2-balkonen-aufzug-und-moderner-ausstattung-in-pankow-451001221637",
-    "https://www.von-poll.com/de/wohnung-mieten/berlin::https://www.von-poll.com/de/expose/koenigs-wusterhausen/sonnige-3-zimmer-wohnung-mit-terrasse-und-eigenem-garten-in-zeesen-206001583311"
+    "https://www.von-poll.com/de/wohnung-mieten/berlin::https://www.von-poll.com/de/expose/koenigs-wusterhausen/sonnige-3-zimmer-wohnung-mit-terrasse-und-eigenem-garten-in-zeesen-206001583311",
+    "https://www.von-poll.com/de/wohnung-mieten/berlin::https://www.von-poll.com/de/expose/berlin-treptow-koepenick/gemutliche-15-zimmerwohnung-in-schoner-remise-in-friedrichshagen-78001583263"
   ],
   "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien": [
     "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien::4|135||10707",

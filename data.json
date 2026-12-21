@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:03:27.268748+00:00",
+  "generated_at": "2026-12-21T13:28:16.660550+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -30,7 +30,8 @@
       "found_at": "2026-12-19T13:28:33.141624+00:00",
       "rent_warm": 2150,
       "rent_kalt_geschaetzt": 1901,
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-21T13:28:16.660356+00:00"
     },
     {
       "key": "https://inberlinwohnen.de/wohnungsfinder/::3|89.1|1731.8|10439",
@@ -68,7 +69,8 @@
       "rent_warm": 2028.8,
       "rent_kalt_geschaetzt": 1761,
       "frei_ab": "01.12.2026",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-21T13:28:16.660356+00:00"
     },
     {
       "key": "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::3||2011|10115",
@@ -1182,8 +1184,7 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-10-27T15:28:06.297703+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-21T07:03:27.268487+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::5.5|268||prenzlauer berg",
@@ -1272,6 +1273,23 @@
     }
   ],
   "near_misses": [
+    {
+      "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|82|1310|14059",
+      "title": "3-Zimmer Dachgeschosswohnung in Charlottenburg",
+      "rooms": 3,
+      "size_qm": 82,
+      "rent": 1310,
+      "price_per_sqm": 16.0,
+      "district": "Charlottenburg",
+      "plz": "14059",
+      "street": null,
+      "url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
+      "site_url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
+      "source_name": "kip.net",
+      "found_at": "2026-12-21T13:25:23.428723+00:00",
+      "miss_reason": "lage_unklar",
+      "still_listed": true
+    },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::3|82|1310|14059",
       "title": "3-Zimmer Dachgeschosswohnung in Charlottenburg",
@@ -2095,7 +2113,8 @@
       "rent_warm": 2500,
       "rent_kalt_geschaetzt": 2236,
       "miss_reason": "miete",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-21T13:28:16.660484+00:00"
     },
     {
       "key": "https://fineandmine.de/immobilien/::https://fineandmine.de/immobilien/wohnung-eigentumswohnung-etagenwohnung-in-berlin-kaufen-fam-108418/",
@@ -2216,14 +2235,21 @@
       "source_name": "engelvoelkers.com",
       "found_at": "2026-10-27T15:28:06.297667+00:00",
       "miss_reason": "groesse",
-      "still_listed": false,
-      "gone_since": "2026-12-21T07:03:27.268651+00:00"
+      "still_listed": true
     }
   ],
   "time_online": {
+    "immobilie1.de": {
+      "median_hours": 108.8,
+      "samples": 4
+    },
     "inberlinwohnen.de": {
       "median_hours": 16.2,
       "samples": 4
+    },
+    "gewobag.de": {
+      "median_hours": 45.6,
+      "samples": 2
     },
     "kip.net": {
       "median_hours": 591.8,
@@ -2253,13 +2279,9 @@
       "median_hours": 499.8,
       "samples": 3
     },
-    "immobilie1.de": {
-      "median_hours": 169.7,
-      "samples": 3
-    },
     "engelvoelkers.com": {
-      "median_hours": 566.2,
-      "samples": 13
+      "median_hours": 560.1,
+      "samples": 12
     },
     "caseaberlino.com": {
       "median_hours": 45.3,

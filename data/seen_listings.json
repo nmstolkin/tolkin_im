@@ -1,9 +1,5 @@
 {
   "https://www.kip.net/berlin/mieten/wohnungen/1": [
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|64|1072|10437",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|70||12279",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::4|163|4500|10961",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|48|510|12557",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|80|1600|10179",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|97|2200|10245",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|67|2100|10785",
@@ -399,7 +395,11 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::4|103||10785",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|76|990|10707",
     "https://www.kip.net/berlin/mieten/wohnungen/1::3|95|1895|12557",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|42||13587"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::1|42||13587",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::1|12|450|13357",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::2|65||10963",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::1|37|1000|12205",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::2|30|890|10997"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|66|500|12163",
@@ -3818,7 +3818,10 @@
     "https://www.flatbee.de/wohnung-mieten-berlin::2.5|66|770|13465",
     "https://www.flatbee.de/wohnung-mieten-berlin::3|68|1162|brandenburg",
     "https://www.flatbee.de/wohnung-mieten-berlin::3|71|672|brandenburg",
-    "https://www.flatbee.de/wohnung-mieten-berlin::1|56|500|münchen - schwabing - west"
+    "https://www.flatbee.de/wohnung-mieten-berlin::1|56|500|münchen - schwabing - west",
+    "https://www.flatbee.de/wohnung-mieten-berlin::4|141|3600|10117",
+    "https://www.flatbee.de/wohnung-mieten-berlin::2|55|1540|10117",
+    "https://www.flatbee.de/wohnung-mieten-berlin::2.5|65|770|13465"
   ],
   "https://www.wohnungssuche-berlin.net/provisionsfrei.html": [
     "https://www.wohnungssuche-berlin.net/provisionsfrei.html::3|70||12555",
@@ -4737,7 +4740,9 @@
     "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|71||10117",
     "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|60|1450|10249",
     "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|60||10249",
-    "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::3|83||10117"
+    "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::3|83||10117",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|61|1340|10243",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::2|55|1540|10117"
   ],
   "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten": [
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::6|203|3427|10589",

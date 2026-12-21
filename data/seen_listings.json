@@ -1845,7 +1845,8 @@
     "https://www.kfh-hv.de/mieten/wohnen/::1|22.4||zentrum",
     "https://www.kfh-hv.de/mieten/wohnen/::1|18.2||",
     "https://www.kfh-hv.de/mieten/wohnen/::1|31.8||",
-    "https://www.kfh-hv.de/mieten/wohnen/::3|72||lütgendortmund"
+    "https://www.kfh-hv.de/mieten/wohnen/::3|72||lütgendortmund",
+    "https://www.kfh-hv.de/mieten/wohnen/::3|78.2||"
   ],
   "https://www.goodlifeimmobilien.de/wohnungsangebote": [],
   "https://www.ivd24immobilien.de/search-photon/?osm_id=62422&osm_key=place&osm_value=city&osm_postcode=&osm_lat=52.5170365&osm_long=13.3888599&nutzungsart_id=&vermarktungsart_id=10000000010&64c7e73484b8c=Berlin&search_term=Berlin&objektart_id=2&anzahl_zimmer=&preis_bis=&groesse_ab=&radius=0": [],
@@ -2214,7 +2215,8 @@
   ],
   "https://krossa-co.de/": [],
   "https://www.schacher-immobilien.de/angebote/wohnungen/?pageIdc99d0251=2#list_c99d0251": [
-    "https://www.schacher-immobilien.de/angebote/wohnungen/?pageIdc99d0251=2#list_c99d0251::5|117|1995|finkenkrug"
+    "https://www.schacher-immobilien.de/angebote/wohnungen/?pageIdc99d0251=2#list_c99d0251::5|117|1995|finkenkrug",
+    "https://www.schacher-immobilien.de/angebote/wohnungen/?pageIdc99d0251=2#list_c99d0251::5|117|1995|falkensee - finkenkrug"
   ],
   "https://www.agas-immobilien.de/immobilien/": [
     "https://www.agas-immobilien.de/immobilien/::|70|1390|mitte",

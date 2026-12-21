@@ -1446,7 +1446,8 @@
     "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::2|55.6|1390|10407",
     "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::2|51.6|1350|10407",
     "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::2|51.7|1438|10407",
-    "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::2|49.4|1298|10249"
+    "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::2|49.4|1298|10249",
+    "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::https://pandion-service.de/immobilien/parken-duplex-in-berlin-mieten-194779/"
   ],
   "https://tki.berlin/immobilien-vermarktungsart/miete/": [],
   "https://www.qh-living.com/wohnungen": [],
@@ -3607,7 +3608,14 @@
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|44|1015|",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::4|127.6|2600|10243",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3.5|90.3|1990|12621",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|49.7||12557"
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|49.7||12557",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1|37||12205",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1.5|30|890|10997",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|64.5|1150|13086",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|49.7|1170|12557",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|75|1195|12489",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|91.8|1550|12305",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::4|118|2140|12524"
   ],
   "https://www.flatbee.de/wohnung-mieten-berlin": [
     "https://www.flatbee.de/wohnung-mieten-berlin::2||552|10967",

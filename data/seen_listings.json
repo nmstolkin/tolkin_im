@@ -795,7 +795,8 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3.5|90|1990|12621",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|118|2140|12524",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|100||10627",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|30|890|10997"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|30|890|10997",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|70|679|12247"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -1848,7 +1849,15 @@
     "https://www.kfh-hv.de/mieten/wohnen/::1|18.2||",
     "https://www.kfh-hv.de/mieten/wohnen/::1|31.8||",
     "https://www.kfh-hv.de/mieten/wohnen/::3|72||lütgendortmund",
-    "https://www.kfh-hv.de/mieten/wohnen/::3|78.2||"
+    "https://www.kfh-hv.de/mieten/wohnen/::3|78.2||",
+    "https://www.kfh-hv.de/mieten/wohnen/::4|84.6||oberhausen",
+    "https://www.kfh-hv.de/mieten/wohnen/::3|78.2||laatzen",
+    "https://www.kfh-hv.de/mieten/wohnen/::1|14.6||leipzig",
+    "https://www.kfh-hv.de/mieten/wohnen/::1|22.4||leipzig",
+    "https://www.kfh-hv.de/mieten/wohnen/::1|18.2||leipzig",
+    "https://www.kfh-hv.de/mieten/wohnen/::1|31.8||leipzig",
+    "https://www.kfh-hv.de/mieten/wohnen/::3|72||dortmund-lütgendortmund",
+    "https://www.kfh-hv.de/mieten/wohnen/::3|58.0||detmold"
   ],
   "https://www.goodlifeimmobilien.de/wohnungsangebote": [],
   "https://www.ivd24immobilien.de/search-photon/?osm_id=62422&osm_key=place&osm_value=city&osm_postcode=&osm_lat=52.5170365&osm_long=13.3888599&nutzungsart_id=&vermarktungsart_id=10000000010&64c7e73484b8c=Berlin&search_term=Berlin&objektart_id=2&anzahl_zimmer=&preis_bis=&groesse_ab=&radius=0": [],
@@ -2305,7 +2314,8 @@
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::2|65|694|13587",
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|85|820|12349",
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|60|429|12619",
-    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::2.1|54|396|12619"
+    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::2.1|54|396|12619",
+    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|61|396|12619"
   ],
   "https://imw-wus.de/": [
     "https://imw-wus.de/::4|121|2900|10707",

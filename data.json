@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:11:53.334083+00:00",
+  "generated_at": "2026-12-22T15:27:46.822773+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -69,8 +69,7 @@
       "rent_warm": 2028.8,
       "rent_kalt_geschaetzt": 1761,
       "frei_ab": "01.12.2026",
-      "still_listed": false,
-      "gone_since": "2026-12-22T10:39:05.795065+00:00"
+      "still_listed": true
     },
     {
       "key": "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::3||2011|10115",
@@ -448,7 +447,8 @@
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::4|114|2069|10405"
       ],
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-22T15:27:46.822595+00:00"
     },
     {
       "key": "https://www.tela-immobilien.de/angebote-mietimmobilien::4|135|1831.0|",
@@ -589,7 +589,8 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-10T16:04:41.946818+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-22T15:27:46.822595+00:00"
     },
     {
       "key": "https://www.immobilie1.de/anbieter/tela-immobilienservice-gmbh/immobilien::4|135|1831|10707",
@@ -1287,7 +1288,8 @@
       "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
       "source_name": "ohne-makler.net",
       "found_at": "2026-12-22T15:10:29.681857+00:00",
-      "miss_reason": "miete_unklar"
+      "miss_reason": "miete_unklar",
+      "still_listed": true
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::4|145||10179",
@@ -1303,7 +1305,8 @@
       "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
       "source_name": "ohne-makler.net",
       "found_at": "2026-12-22T15:10:29.680897+00:00",
-      "miss_reason": "miete_unklar"
+      "miss_reason": "miete_unklar",
+      "still_listed": true
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|82|1310|14059",
@@ -2053,7 +2056,8 @@
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-11T11:04:23.267253+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-22T15:27:46.822712+00:00"
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::4|88||10117",
@@ -2189,13 +2193,9 @@
       "median_hours": 16.2,
       "samples": 4
     },
-    "gewobag.de": {
-      "median_hours": 56.2,
-      "samples": 2
-    },
     "kip.net": {
-      "median_hours": 402.7,
-      "samples": 8
+      "median_hours": 591.8,
+      "samples": 9
     },
     "ohne-makler.net": {
       "median_hours": 152.8,
@@ -2222,8 +2222,8 @@
       "samples": 3
     },
     "engelvoelkers.com": {
-      "median_hours": 566.2,
-      "samples": 13
+      "median_hours": 644.5,
+      "samples": 14
     },
     "caseaberlino.com": {
       "median_hours": 45.3,

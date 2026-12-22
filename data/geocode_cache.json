@@ -1233,5 +1233,12 @@
   "Güntherstraße 4, 10318, Berlin, Germany": [
     52.4783696,
     13.5140494
+  ],
+  "Am Móhlenberg 2, 10825, Berlin, Germany": {
+    "miss_at": "2026-12-22T15:24:54.247160+00:00"
+  },
+  "Wilhelmstr. 14, 10963, Berlin, Germany": [
+    52.5022368,
+    13.3885996
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:39:05.795277+00:00",
+  "generated_at": "2026-12-22T15:11:53.334083+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -1273,6 +1273,38 @@
     }
   ],
   "near_misses": [
+    {
+      "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::6|217||10435",
+      "title": "Kastanienallee 32 - Komplette 4. Etage - 217 qm - Wohnzimmer 50 qm - von privat - Preissenkung!",
+      "rooms": 6,
+      "size_qm": 217,
+      "rent": null,
+      "price_per_sqm": null,
+      "district": "Prenzlauer Berg",
+      "plz": "10435",
+      "street": "Kastanienallee 32",
+      "url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
+      "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
+      "source_name": "ohne-makler.net",
+      "found_at": "2026-12-22T15:10:29.681857+00:00",
+      "miss_reason": "miete_unklar"
+    },
+    {
+      "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::4|145||10179",
+      "title": "Panorama-Weitblick über Berlin-Mitte: 145 m², 4 Zimmer, 29 m² Balkon – provisionsfrei",
+      "rooms": 4,
+      "size_qm": 145,
+      "rent": null,
+      "price_per_sqm": null,
+      "district": "Mitte",
+      "plz": "10179",
+      "street": null,
+      "url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
+      "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
+      "source_name": "ohne-makler.net",
+      "found_at": "2026-12-22T15:10:29.680897+00:00",
+      "miss_reason": "miete_unklar"
+    },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|82|1310|14059",
       "title": "3-Zimmer Dachgeschosswohnung in Charlottenburg",

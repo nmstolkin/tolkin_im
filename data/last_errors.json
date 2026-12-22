@@ -1,4 +1,1 @@
-{
-  "https://www.immoagenten.de/startseite.xhtml": "HTTPSConnectionPool(host='www.immoagenten.de', port=443): Max retries exceeded with url: /startseite.xhtml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.immoagenten.de', port=443) at 0x7f5540c9a2d0>, 'Connection to www.immoagenten.de timed out. (connect timeout=8)'))",
-  "https://www.borcherthv.de/": "HTTPSConnectionPool(host='www.borcherthv.de', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.borcherthv.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-}
+{}

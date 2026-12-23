@@ -1,17 +1,5 @@
 {
   "https://www.kip.net/berlin/mieten/wohnungen/1": [
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|53||12489",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::5|181|3764|14193",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|30|660|10179",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::6|185|2500|12207",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|60|1100|13053",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|58|640|12683",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|111|2220|13509",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|35|1208|12163",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|37|780|10627",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|146|3200|10179",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|89|1690|12683",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|51|1150|10439",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|56|1190|12527",
     "https://www.kip.net/berlin/mieten/wohnungen/1::1|40|900|10315",
     "https://www.kip.net/berlin/mieten/wohnungen/1::3|72|732|12349",
@@ -399,7 +387,19 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7600343",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7541689",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7436189",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7570113"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7570113",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7578337",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7433769",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7591125",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7597503",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7594113",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7431895",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7087419",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7438151",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7602707",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7605519",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7587409",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7584049"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::5|198||10117",
@@ -867,12 +867,6 @@
     "https://www.core-berlin.de/vermietung::https://www.core-berlin.de/candidates/public/expose/c06f0044-dbd2-4a0a-81c9-cc32231ec2f8"
   ],
   "https://inberlinwohnen.de/wohnungsfinder/": [
-    "https://inberlinwohnen.de/wohnungsfinder/::1|51.1|1021.7|13409",
-    "https://inberlinwohnen.de/wohnungsfinder/::1.5|47.3|908.5|13409",
-    "https://inberlinwohnen.de/wohnungsfinder/::3|66.7|432.1|10365",
-    "https://inberlinwohnen.de/wohnungsfinder/::3|70|453.5|12689",
-    "https://inberlinwohnen.de/wohnungsfinder/::3|61.8|590.8|13349",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|50|720|12524",
     "https://inberlinwohnen.de/wohnungsfinder/::4|75.9|530.9|13125",
     "https://inberlinwohnen.de/wohnungsfinder/::1|30.8|332.4|10969",
     "https://inberlinwohnen.de/wohnungsfinder/::1|34.0|234.7|12679",
@@ -1266,7 +1260,13 @@
     "https://inberlinwohnen.de/wohnungsfinder/::3|70.1|806.5|13599",
     "https://inberlinwohnen.de/wohnungsfinder/::2|60.0|998.0|13599",
     "https://inberlinwohnen.de/wohnungsfinder/::2|64.3|976.2|12524",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|60.2|500.1|13595"
+    "https://inberlinwohnen.de/wohnungsfinder/::2|60.2|500.1|13595",
+    "https://inberlinwohnen.de/wohnungsfinder/::1|31.5|289.7|10178",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|76|874|10319",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|77.0|1312.2|13405",
+    "https://inberlinwohnen.de/wohnungsfinder/::4|88.5|1239|10315",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|74.7|575.6|12524",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|60.3|965.3|10319"
   ],
   "https://www.wbm.de/wohnungen-berlin/angebote/": [
     "https://www.wbm.de/wohnungen-berlin/angebote/::4|99.0||10179",
@@ -1352,7 +1352,8 @@
     "https://www.wbm.de/wohnungen-berlin/angebote/::4|105.2||10179",
     "https://www.wbm.de/wohnungen-berlin/angebote/::2|42.8||10243",
     "https://www.wbm.de/wohnungen-berlin/angebote/::3|68.3||14167",
-    "https://www.wbm.de/wohnungen-berlin/angebote/::https://www.wbm.de/wohnungen-berlin/angebote/details/wbs-160-180-220-perfekt-fuer-kleine-familien-3-zimmer-wohnung-mit-balkon"
+    "https://www.wbm.de/wohnungen-berlin/angebote/::https://www.wbm.de/wohnungen-berlin/angebote/details/wbs-160-180-220-perfekt-fuer-kleine-familien-3-zimmer-wohnung-mit-balkon",
+    "https://www.wbm.de/wohnungen-berlin/angebote/::https://www.wbm.de/wohnungen-berlin/angebote/details/1-zimmer-wohnung-in-mitte-mit-balkon"
   ],
   "https://www.habitare-immobilien.de/angebote": [
     "https://www.habitare-immobilien.de/angebote::https://www.habitare-immobilien.de/angebote/1480060.klingsor-tg-95-20",
@@ -1464,7 +1465,8 @@
     "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::https://pandion-service.de/immobilien/wohnung-etagenwohnung-in-berlin-mieten-227845",
     "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::https://pandion-service.de/immobilien/wohnung-erdgeschosswohnung-in-berlin-mieten-225940",
     "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::https://pandion-service.de/immobilien/wohnung-etagenwohnung-in-berlin-mieten-221497",
-    "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::https://pandion-service.de/immobilien/parken-duplex-in-berlin-mieten-194779"
+    "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::https://pandion-service.de/immobilien/parken-duplex-in-berlin-mieten-194779",
+    "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::2|51.6|1400|10407"
   ],
   "https://tki.berlin/immobilien-vermarktungsart/miete/": [],
   "https://www.qh-living.com/wohnungen": [],
@@ -2762,7 +2764,10 @@
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-73710-0102-0029",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01036-0401-0206",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-77711-0101-0026",
-    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01032-1501-0450"
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01032-1501-0450",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02571-0207-0632",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6020-32563-0103-0102",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6020-32563-0104-0202"
   ],
   "https://www.wegner-immoconsult.de/vermietung": [],
   "https://ar-immobilien.de/immobilienangebote.html": [],
@@ -3912,7 +3917,8 @@
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/490666",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/507006",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/301794",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/434338"
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/434338",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/mq648v"
   ],
   "https://www.flatbee.de/wohnung-mieten-berlin": [
     "https://www.flatbee.de/wohnung-mieten-berlin::2||552|10967",

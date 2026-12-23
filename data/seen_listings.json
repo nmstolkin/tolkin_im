@@ -1,11 +1,5 @@
 {
   "https://www.kip.net/berlin/mieten/wohnungen/1": [
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|69||13595",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|51|745|12526",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|69|1350|12557",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|82|1595|13125",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|35|975|10439",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|92|1650|13407",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|29||12279",
     "https://www.kip.net/berlin/mieten/wohnungen/1::1|63|945|13359",
     "https://www.kip.net/berlin/mieten/wohnungen/1::3|74|1921|10439",
@@ -399,7 +393,13 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7592855",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7437283",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7540273",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7605781"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7605781",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7541589",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7593391",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7598621",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7600801",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7605963",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7541465"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|88|1100|10249",
@@ -867,12 +867,6 @@
     "https://www.core-berlin.de/vermietung::https://www.core-berlin.de/candidates/public/expose/c06f0044-dbd2-4a0a-81c9-cc32231ec2f8"
   ],
   "https://inberlinwohnen.de/wohnungsfinder/": [
-    "https://inberlinwohnen.de/wohnungsfinder/::4|75.9|530.9|13125",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|30.8|332.4|10969",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|34.0|234.7|12679",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|54.9|479.9|12305",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|32.3|294.0|10315",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|49.0|466.6|12347",
     "https://inberlinwohnen.de/wohnungsfinder/::2|68.3|562.3|13593",
     "https://inberlinwohnen.de/wohnungsfinder/::2|67.3|493.1|13435",
     "https://inberlinwohnen.de/wohnungsfinder/::2|57.7|952.5|13587",
@@ -1266,7 +1260,13 @@
     "https://inberlinwohnen.de/wohnungsfinder/::3|77.0|1312.2|13405",
     "https://inberlinwohnen.de/wohnungsfinder/::4|88.5|1239|10315",
     "https://inberlinwohnen.de/wohnungsfinder/::3|74.7|575.6|12524",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|60.3|965.3|10319"
+    "https://inberlinwohnen.de/wohnungsfinder/::2|60.3|965.3|10319",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|74|1110|13055",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|64.2|651.8|13055",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|50.5|498.2|13055",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|54.0|533.2|13055",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|56|840|13055",
+    "https://inberlinwohnen.de/wohnungsfinder/::1|49|735|13055"
   ],
   "https://www.wbm.de/wohnungen-berlin/angebote/": [
     "https://www.wbm.de/wohnungen-berlin/angebote/::4|99.0||10179",
@@ -2168,7 +2168,32 @@
     "https://www.livinginberlin.de/angebote/mieten::2|73.1|1249|rüdersdorf",
     "https://www.livinginberlin.de/angebote/mieten::2|56|1499|prenzlauer berg",
     "https://www.livinginberlin.de/angebote/mieten::5|121.4|1499|steglitz",
-    "https://www.livinginberlin.de/angebote/mieten::3|64.3|719|neuenhagen"
+    "https://www.livinginberlin.de/angebote/mieten::3|64.3|719|neuenhagen",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/attraktive-2-zimmer-wohnung-in-wedding-zur-befristeten-miete/2711",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/befristet-wohnen-in-berlin-wedding-–-2-zimmer-wohnung-ab-sofort/2710",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/bezugsfreie-altbauwohnung-nahe-dem-funkturm/2709",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/perfekte-wohnung-fuer-ein-paerchen/2708",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/viel-platz-im-modernen-und-stylischen-neubau-fuer-sie-und-ihre-familie/2707",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/charmante-1-zimmer-wohnung-in-berlin-weissensee-–-befristet-zu-vermieten/2706",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/ab-sofort-charmante-2-zimmer-wohnung-in-berlin-wedding/2705",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/auf-auf-nach-neuenhagen-bei-berlin/2703",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/grosszuegige-5-zimmer-wohnung-in-berlin-steglitz-befristet/2702",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/hochwertig-moeblierte-2-zimmer-wohnung-in-prenzlauer-berg/2700",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/befristet--frisch-sanierte-3-zimmer-wohnung-in-gesundbrunnen/2699",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/moeblierte-wohnung-in-bester-lage-berlins/2697",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/beste-lage-doch-trotz-innenhofausrichtung-verdammt-ruhig-&-stylisch-noch-dazu/2696",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/frisch-renovierte-2-zimmer-wohnung-mit-balkon-in-berlin-reinickendorf/2694",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/geraeumige-3-zimmer-wohnung-in-zehlendorf-wartet-auf-sie/2692",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/grosszuegige-wohnung-in-spandau-sucht-eine-familie-wbs-mit-besonderem-wohnbedarf-erforderlich/2691",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/das-perfekte-zuhause-fuer-familien-–-doppelhaushaelfte-mit-garten-in-biesdorf/2688",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/attraktive-5-zimmer-wohnung-fuer-die-ganze-familie-wbs100-mit-besonderem-wohnbedarf-erforderlich/2686",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/perfekt-fuer-paare--2-zimmer-wohnung-mit-balkon-in-mitte/2681",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/attraktive-2-zimmer-wohnung-in-weissensee-–-befristet/2656",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/kleine-3-zimmer-wohnung-in-ruhiger-lage-von-weissensee-–-befristet-bis-juni-2029/2606",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/gemuetliche-2-zimmer-wohnung-in-berlin-wedding-auf-zeit/2595",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/begehrte-lage-begehrter-grundriss-sie-sollten-schnell-sein/2589",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/renovierte-3-zimmer-wohnung-in-oranienburg/2621",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/erstbezug-nach-sanierung-am-stienitzsee/2502"
   ],
   "https://www.degewo.de/immosuche": [
     "https://www.degewo.de/immosuche::1|45.5||köpenick",
@@ -3536,7 +3561,6 @@
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/25476741": [],
   "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/": [
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1|30.6||13403",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1|27||14195",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|65||12169",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|80.5||10179",
@@ -3935,7 +3959,8 @@
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/507006",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/301794",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/434338",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/mq648v"
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/mq648v",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/fc3k58"
   ],
   "https://www.flatbee.de/wohnung-mieten-berlin": [
     "https://www.flatbee.de/wohnung-mieten-berlin::2||552|10967",
@@ -4139,7 +4164,16 @@
     "https://www.flatbee.de/wohnung-mieten-berlin::1|56|500|münchen - schwabing - west",
     "https://www.flatbee.de/wohnung-mieten-berlin::4|141|3600|10117",
     "https://www.flatbee.de/wohnung-mieten-berlin::2|55|1540|10117",
-    "https://www.flatbee.de/wohnung-mieten-berlin::2.5|65|770|13465"
+    "https://www.flatbee.de/wohnung-mieten-berlin::2.5|65|770|13465",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/5bbad8ed-stra-e-47-nr-23-berlin-13125",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/1f2a09c1-schl-terstra-e-berlin-10625",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/f1daa206-schererstra-e-berlin-13347",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/3abeef6c-gneisenaustra-e-berlin-10961",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/ff99e1e9-zeppelinstra-e-berlin-13583",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/a18fdb34-b-xensteinallee-berlin-12527",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/34c86217-borussiastra-e-berlin-12099",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/8a2c5de2-dolziger-stra-e-berlin-10247",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/f4b2788e-am-kutscherhaus-1-berlin-12555"
   ],
   "https://www.wohnungssuche-berlin.net/provisionsfrei.html": [
     "https://www.wohnungssuche-berlin.net/provisionsfrei.html::3|70||12555",
@@ -4917,7 +4951,8 @@
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::https://www.engelvoelkers.com/de/de/exposes/2beb8388-0d7e-5fdd-8315-2b29e7d105e8",
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::https://www.engelvoelkers.com/de/de/exposes/0267dcc9-a595-5104-9ac1-e50825faee70",
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::https://www.engelvoelkers.com/de/de/exposes/41ed2642-4b11-5beb-86f2-19cd4dc93615",
-    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::https://www.engelvoelkers.com/de/de/exposes/b707c909-b020-540f-a07b-59b0900838f8"
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::https://www.engelvoelkers.com/de/de/exposes/b707c909-b020-540f-a07b-59b0900838f8",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::https://www.engelvoelkers.com/de/de/exposes/7120de25-60bb-5f3e-8924-eaef8cba73c5"
   ],
   "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg": [
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::6|212||wilmersdorf",
@@ -4959,7 +4994,36 @@
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::6|233||charlottenburg",
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::6|233|4850|charlottenburg",
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::4|108||charlottenburg",
-    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::3|187||charlottenburg"
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::3|187||charlottenburg",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/85960d39-22c6-59e2-87da-9108de91d610",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/be934051-6def-5d87-8c1a-9e6047d37720",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/bfe83ea9-adb0-552f-bf32-a5c007bcaca1",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/6a103f19-e3f0-5fdd-8dd7-5397ce62c13f",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/86af045a-c6eb-5439-b247-30664a022f8b",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/832bd6dc-4e28-55d7-aa9d-6c88643f74a1",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/25241223-96fd-5b36-a320-cd41ef855dff",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/8091c909-5824-5401-9130-33d473753b5b",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/ec0883d0-9b3a-5402-b1e9-8640b3c5e4eb",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/20bf01b2-6630-58e2-be1c-f82d2a1c33e5",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/cd466775-ee75-52df-8945-10fe5893b503",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/5621be44-9d46-5a8c-8642-03dbfa815141",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/3fed4ef5-0b10-5eea-9da7-7b170e9ee2a5",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/d9ff5148-b59d-5c35-ab71-b0ff84e91625",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/d0af74f0-309a-55f5-925e-cfc3701dad0b",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/f4ca8697-84ac-5a3f-b594-5bfa7eb42f4f",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/abfebe15-058b-5d9f-be1b-eda4048bf53b",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/24961604-54d1-508b-a0b6-31df5704c39e",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/2beb8388-0d7e-5fdd-8315-2b29e7d105e8",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::2|56||moabit",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/ddd73557-f94a-5c18-a09c-aacc8351788c",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/da043af4-6bd8-55cf-8a2d-b0b6b627ec47",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/2fbb1eef-a45f-55cb-b9a4-65821373e0aa",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/2a935b83-a7c2-54ee-a39b-5ac718f46665",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/b707c909-b020-540f-a07b-59b0900838f8",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/54ad0cdf-d402-5a0b-ab49-1e708d5d736c",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/c323b069-f07a-5ecd-8c32-1355a247293f",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/4a9d53a7-acde-5795-92ef-13afdeb8233e",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/139d7909-a72f-5282-a518-776eb6c2458d"
   ],
   "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg": [
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::6|563||prenzlauer berg",
@@ -5052,7 +5116,8 @@
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::https://www.engelvoelkers.com/de/de/exposes/d2046212-130a-5e7a-81a7-2aeb28f0b602",
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::https://www.engelvoelkers.com/de/de/exposes/125e6c15-1bc6-5ae6-92af-87aa7b621572",
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::https://www.engelvoelkers.com/de/de/exposes/6e64412a-abd0-569a-99ed-357c7ff2ed8c",
-    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::https://www.engelvoelkers.com/de/de/exposes/84b4e061-8133-5ae1-9668-98fed5fa8737"
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::https://www.engelvoelkers.com/de/de/exposes/84b4e061-8133-5ae1-9668-98fed5fa8737",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::https://www.engelvoelkers.com/de/de/exposes/7120de25-60bb-5f3e-8924-eaef8cba73c5"
   ],
   "https://www.wohnwitz.de/de/wohnung/finden": [],
   "https://hpm2.immosolve.eu/immosolve_presentation/pub/modern/2145111/HP/immo.jsp": [

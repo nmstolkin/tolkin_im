@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:05:18.850309+00:00",
+  "generated_at": "2026-12-23T09:30:08.030739+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -15,7 +15,7 @@
   },
   "matches": [
     {
-      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::4|86||prenzlauer berg",
+      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::https://www.engelvoelkers.com/de/de/exposes/a79f4499-3de2-52e6-b92a-4918df83b081",
       "title": "Sanierte Altbauwohnung mit Loggia im Gleimkiez",
       "rooms": 4,
       "size_qm": 86,
@@ -24,13 +24,16 @@
       "district": "Prenzlauer Berg",
       "plz": null,
       "street": null,
-      "url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
+      "url": "https://www.engelvoelkers.com/de/de/exposes/a79f4499-3de2-52e6-b92a-4918df83b081",
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-12-23T09:02:50.509805+00:00",
       "rent_warm": 2450,
       "rent_kalt_geschaetzt": 2192,
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::4|86||prenzlauer berg"
+      ]
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::3|83||10117",
@@ -71,7 +74,7 @@
       "gone_since": "2026-12-18T14:33:44.457288+00:00"
     },
     {
-      "key": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|89.1||10439",
+      "key": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02533-0101-0036",
       "title": "Schönhauser Allee 102",
       "rooms": 3,
       "size_qm": 89.13,
@@ -80,14 +83,17 @@
       "district": "Prenzlauer Berg",
       "plz": "10439",
       "street": "Schönhauser Allee 102",
-      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung",
+      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02533-0101-0036",
       "site_url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung",
       "source_name": "gewobag.de",
       "found_at": "2026-12-17T19:52:11.284864+00:00",
       "rent_warm": 2028.8,
       "rent_kalt_geschaetzt": 1761,
       "frei_ab": "01.12.2026",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|89.1||10439"
+      ]
     },
     {
       "key": "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::3||2011|10115",
@@ -736,7 +742,7 @@
       "gone_since": "2026-11-24T14:52:17.715675+00:00"
     },
     {
-      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::5|335||mitte",
+      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::https://www.engelvoelkers.com/de/de/exposes/27460711-6a6b-538d-9926-95965c8a5751",
       "title": "Über den Dächern der Friedrichstadt: Weitläufiges Penthouse im Upper Eastside Berlin",
       "rooms": 5,
       "size_qm": 335,
@@ -745,11 +751,14 @@
       "district": "Mitte",
       "plz": null,
       "street": null,
-      "url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
+      "url": "https://www.engelvoelkers.com/de/de/exposes/27460711-6a6b-538d-9926-95965c8a5751",
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-07T18:52:40.744055+00:00",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::5|335||mitte"
+      ]
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::4|178||mitte",
@@ -786,7 +795,7 @@
       "gone_since": "2026-11-17T17:35:12.255524+00:00"
     },
     {
-      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::5|223||mitte",
+      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::https://www.engelvoelkers.com/de/de/exposes/e4a9edef-b344-5f35-84ff-b2cd9107884d",
       "title": "Zentrale Hauptstadtresidenz für höchste Wohnansprüche",
       "rooms": 5,
       "size_qm": 223,
@@ -795,14 +804,17 @@
       "district": "Mitte",
       "plz": null,
       "street": null,
-      "url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
+      "url": "https://www.engelvoelkers.com/de/de/exposes/e4a9edef-b344-5f35-84ff-b2cd9107884d",
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-07T18:52:40.743943+00:00",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::5|223||mitte"
+      ]
     },
     {
-      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::3|154||mitte",
+      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::https://www.engelvoelkers.com/de/de/exposes/92abe969-6220-55de-a301-0c89719ed5e8",
       "title": "Ihr Logenplatz am Brandenburger Tor - Repräsentative Maisonette in historischer Bestlage",
       "rooms": 3,
       "size_qm": 154,
@@ -811,11 +823,14 @@
       "district": "Mitte",
       "plz": null,
       "street": null,
-      "url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
+      "url": "https://www.engelvoelkers.com/de/de/exposes/92abe969-6220-55de-a301-0c89719ed5e8",
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-07T18:52:40.743894+00:00",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::3|154||mitte"
+      ]
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::3|205||mitte",
@@ -1074,7 +1089,7 @@
       "gone_since": "2026-11-09T15:55:11.683038+00:00"
     },
     {
-      "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::5|198||10117",
+      "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7593751",
       "title": "SOFORT BEZUGSFREI IN ERSTKLASSIGER LAGE",
       "rooms": 5,
       "size_qm": 198,
@@ -1083,12 +1098,14 @@
       "district": "Mitte",
       "plz": "10117",
       "street": null,
-      "url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
+      "url": "https://www.kip.net/berlin/mieten/Wohnung_W7593751",
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
       "source_name": "kip.net",
       "found_at": "2026-10-28T17:50:31.473033+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-07T21:18:21.045077+00:00"
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::5|198||10117"
+      ]
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::5|223||mitte",
@@ -1176,7 +1193,7 @@
       "gone_since": "2026-12-03T09:14:19.831571+00:00"
     },
     {
-      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::6|563||prenzlauer berg",
+      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::https://www.engelvoelkers.com/de/de/exposes/fe42d505-7f5c-5047-bcc5-4949a2233103",
       "title": "Wohnen mit Klasse Vollmöbliertes Penthouse im Kollwitzkiez",
       "rooms": 6,
       "size_qm": 563,
@@ -1185,11 +1202,14 @@
       "district": "Prenzlauer Berg",
       "plz": null,
       "street": null,
-      "url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
+      "url": "https://www.engelvoelkers.com/de/de/exposes/fe42d505-7f5c-5047-bcc5-4949a2233103",
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-10-27T15:28:06.297703+00:00",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::6|563||prenzlauer berg"
+      ]
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::5.5|268||prenzlauer berg",
@@ -1272,12 +1292,47 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-10-26T22:36:26.521291+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-23T09:30:08.030572+00:00"
     }
   ],
   "near_misses": [
     {
-      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::3|149||10117",
+      "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7568931",
+      "title": "Wunderschöne große 5 Zimmer Altbauwohnung in zentraler Lage",
+      "rooms": 5,
+      "size_qm": 151,
+      "rent": 2490,
+      "price_per_sqm": 16.5,
+      "district": null,
+      "plz": "10119",
+      "street": null,
+      "url": "https://www.kip.net/berlin/mieten/Wohnung_W7568931",
+      "site_url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
+      "source_name": "kip.net",
+      "found_at": "2026-12-23T09:21:00.905111+00:00",
+      "miss_reason": "miete",
+      "still_listed": true
+    },
+    {
+      "key": "https://www.schacher-immobilien.de/angebote/wohnungen/?pageIdc99d0251=2#list_c99d0251::https://www.schacher-immobilien.de/objekte/bezugsfreies-einfamilienhaus-im-bungalowstil-in-begehrter-spitzenlage-von-falkensee-finkenkrug_4653.php",
+      "title": "Bezugsfreies Einfamilienhaus im Bungalowstil in begehrter Spitzenlage von Falkensee-Finkenkrug",
+      "rooms": 5,
+      "size_qm": 117,
+      "rent": 1995,
+      "price_per_sqm": 17.1,
+      "district": "Finkenkrug",
+      "plz": null,
+      "street": null,
+      "url": "https://www.schacher-immobilien.de/objekte/bezugsfreies-einfamilienhaus-im-bungalowstil-in-begehrter-spitzenlage-von-falkensee-finkenkrug_4653.php",
+      "site_url": "https://www.schacher-immobilien.de/angebote/wohnungen/?pageIdc99d0251=2#list_c99d0251",
+      "source_name": "schacher-immobilien.de",
+      "found_at": "2026-12-23T09:19:55.634687+00:00",
+      "miss_reason": "lage_unklar",
+      "still_listed": true
+    },
+    {
+      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::https://www.immobilie1.de/10117-berlin-deutschland-berlin-mitte-mitte-wohnung-luxuriose-exklusive-3-zimmer-wohnung-im-regierungsviertel-von-berlin-32610741",
       "title": "Luxuriöse & exklusive 3-Zimmer-Wohnung im Regierungsviertel von Berlin",
       "rooms": 3,
       "size_qm": 149,
@@ -1286,17 +1341,20 @@
       "district": "Regierungsviertel",
       "plz": "10117",
       "street": null,
-      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten",
+      "url": "https://www.immobilie1.de/10117-berlin-deutschland-berlin-mitte-mitte-wohnung-luxuriose-exklusive-3-zimmer-wohnung-im-regierungsviertel-von-berlin-32610741",
       "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten",
       "source_name": "immobilie1.de",
       "found_at": "2026-12-23T09:05:12.684340+00:00",
       "rent_warm": 2980,
       "rent_kalt_geschaetzt": 2533,
       "miss_reason": "miete",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::3|149||10117"
+      ]
     },
     {
-      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::3|87||10555",
+      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::https://www.immobilie1.de/10555-berlin-mitte-wohnung-moderne-wohnung-mit-eigenem-garten-im-beliebten-hansaviertel-zwischen-spree-und-tiergarten-32952653",
       "title": "Moderne Wohnung mit eigenem Garten - im beliebten Hansaviertel zwischen Spree und Tiergarten",
       "rooms": 3,
       "size_qm": 87,
@@ -1305,17 +1363,20 @@
       "district": "Hansaviertel",
       "plz": "10555",
       "street": null,
-      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten",
+      "url": "https://www.immobilie1.de/10555-berlin-mitte-wohnung-moderne-wohnung-mit-eigenem-garten-im-beliebten-hansaviertel-zwischen-spree-und-tiergarten-32952653",
       "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten",
       "source_name": "immobilie1.de",
       "found_at": "2026-12-23T09:05:12.683976+00:00",
       "rent_warm": 1830,
       "rent_kalt_geschaetzt": 1569,
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::3|87||10555"
+      ]
     },
     {
-      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten::3|149||10117",
+      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten::https://www.immobilie1.de/10117-berlin-deutschland-berlin-mitte-mitte-wohnung-luxuriose-exklusive-3-zimmer-wohnung-im-regierungsviertel-von-berlin-32610741",
       "title": "Luxuriöse & exklusive 3-Zimmer-Wohnung im Regierungsviertel von Berlin",
       "rooms": 3,
       "size_qm": 149,
@@ -1324,17 +1385,20 @@
       "district": null,
       "plz": "10117",
       "street": null,
-      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten",
+      "url": "https://www.immobilie1.de/10117-berlin-deutschland-berlin-mitte-mitte-wohnung-luxuriose-exklusive-3-zimmer-wohnung-im-regierungsviertel-von-berlin-32610741",
       "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten",
       "source_name": "immobilie1.de",
       "found_at": "2026-12-23T09:04:38.946382+00:00",
       "rent_warm": 2980,
       "rent_kalt_geschaetzt": 2533,
       "miss_reason": "miete",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten::3|149||10117"
+      ]
     },
     {
-      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::4|88|2500|10117",
+      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::https://www.immobilie1.de/10117-berlin-mitte-ortsteil-wohnung-grosszugige-4-zimmer-wohnung-mit-ca-87m2-ebk-und-balkon-in-berlin-mitte-30860385",
       "title": "Großzügige 4 Zimmer Wohnung mit ca. 87m², EBK und Balkon in Berlin-Mitte!",
       "rooms": 4,
       "size_qm": 88,
@@ -1343,12 +1407,15 @@
       "district": "Berlin-Mitte",
       "plz": "10117",
       "street": null,
-      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten",
+      "url": "https://www.immobilie1.de/10117-berlin-mitte-ortsteil-wohnung-grosszugige-4-zimmer-wohnung-mit-ca-87m2-ebk-und-balkon-in-berlin-mitte-30860385",
       "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten",
       "source_name": "immobilie1.de",
       "found_at": "2026-12-23T09:04:27.220514+00:00",
       "miss_reason": "miete",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::4|88|2500|10117"
+      ]
     },
     {
       "key": "https://www.berlinhaus.com/mietangebote/::u:|263.0|10785",
@@ -1453,7 +1520,7 @@
       "still_listed": true
     },
     {
-      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::3|84||moabit",
+      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::https://www.engelvoelkers.com/de/de/exposes/54ad0cdf-d402-5a0b-ab49-1e708d5d736c",
       "title": "Modernes Wohnen in der Euopacity: 3-Zimmer-Apartment mit Wasserblick",
       "rooms": 3,
       "size_qm": 84,
@@ -1462,14 +1529,17 @@
       "district": "Moabit",
       "plz": null,
       "street": null,
-      "url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
+      "url": "https://www.engelvoelkers.com/de/de/exposes/54ad0cdf-d402-5a0b-ab49-1e708d5d736c",
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-12-23T09:02:24.477420+00:00",
       "rent_warm": 2395,
       "rent_kalt_geschaetzt": 2143,
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::3|84||moabit"
+      ]
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3.5|99|1432|14059",
@@ -1486,7 +1556,8 @@
       "source_name": "kip.net",
       "found_at": "2026-12-23T09:00:22.949760+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-23T09:30:08.030676+00:00"
     },
     {
       "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::u:3|91|10623",
@@ -1502,23 +1573,6 @@
       "site_url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
       "source_name": "klingerimmobilien.de",
       "found_at": "2026-12-23T08:59:06.889819+00:00",
-      "miss_reason": "lage_unklar",
-      "still_listed": true
-    },
-    {
-      "key": "https://www.schacher-immobilien.de/angebote/wohnungen/?pageIdc99d0251=2#list_c99d0251::5|117|1995|finkenkrug",
-      "title": "Bezugsfreies Einfamilienhaus im Bungalowstil in begehrter Spitzenlage von Falkensee-Finkenkrug",
-      "rooms": 5,
-      "size_qm": 117,
-      "rent": 1995,
-      "price_per_sqm": 17.1,
-      "district": "Finkenkrug",
-      "plz": null,
-      "street": null,
-      "url": "https://www.schacher-immobilien.de/angebote/wohnungen/?pageIdc99d0251=2#list_c99d0251",
-      "site_url": "https://www.schacher-immobilien.de/angebote/wohnungen/?pageIdc99d0251=2#list_c99d0251",
-      "source_name": "schacher-immobilien.de",
-      "found_at": "2026-12-23T08:58:16.270105+00:00",
       "miss_reason": "lage_unklar",
       "still_listed": true
     },
@@ -1541,7 +1595,7 @@
       "gone_since": "2026-12-22T16:56:24.867469+00:00"
     },
     {
-      "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::4|145||10179",
+      "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/f9s6fp",
       "title": "Panorama-Weitblick über Berlin-Mitte: 145 m², 4 Zimmer, 29 m² Balkon – provisionsfrei",
       "rooms": 4,
       "size_qm": 145,
@@ -1550,13 +1604,15 @@
       "district": "Mitte",
       "plz": "10179",
       "street": null,
-      "url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
+      "url": "https://www.ohne-makler.net/immobilie/f9s6fp",
       "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
       "source_name": "ohne-makler.net",
       "found_at": "2026-12-22T15:10:29.680897+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-22T16:56:24.867469+00:00"
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::4|145||10179"
+      ]
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|82|1310|14059",
@@ -1947,7 +2003,7 @@
       "gone_since": "2026-12-16T03:30:12.560089+00:00"
     },
     {
-      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::3|90|2340|10117",
+      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::https://www.immobilie1.de/10117-berlin-mitte-ortsteil-wohnung-tolle-3-zimmer-wohnung-mit-ca-90m2-ebk-und-sonnigem-sudbalkon-in-berlin-mitte-33046999",
       "title": "NEU Tolle 3 Zimmer Wohnung mit ca. 90m², EBK und sonnigem Südbalkon in Berlin-Mitte!",
       "rooms": 3,
       "size_qm": 90,
@@ -1956,15 +2012,18 @@
       "district": "Berlin",
       "plz": "10117",
       "street": null,
-      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten",
+      "url": "https://www.immobilie1.de/10117-berlin-mitte-ortsteil-wohnung-tolle-3-zimmer-wohnung-mit-ca-90m2-ebk-und-sonnigem-sudbalkon-in-berlin-mitte-33046999",
       "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten",
       "source_name": "immobilie1.de",
       "found_at": "2026-11-30T20:51:37.709262+00:00",
       "miss_reason": "miete",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::3|90|2340|10117"
+      ]
     },
     {
-      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::3|87|1830|10555",
+      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::https://www.immobilie1.de/10555-berlin-mitte-wohnung-moderne-wohnung-mit-eigenem-garten-im-beliebten-hansaviertel-zwischen-spree-und-tiergarten-32952653",
       "title": "Moderne Wohnung mit eigenem Garten - im beliebten Hansaviertel zwischen Spree und Tiergarten",
       "rooms": 3,
       "size_qm": 87,
@@ -1973,15 +2032,18 @@
       "district": "Hansaviertel",
       "plz": "10555",
       "street": null,
-      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten",
+      "url": "https://www.immobilie1.de/10555-berlin-mitte-wohnung-moderne-wohnung-mit-eigenem-garten-im-beliebten-hansaviertel-zwischen-spree-und-tiergarten-32952653",
       "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten",
       "source_name": "immobilie1.de",
       "found_at": "2026-11-26T09:58:30.833309+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::3|87|1830|10555"
+      ]
     },
     {
-      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::3|83||moabit",
+      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::https://www.engelvoelkers.com/de/de/exposes/2fbb1eef-a45f-55cb-b9a4-65821373e0aa",
       "title": "Quartier Lehrter Straße – Idyllische Wohnoase in Berliner Toplage!",
       "rooms": 3,
       "size_qm": 83,
@@ -1990,14 +2052,17 @@
       "district": "Moabit",
       "plz": null,
       "street": null,
-      "url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
+      "url": "https://www.engelvoelkers.com/de/de/exposes/2fbb1eef-a45f-55cb-b9a4-65821373e0aa",
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-26T09:52:39.683675+00:00",
       "rent_warm": 2132,
       "rent_kalt_geschaetzt": 1883,
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::3|83||moabit"
+      ]
     },
     {
       "key": "https://www.flatbee.de/wohnung-mieten-berlin::3|83|2150|10117",
@@ -2054,7 +2119,7 @@
       "gone_since": "2026-12-23T09:05:18.850196+00:00"
     },
     {
-      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::5|550||friedrichshain",
+      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::https://www.engelvoelkers.com/de/de/exposes/125e6c15-1bc6-5ae6-92af-87aa7b621572",
       "title": "Auf höchstem LIVING LEVEL: Atemberaubendes Penthouse am Spreeufer",
       "rooms": 5,
       "size_qm": 550,
@@ -2063,12 +2128,15 @@
       "district": "Friedrichshain",
       "plz": null,
       "street": "Spreeufer",
-      "url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
+      "url": "https://www.engelvoelkers.com/de/de/exposes/125e6c15-1bc6-5ae6-92af-87aa7b621572",
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-23T19:51:38.991470+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::5|550||friedrichshain"
+      ]
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|96.3||10179",
@@ -2219,7 +2287,7 @@
       "gone_since": "2026-12-12T13:24:34.615953+00:00"
     },
     {
-      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::4|135||10707",
+      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::https://www.immobilie1.de/10707-berlin-wohnung-kurfurstendammbalconylift3-bathroomsparking-lot-opt-32521023",
       "title": "Besonderer Altbau - Erstbezug in san. AB -Whg. m. Flügeltüren und Parkett! Nahe Olivaer Platz!",
       "rooms": 4,
       "size_qm": 135,
@@ -2228,14 +2296,17 @@
       "district": null,
       "plz": "10707",
       "street": null,
-      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten",
+      "url": "https://www.immobilie1.de/10707-berlin-wohnung-kurfurstendammbalconylift3-bathroomsparking-lot-opt-32521023",
       "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten",
       "source_name": "immobilie1.de",
       "found_at": "2026-11-11T11:13:02.434281+00:00",
       "rent_warm": 1831,
       "rent_kalt_geschaetzt": 1426,
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::4|135||10707"
+      ]
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::12|718||charlottenburg",
@@ -2256,7 +2327,7 @@
       "gone_since": "2026-12-22T15:27:46.822712+00:00"
     },
     {
-      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::4|88||10117",
+      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::https://www.immobilie1.de/10117-berlin-mitte-ortsteil-wohnung-grosszugige-4-zimmer-wohnung-mit-ca-87m2-ebk-und-balkon-in-berlin-mitte-30860385",
       "title": "Großzügige 4 Zimmer Wohnung mit ca. 87m², EBK und Balkon in Berlin-Mitte!",
       "rooms": 4,
       "size_qm": 88,
@@ -2265,15 +2336,17 @@
       "district": "Mitte",
       "plz": "10117",
       "street": null,
-      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten",
+      "url": "https://www.immobilie1.de/10117-berlin-mitte-ortsteil-wohnung-grosszugige-4-zimmer-wohnung-mit-ca-87m2-ebk-und-balkon-in-berlin-mitte-30860385",
       "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten",
       "source_name": "immobilie1.de",
       "found_at": "2026-11-10T16:44:40.731322+00:00",
       "rent_warm": 2500,
       "rent_kalt_geschaetzt": 2236,
       "miss_reason": "miete",
-      "still_listed": false,
-      "gone_since": "2026-12-21T13:28:16.660484+00:00"
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::4|88||10117"
+      ]
     },
     {
       "key": "https://fineandmine.de/immobilien/::https://fineandmine.de/immobilien/wohnung-eigentumswohnung-etagenwohnung-in-berlin-kaufen-fam-108418/",
@@ -2370,7 +2443,7 @@
       "gone_since": "2026-12-23T09:05:18.850196+00:00"
     },
     {
-      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::4|86||prenzlauer berg",
+      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::https://www.engelvoelkers.com/de/de/exposes/a79f4499-3de2-52e6-b92a-4918df83b081",
       "title": "Attraktives Wohnen im Gleimviertel!",
       "rooms": 4,
       "size_qm": 86,
@@ -2379,12 +2452,15 @@
       "district": "Prenzlauer Berg",
       "plz": null,
       "street": null,
-      "url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
+      "url": "https://www.engelvoelkers.com/de/de/exposes/a79f4499-3de2-52e6-b92a-4918df83b081",
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-10-27T15:28:06.297667+00:00",
       "miss_reason": "groesse",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::4|86||prenzlauer berg"
+      ]
     }
   ],
   "time_online": {

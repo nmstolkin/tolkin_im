@@ -4,10 +4,10 @@
   "ki_cache_stunden": 24,
   "ki_cache_leer_stunden": 8,
   "criteria": {
-    "min_rooms": 3,
-    "min_size_qm": 80,
-    "min_rent": 1200,
-    "max_rent": 2300,
+    "min_rooms": 4,
+    "min_size_qm": 90,
+    "min_rent": 1000,
+    "max_rent": 2500,
     "areas": {
       "mitte": true,
       "prenzlauer_berg": true,

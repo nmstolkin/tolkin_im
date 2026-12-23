@@ -103,6 +103,14 @@ def listing_key(listing, site_url):
     """Stabiler Schluessel je Inserat (unveraendert gegenueber der alten
     Version, damit bereits Gemeldetes nicht erneut gemeldet wird)."""
     url = listing.get("url")
+    if url and (listing.get("url_uebersicht") or _seite(site_url, url) == _seite(site_url, site_url)):
+        # Der Link zeigt auf eine Uebersicht und unterscheidet nichts. Ohne
+        # Miete, denn die wird mal erkannt und mal nicht.
+        masse = [_normalize_key_part(listing.get(f)) for f in ("rooms", "size_qm")]
+        if any(masse):
+            ort = _normalize_key_part(listing.get("plz") or listing.get("district"))
+            return f"{site_url}::u:{'|'.join(masse)}|{ort}"
+        return f"{site_url}::u:{_normalize_key_part(listing.get('title'))}"
     if url:
         return f"{site_url}::{_normalize_key_part(url)}"
     teile = [
@@ -114,6 +122,48 @@ def listing_key(listing, site_url):
     if any(teile):
         return f"{site_url}::{'|'.join(teile)}"
     return f"{site_url}::{_normalize_key_part(listing.get('title'))}"
+
+
+def _seite(basis, url):
+    return urljoin(basis, url).rstrip("#/").lower()
+
+
+def markiere_uebersichtslinks(listings, site_url, page_url):
+    """Kennzeichnet Links, die nicht zu genau einem Inserat fuehren."""
+    titel_je_link = {}
+    for l in listings:
+        if l.get("url"):
+            titel_je_link.setdefault(_seite(site_url, l["url"]), set()).add(
+                (l.get("title"), l.get("size_qm")))
+    uebersicht = {_seite(site_url, site_url), _seite(site_url, page_url or site_url)}
+    for l in listings:
+        if l.get("url"):
+            link = _seite(site_url, l["url"])
+            if link in uebersicht or len(titel_je_link[link]) > 1:
+                l["url_uebersicht"] = True
+
+
+def migriere_app_daten(app, gemeldet):
+    """Einmalige, wiederholbare Bereinigung alter Eintraege: neue Schluessel
+    (der alte bleibt als Alias, damit nichts erneut gemeldet wird) und
+    Inserate von ausserhalb Berlins raus."""
+    for liste in ("matches", "near_misses"):
+        bleibt = []
+        for m in app.get(liste, []):
+            if kriterien.ausserhalb_berlins(m):
+                continue
+            site, alt = m.get("site_url"), m.get("key")
+            if site and alt == f"{site}::{_normalize_key_part(m.get('url'))}":
+                neu = listing_key(m, site)
+                if neu != alt:
+                    m["key"] = neu
+                    m.setdefault("alias_keys", []).append(alt)
+                    if alt in gemeldet:
+                        gemeldet[neu] = gemeldet[alt]
+            bleibt.append(m)
+        if liste in app:
+            app[liste] = bleibt
+    return app
 
 
 def source_name(site_url):
@@ -551,6 +601,7 @@ def abschliessen(r):
     # Fehlt die Miete, im Seitentext nachschlagen (KI/XHR liefern sie oft nicht mit)
     roh = extraktion.ergaenze_miete(r["listings"] or [], r.get("text"))
     listings = [l for l in (extraktion.normalisiere_inserat(x) for x in roh) if l]
+    markiere_uebersichtslinks(listings, site, r["page_url"])
     S["zaehler"][r["quelle"] or "?"] += 1
     print(f"  -> {len(listings)} Inserat(e) [{r['quelle']}, {r['strategie']}, {r['seiten']} Seite(n)]")
 
@@ -765,6 +816,9 @@ def _run():
     errors = {}
     kriterien.load_geocode_cache()
     _lade_config()
+    app = load_json(APP_DATA_FILE, None)
+    if app:
+        save_json(APP_DATA_FILE, migriere_app_daten(app, S["gemeldet"]))
     print(f"Bereits gemeldete Inserate: {len(S['gemeldet'])}")
 
     # Aussichtslose Quellen gar nicht erst abrufen (nur mit Cooldown)

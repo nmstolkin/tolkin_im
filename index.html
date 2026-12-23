@@ -377,7 +377,8 @@ function safeUrl(u){ return /^https?:\/\//i.test(u || '') ? esc(u) : '#'; }
 let seen = null;          // Stand in localStorage
 let newKeys = new Set();  // in dieser Sitzung neu (Markierung an der Karte)
 const itemKeys = m => [m.key, ...(m.alias_keys || [])];
-const isActive = m => m.still_listed !== false && !hidden.has(m.key);
+const has = (set, m) => itemKeys(m).some(k => set.has(k));
+const isActive = m => m.still_listed !== false && !has(hidden, m);
 
 function detectNew(){
   const active = allMatches.filter(isActive);
@@ -511,7 +512,7 @@ function setupDistrictChips(criteria){
 }
 
 function passesFilter(m){
-  if(hidden.has(m.key)) return false;
+  if(has(hidden, m)) return false;
   if(filterState.hideGone && m.still_listed === false) return false;
   if(filterState.search){
     const hay = `${m.title||''} ${m.district||''} ${m.plz||''} ${m.source_name||''}`.toLowerCase();
@@ -556,8 +557,8 @@ const NEAR_LABELS = {groesse:'Etwas zu klein', miete:'Etwas zu teuer', zimmer:'E
   lage_unklar:'Lage prüfen', miete_unklar:'Miete prüfen'};
 
 function cardHTML(m){
-  const isFav = favorites.has(m.key);
-  const isHidden = hidden.has(m.key);
+  const isFav = has(favorites, m);
+  const isHidden = has(hidden, m);
   const link = safeUrl(m.url || m.site_url);
   const gone = m.still_listed === false;
   const flags = [
@@ -605,9 +606,11 @@ document.addEventListener('click', e => {
   if(!btn) return;
   const key = btn.closest('.card').dataset.key;
   if(btn.dataset.act === 'fav') toggleFav(key);
-  else if(hidden.has(key)) unhideListing(key);
+  else if(has(hidden, itemFor(key))) unhideListing(key);
   else hideListing(key);
 });
+
+function itemFor(key){ return allItems().find(m => m.key === key) || {key}; }
 
 function emptyHTML(title, text){ return `<div class="empty"><h3>${title}</h3><p>${text}</p></div>`; }
 
@@ -634,7 +637,7 @@ function allItems(){
 }
 
 function renderFavorites(){
-  const sorted = sortMatches(allItems().filter(m => favorites.has(m.key)));
+  const sorted = sortMatches(allItems().filter(m => has(favorites, m)));
   document.getElementById('favSegCount').textContent = sorted.length;
   document.getElementById('favList').innerHTML = sorted.length
     ? sorted.map(cardHTML).join('')
@@ -792,7 +795,7 @@ function renderNearMisses(){
 }
 
 function renderHidden(){
-  const rows = sortMatches(allItems().filter(m => hidden.has(m.key)));
+  const rows = sortMatches(allItems().filter(m => has(hidden, m)));
   document.getElementById('hiddenSegCount').textContent = rows.length;
   document.getElementById('resetHiddenBtn').style.display = rows.length ? 'inline' : 'none';
   document.getElementById('hiddenList').innerHTML = rows.length
@@ -801,7 +804,8 @@ function renderHidden(){
 }
 
 function toggleFav(key){
-  if(favorites.has(key)) favorites.delete(key);
+  const m = itemFor(key);
+  if(has(favorites, m)) itemKeys(m).forEach(k => favorites.delete(k));
   else favorites.add(key);
   saveSet(FAV_KEY, favorites);
   renderFeed();
@@ -818,7 +822,7 @@ function hideListing(key){
 }
 
 function unhideListing(key){
-  hidden.delete(key);
+  itemKeys(itemFor(key)).forEach(k => hidden.delete(k));
   saveSet(HIDDEN_KEY, hidden);
   renderFeed();
   renderHidden();

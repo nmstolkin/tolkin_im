@@ -518,10 +518,56 @@ def _plz_in_aktivem_umkreisgebiet(plz, areas):
     return any(areas.get(key, True) and plz in plzs for key, plzs in paare)
 
 
+# Bezirke und Ortsteile: Womit beginnt eine Berliner Ortsangabe?
+_BERLINER_ORTE = """berlin mitte friedrichshain kreuzberg pankow charlottenburg wilmersdorf spandau
+steglitz zehlendorf tempelhof schöneberg neukölln treptow köpenick marzahn hellersdorf lichtenberg
+reinickendorf moabit hansaviertel tiergarten wedding gesundbrunnen prenzlauer weißensee blankenburg
+heinersdorf karow malchow wartenberg falkenberg stadtrandsiedlung niederschönhausen rosenthal
+wilhelmsruh buch französisch westend charlottenburg-nord grunewald schmargendorf halensee haselhorst
+siemensstadt staaken gatow kladow hakenfelde falkenhagener wilhelmstadt lichterfelde lankwitz dahlem
+nikolassee wannsee schlachtensee friedenau mariendorf marienfelde lichtenrade britz buckow rudow
+gropiusstadt plänterwald baumschulenweg johannisthal niederschöneweide altglienicke adlershof
+bohnsdorf oberschöneweide friedrichshagen rahnsdorf grünau müggelheim schmöckwitz biesdorf kaulsdorf
+mahlsdorf friedrichsfelde karlshorst hohenschönhausen alt-hohenschönhausen neu-hohenschönhausen
+fennpfuhl rummelsburg tegel konradshöhe heiligensee frohnau hermsdorf waidmannslust lübars wittenau
+märkisches borsigwalde alt-treptow alt-moabit city prenzlberg""".split()
+_BERLIN_ANFANG = re.compile(
+    r"^\W*(?:ortsteil |bezirk )?(?:" + "|".join(map(re.escape, _BERLINER_ORTE)) + r")\b")
+_ANDERE_STAEDTE = {"dresden", "minden", "kassel", "potsdam", "leipzig", "hamburg", "hannover",
+                   "düsseldorf", "frankfurt", "erfurt", "görlitz", "köln", "münchen"}
+
+
+def ausserhalb_berlins(listing):
+    """None (kein Anhaltspunkt), 'lage' (sicher nicht Berlin) oder
+    'lage_unklar' (Ortsangabe, die wir nicht als berlinisch kennen).
+
+    Noetig, weil beim Geocoding "Berlin" an die Adresse gehaengt wird: die
+    Leibnizstr. 1 in Minden-Baerenkaempen wurde so zur Leibnizstr. in
+    Charlottenburg."""
+    if listing.get("plz_fremd"):
+        return "lage"
+    plz = str(listing.get("plz") or "").strip()
+    if plz:
+        # Berlin reicht von 10115 bis 14199; 144xx ist schon Potsdam
+        return "lage" if plz.isdigit() and not 10115 <= int(plz) <= 14199 else None
+    ort = str(listing.get("district") or "").strip().lower()
+    if not ort:
+        return None
+    if ort in _ANDERE_STAEDTE:
+        return "lage"
+    kieze = [h for hints in CRITERIA.get("kiez_hints", {}).values() for h in hints]
+    if _BERLIN_ANFANG.search(ort) or any(h in ort for h in kieze):
+        return None
+    return "lage_unklar"
+
+
 def pruefe_lage(listing):
     """'ok', 'lage' (sicher ausserhalb) oder 'lage_unklar' (moeglicherweise
     im Gebiet, aber ohne Adresse nicht pruefbar). 'lage_unklar' wandert in
     die Knapp-verfehlt-Liste, statt still zu verschwinden."""
+    fremd = ausserhalb_berlins(listing)
+    if fremd:
+        return fremd
     areas = CRITERIA.get("areas", {})
     plz = str(listing.get("plz") or "").strip()
     haystack = f"{(listing.get('district') or '').lower()} {(listing.get('title') or '').lower()}"

@@ -176,3 +176,66 @@ def test_polygon_schleife_wird_erkannt():
     schleife = [[52.50, 13.30], [52.55, 13.40], [52.55, 13.30], [52.50, 13.40]]
     assert k.polygon_ueberschneidungen(schleife) != []
 
+
+
+# --- Inserate von ausserhalb Berlins ---------------------------------------
+
+def test_fremde_plz_wird_gemerkt_und_verworfen():
+    import extraktion, kriterien
+    l = extraktion.normalisiere_inserat({"title": "Wohnung", "plz": "32425", "street": "Leibnizstr. 1"})
+    assert l["plz"] is None and l["plz_fremd"] is True
+    assert kriterien.pruefe_lage(l) == "lage"
+
+
+def test_unbekannter_ortsteil_ohne_plz_ist_kein_treffer():
+    import kriterien
+    minden = {"district": "Bärenkämpen", "street": "Leibnizstr. 1", "title": "6-Zimmer-Wohnung"}
+    assert kriterien.pruefe_lage(minden) == "lage_unklar"
+    assert kriterien.pruefe_lage({"district": "Mi-Tiergarten"}) == "lage_unklar"
+    assert kriterien.pruefe_lage({"district": "Dresden"}) == "lage"
+    for ort in ("Mitte", "Berlin-Mitte", "Prenzlauer Berg", "Charlottenburg", "Kollwitzkiez"):
+        assert kriterien.ausserhalb_berlins({"district": ort}) is None, ort
+
+
+# --- Schluessel bei Uebersichtslinks ----------------------------------------
+
+SEITE = "https://www.beispiel.de/mietangebote/"
+
+
+def _inserat(titel, qm, url=SEITE):
+    return {"title": titel, "rooms": 3, "size_qm": qm, "district": "Mitte", "url": url}
+
+
+def test_uebersichtslink_ergibt_verschiedene_schluessel():
+    import scrape
+    a, b = _inserat("A", 90), _inserat("B", 100)
+    assert scrape.listing_key(a, SEITE) != scrape.listing_key(b, SEITE)
+    c, d = _inserat("C", 90, "/immobilien#angebote"), _inserat("D", 100, "/immobilien#angebote")
+    scrape.markiere_uebersichtslinks([c, d], SEITE, SEITE)
+    assert scrape.listing_key(c, SEITE) != scrape.listing_key(d, SEITE)
+
+
+def test_eigener_inseratslink_behaelt_alten_schluessel():
+    import scrape
+    a = _inserat("A", 90, SEITE + "expose-1")
+    scrape.markiere_uebersichtslinks([a], SEITE, SEITE)
+    assert scrape.listing_key(a, SEITE) == SEITE + "::" + SEITE + "expose-1"
+
+
+def test_migration_meldet_nichts_erneut_und_entfernt_fremde_orte():
+    import scrape
+    alt = SEITE + "::" + SEITE
+    gut = dict(_inserat("A", 90), key=alt, site_url=SEITE)
+    fremd = dict(_inserat("B", 122), key=alt, site_url=SEITE, district="Bärenkämpen")
+    gemeldet = {alt: "2026-12-16T18:00:00+00:00"}
+    app = scrape.migriere_app_daten({"matches": [gut, fremd], "near_misses": []}, gemeldet)
+    assert [m["title"] for m in app["matches"]] == ["A"]
+    neu = app["matches"][0]["key"]
+    assert neu == scrape.listing_key(_inserat("A", 90), SEITE) and neu in gemeldet
+    assert app["matches"][0]["alias_keys"] == [alt]
+    assert scrape.migriere_app_daten(app, gemeldet)["matches"][0]["alias_keys"] == [alt]
+
+
+def test_potsdamer_plz_ist_nicht_berlin():
+    import kriterien
+    assert kriterien.pruefe_lage({"plz": "14467", "district": "Potsdam"}) == "lage"

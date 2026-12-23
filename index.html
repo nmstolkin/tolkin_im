@@ -7,421 +7,175 @@
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Wohnungssuche Berlin">
-<meta name="theme-color" content="#14181F">
+<meta name="theme-color" content="#F3F5F8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1217" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <style>
-  :root{
-    --ink:#14181F;
-    --ink-soft:#2C333E;
-    --paper:#FFFFFF;
-    --surface:#F1F3F5;
-    --surface-2:#E7EAEE;
-    --line:#DDE2E7;
-    --signal:#FFD400;
-    --signal-deep:#8A7200;
-    --alert:#D42B1F;
-    --alert-pale:#FCEBE9;
-    --live:#0B7A52;
-    --live-pale:#E4F2EC;
-    --muted:#69727E;
-  }
-  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
-  html,body{margin:0;padding:0;}
-  body{
-    background:var(--surface);
-    color:var(--ink);
-    font-family:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;
-    font-size:15px;
-    line-height:1.45;
-    padding-bottom:calc(74px + env(safe-area-inset-bottom));
-    min-height:100vh;
-    -webkit-font-smoothing:antialiased;
-  }
-  button,input,select{font-family:inherit;font-size:inherit;}
-  h1,h2,h3{margin:0;font-weight:600;letter-spacing:-0.015em;}
+:root{
+  --bg:#F3F5F8; --card:#FFFFFF; --ink:#131820; --muted:#616B7A; --line:#E2E6EC;
+  --accent:#2148C0; --accent-ink:#FFFFFF; --accent-soft:#E8EDFB;
+  --live:#0E7A55; --alert:#C2362B; --warn:#8A5A00; --warn-soft:#FFF1CF;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#0F1217; --card:#191E26; --ink:#EEF1F6; --muted:#98A2B3; --line:#2A313C;
+  --accent:#8FA8FF; --accent-ink:#0F1217; --accent-soft:#232C4A;
+  --live:#4CC79A; --alert:#FF8A7E; --warn:#F0C265; --warn-soft:#3A2F16;
+}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.45 "Schibsted Grotesk",-apple-system,system-ui,sans-serif;
+  padding-bottom:calc(92px + env(safe-area-inset-bottom));min-height:100vh;-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.015em}
+header,main{max-width:640px;margin:0 auto}
+header{padding:calc(18px + env(safe-area-inset-top)) 18px 6px}
+.head-row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+h1{font-size:28px;font-weight:800;letter-spacing:-.03em}
+.meta{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:13px;margin-top:2px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--live)}
+.dot.stale{background:var(--warn)}
+.run-now-btn{background:var(--accent);color:var(--accent-ink);border:0;border-radius:999px;padding:10px 16px;font-size:14px;font-weight:600;white-space:nowrap}
+.run-now-btn:disabled{opacity:.5}
+#runNowMsg{font-size:13px;color:var(--muted);margin-top:8px}
+main{padding:10px 16px}
 
-  /* ---------- Kopfbereich: Anzeigetafel ---------- */
-  header{
-    background:var(--ink);
-    color:#fff;
-    padding:calc(16px + env(safe-area-inset-top)) 18px 16px;
-    position:sticky; top:0; z-index:6;
-  }
-  header .eyebrow{
-    font-size:12px;
-    color:rgba(255,255,255,.55);
-    margin:0 0 2px;
-    font-weight:500;
-  }
-  header h1{font-size:17px;font-weight:600;color:#fff;}
-  header .meta{
-    margin-top:12px;
-    padding-top:12px;
-    border-top:1px solid rgba(255,255,255,.14);
-    font-size:12.5px;
-    color:rgba(255,255,255,.66);
-    display:flex; align-items:center; gap:7px; flex-wrap:wrap;
-  }
-  .dot{width:7px;height:7px;border-radius:50%;background:var(--signal);display:inline-block;}
+.segmented{display:flex;background:var(--line);border-radius:12px;padding:3px;margin-bottom:12px}
+.segmented button{flex:1;border:0;background:none;border-radius:9px;padding:8px;font-size:14px;font-weight:600;color:var(--muted)}
+.segmented button.selected{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(10,20,40,.14)}
+.segmented span{font-weight:500;color:var(--muted);margin-left:5px;font-variant-numeric:tabular-nums}
 
-  .run-now-btn{
-    flex-shrink:0;
-    background:var(--signal);
-    color:var(--ink);
-    border:none;
-    border-radius:4px;
-    padding:9px 14px;
-    font-size:13px;
-    font-weight:700;
-    letter-spacing:.01em;
-  }
-  .run-now-btn:active{background:#E6BF00;}
-  .run-now-btn:disabled{opacity:.45;}
+.filter-toggle{display:flex;gap:8px;margin-bottom:8px}
+.searchbox{flex:1;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:16px}
+.filter-toggle button{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 15px;font-weight:600;font-size:14px}
+.active-count{display:inline-block;margin-left:6px;background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:0 6px;font-size:11px}
+.filter-panel{display:none;background:var(--card);border-radius:16px;padding:16px;margin-bottom:10px}
+.filter-panel.open{display:block}
+.filter-row{margin-bottom:16px}
+.filter-row label:not(.switch){display:block;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:8px}
+.chip-group,.status-filter{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600}
+.chip.selected{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.range-row{display:flex;align-items:center;gap:12px}
+.range-row input{flex:1;accent-color:var(--accent)}
+.range-val{font-size:13px;font-weight:700;min-width:80px;text-align:right}
+.sort-select,.text-input{width:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 12px;font-size:16px}
+.filter-actions{display:flex;justify-content:flex-end}
+.reset-btn,.refresh{border:0;background:none;color:var(--accent);font-size:13px;font-weight:600;padding:4px 0}
+.count-row{display:flex;justify-content:space-between;align-items:baseline;margin:10px 4px;font-size:13px;color:var(--muted);min-height:4px}
+.count-row strong{color:var(--ink)}
 
-  /* ---------- Untere Navigation ---------- */
-  .bottom-nav{
-    position:fixed; left:0; right:0; bottom:0; z-index:20;
-    display:flex;
-    background:var(--paper);
-    border-top:1px solid var(--line);
-    padding:7px 2px calc(7px + env(safe-area-inset-bottom));
-  }
-  .nav-item{
-    flex:1; display:flex; flex-direction:column; align-items:center; gap:3px;
-    background:none; border:none; padding:4px 2px;
-    color:var(--muted); position:relative;
-  }
-  .nav-item .nav-icon{
-    display:flex; align-items:center; justify-content:center;
-    height:20px;
-  }
-  .nav-item .nav-icon svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;}
-  .nav-item .nav-label{font-size:10px;font-weight:600;}
-  .nav-item.active{color:var(--ink);}
-  .nav-item.active .nav-icon{position:relative;}
-  .nav-item.active .nav-icon::after{
-    content:""; position:absolute; bottom:-3px; left:50%; transform:translateX(-50%);
-    width:16px; height:2.5px; background:var(--signal); border-radius:2px;
-  }
-  .nav-item .nav-badge{
-    position:absolute; top:-2px; right:calc(50% - 21px);
-    min-width:16px; height:16px; padding:0 4px;
-    border-radius:8px; background:var(--alert); color:#fff;
-    font-size:10px; font-weight:700; line-height:16px; text-align:center;
-  }
-  .tabs,.tab{display:none;}
+.card{background:var(--card);border-radius:18px;padding:16px;margin-bottom:12px}
+.card-gone{opacity:.6}
+.flags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.flag{font-size:12px;font-weight:700;border-radius:6px;padding:2px 8px;background:var(--line);color:var(--muted)}
+.flag.new{background:var(--accent);color:var(--accent-ink)}
+.flag.near{background:var(--warn-soft);color:var(--warn)}
+.price-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.rent-figure{font-size:30px;font-weight:800;letter-spacing:-.03em;line-height:1.1}
+.rent-figure small{font-size:14px;font-weight:600;color:var(--muted);letter-spacing:0;margin-left:5px}
+.rent-sub{font-size:13px;color:var(--muted);text-align:right}
+.scale{position:relative;height:5px;border-radius:3px;background:var(--line);margin:10px 0 4px}
+.scale i{position:absolute;top:-3px;width:11px;height:11px;margin-left:-5.5px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 2px var(--card)}
+.scale.over i{background:var(--warn)}
+.scale-labels{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+.facts{display:flex;gap:18px;margin:13px 0 9px;flex-wrap:wrap}
+.facts div{font-size:12px;color:var(--muted)}
+.facts b{display:block;font-size:16px;color:var(--ink);font-weight:700}
+.card h2{font-size:15px;font-weight:600;line-height:1.35;overflow-wrap:anywhere}
+.site{font-size:12.5px;color:var(--muted);margin-top:4px}
+.card-actions{display:flex;gap:8px;margin-top:14px}
+.card-actions a,.card-actions button{border:0;border-radius:11px;padding:11px 14px;font-size:14px;font-weight:600;text-align:center;text-decoration:none;background:var(--bg);color:var(--ink)}
+.card-actions a{flex:1;background:var(--accent-soft);color:var(--accent)}
+.card-actions .fav-btn.active{background:var(--ink);color:var(--bg)}
 
-  main{padding:14px 14px 8px;}
+.empty{text-align:center;padding:44px 24px;color:var(--muted)}
+.empty h3{color:var(--ink);font-size:16px;margin-bottom:6px}
+.empty p{margin:0;font-size:14px}
+.hint{font-size:13px;color:var(--muted);margin:6px 4px 12px}
 
-  /* ---------- Suche und Filter ---------- */
-  .filter-toggle{
-    display:flex; align-items:center; gap:8px;
-    background:var(--paper);
-    border:1px solid var(--line);
-    border-radius:6px;
-    padding:6px 6px 6px 10px;
-    margin-bottom:8px;
-  }
-  .searchbox{
-    flex:1; border:none; background:none; padding:6px 0;
-    font-size:14px; color:var(--ink);
-  }
-  .searchbox:focus{outline:none;}
-  .searchbox::placeholder{color:var(--muted);}
-  .filter-toggle button{
-    border:1px solid var(--line); background:var(--surface);
-    color:var(--ink); font-size:13px; font-weight:600;
-    padding:7px 12px; border-radius:5px;
-    display:flex; align-items:center; gap:6px;
-  }
-  .filter-toggle .active-count{
-    background:var(--ink); color:#fff;
-    font-size:10.5px; font-weight:700;
-    border-radius:8px; padding:1px 6px;
-  }
+.settings-card{background:var(--card);border-radius:16px;padding:16px;margin-bottom:12px}
+.settings-card h3{font-size:15px;margin-bottom:6px}
+.settings-card .help{font-size:13px;color:var(--muted);margin:0 0 12px}
+.field-label{font-size:13px;font-weight:600;color:var(--muted);margin:13px 0 5px}
+.toggle-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 0}
+.switch{position:relative;width:46px;height:27px;flex-shrink:0}
+.switch input{opacity:0;width:0;height:0}
+.switch .slider{position:absolute;inset:0;background:var(--line);border-radius:14px}
+.switch .slider:before{content:"";position:absolute;width:21px;height:21px;left:3px;top:3px;background:#fff;border-radius:50%;transition:transform .15s;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.switch input:checked + .slider{background:var(--accent)}
+.switch input:checked + .slider:before{transform:translateX(19px)}
+.switch input:focus-visible + .slider{outline:2px solid var(--accent);outline-offset:2px}
+.save-btn{width:100%;margin-top:14px;padding:13px;border:0;border-radius:11px;background:var(--accent);color:var(--accent-ink);font-weight:700}
+.save-btn:disabled{opacity:.5}
+.settings-msg{margin-top:10px;font-size:13px}.settings-msg.ok{color:var(--live)}.settings-msg.err{color:var(--alert)}
 
-  .filter-panel{
-    background:var(--paper);
-    border:1px solid var(--line);
-    border-radius:6px;
-    padding:14px;
-    margin-bottom:8px;
-    display:none;
-  }
-  .filter-panel.open{display:block;}
-  .filter-row{margin-bottom:16px;}
-  .filter-row:last-child{margin-bottom:0;}
-  .filter-row label{
-    display:block; font-size:12.5px; font-weight:600;
-    color:var(--muted); margin-bottom:8px;
-  }
-  .chip-group{display:flex;flex-wrap:wrap;gap:6px;}
-  .chip{
-    font-size:13px; font-weight:600;
-    padding:7px 13px; border-radius:4px;
-    border:1px solid var(--line); background:var(--paper); color:var(--ink);
-  }
-  .chip.selected{background:var(--ink);border-color:var(--ink);color:#fff;}
-  .range-row{display:flex;align-items:center;gap:12px;}
-  .range-row input[type="range"]{flex:1;accent-color:var(--ink);}
-  .range-val{
-    font-size:13px; font-weight:700; min-width:72px; text-align:right;
-    font-variant-numeric:tabular-nums; color:var(--ink);
-  }
-  .sort-select{
-    width:100%; padding:10px; border-radius:5px;
-    border:1px solid var(--line); background:var(--paper);
-    font-size:14px; color:var(--ink);
-  }
-  .filter-actions{display:flex;justify-content:flex-end;margin-top:14px;}
-  .reset-btn{border:none;background:none;color:var(--alert);font-size:13px;font-weight:600;padding:4px;}
+.status-summary{display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border-radius:16px;padding:12px 4px;margin-bottom:12px;text-align:center}
+.status-stat .num{font-size:22px;font-weight:800}.status-stat.ok .num{color:var(--live)}.status-stat.err .num{color:var(--alert)}
+.status-stat .lbl{font-size:11px;color:var(--muted)}
+.status-filter{margin-bottom:10px}
+.status-row{display:flex;gap:11px;align-items:center;background:var(--card);border-radius:12px;padding:11px 13px;margin-bottom:6px}
+.status-badge{width:8px;height:8px;border-radius:50%;flex-shrink:0;background:var(--muted)}
+.status-badge.ok{background:var(--live)}.status-badge.error{background:var(--alert)}
+.status-row .info{min-width:0}
+.status-row .name,.status-row .detail{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.status-row .name{font-size:14px;font-weight:600}.status-row .detail{font-size:12px;color:var(--muted)}
 
-  .count-row{
-    display:flex; justify-content:space-between; align-items:baseline;
-    margin:12px 2px 10px;
-  }
-  .count-row .n{font-size:13px;color:var(--muted);font-weight:500;}
-  .count-row .n strong{color:var(--ink);font-variant-numeric:tabular-nums;}
-  .refresh{border:none;background:none;color:var(--ink);font-size:13px;font-weight:600;padding:4px 2px;}
+#mapContainer{height:calc(100vh - 290px);min-height:340px;border-radius:18px;overflow:hidden;z-index:1}
+.map-note{font-size:12px;color:var(--muted);margin:9px 4px 0}
+.map-popup{color:#131820}.map-popup h3{font-size:14px;margin-bottom:5px}.map-popup p{margin:0 0 6px}.map-popup a{font-weight:700}
+.draw-toolbar{display:flex;gap:6px;margin-bottom:9px;flex-wrap:wrap}
+.draw-toolbar-controls{display:none;gap:6px}
+.draw-btn{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 13px;font-size:13px;font-weight:600}
+.draw-btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.draw-btn.danger{color:var(--alert)}
+.draw-banner{background:var(--warn-soft);color:var(--warn);border-radius:10px;padding:10px 12px;font-size:13px;font-weight:600;margin-bottom:9px}
 
-  /* ---------- Inserat-Zeilen ---------- */
-  .card{
-    background:var(--paper);
-    border:1px solid var(--line);
-    border-left:3px solid var(--signal);
-    border-radius:5px;
-    padding:13px 13px 11px;
-    margin-bottom:7px;
-    position:relative;
-  }
-  .card.card-gone{border-left-color:var(--line);background:#FAFBFC;}
-  .card.card-gone .rent-figure{color:var(--muted);}
-  .gone-banner{
-    display:inline-block;
-    background:var(--surface-2); color:var(--muted);
-    font-size:11px; font-weight:700;
-    padding:3px 7px; border-radius:3px; margin-bottom:9px;
-  }
-  .card-link{text-decoration:none;color:inherit;display:block;}
-  .card-top-row{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;}
-  .card h2{
-    font-size:14.5px; font-weight:600; line-height:1.35;
-    color:var(--ink); flex:1; margin:0 0 2px;
-  }
-
-  .rent-figure{
-    font-size:21px; font-weight:700; letter-spacing:-0.02em;
-    font-variant-numeric:tabular-nums; color:var(--ink);
-    line-height:1.1; white-space:nowrap;
-  }
-  .rent-figure .unit{font-size:13px;font-weight:600;color:var(--muted);margin-left:2px;}
-  .rent-sub{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums;text-align:right;}
-
-  .fav-btn{
-    border:none; background:none;
-    width:30px; height:30px; border-radius:4px;
-    font-size:17px; line-height:1; color:var(--muted);
-    flex-shrink:0; display:flex; align-items:center; justify-content:center;
-  }
-  .fav-btn.active{color:var(--signal-deep);background:#FFF8D6;}
-
-  .card .tags{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 7px;}
-  .tag{
-    font-size:12px; font-weight:600;
-    padding:3px 8px; border-radius:3px;
-    background:var(--surface); color:var(--ink-soft);
-    font-variant-numeric:tabular-nums;
-  }
-  .tag.rent{background:var(--surface);color:var(--ink-soft);}
-  .card .site{font-size:11.5px;color:var(--muted);}
-  .card .found{font-size:11px;color:var(--muted);margin-top:3px;}
-
-  .card-actions{
-    display:flex; gap:6px; margin-top:11px; padding-top:10px;
-    border-top:1px solid var(--line);
-  }
-  .card-actions a, .card-actions button{
-    flex:1; text-align:center; font-size:12.5px; font-weight:600;
-    padding:8px; border-radius:4px;
-    border:1px solid var(--line); background:var(--paper); color:var(--ink);
-    text-decoration:none;
-  }
-  .card-actions button.hide-btn{color:var(--muted);}
-
-  .empty{text-align:center;padding:52px 24px 40px;color:var(--muted);}
-  .empty .icon{font-size:30px;margin-bottom:12px;opacity:.5;}
-  .empty h3{color:var(--ink);margin:0 0 7px;font-size:15.5px;}
-  .empty p{margin:0;font-size:13.5px;line-height:1.55;}
-
-  .hint{
-    margin:18px 0 0; padding:12px 14px;
-    background:var(--paper); border:1px solid var(--line); border-radius:5px;
-    font-size:12px; color:var(--muted); line-height:1.5;
-  }
-
-  /* ---------- Status ---------- */
-  .status-summary{display:flex;gap:7px;margin-bottom:12px;}
-  .status-stat{
-    flex:1; background:var(--paper); border:1px solid var(--line);
-    border-radius:5px; padding:11px 8px; text-align:center;
-  }
-  .status-stat .num{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums;}
-  .status-stat.ok .num{color:var(--live);}
-  .status-stat.err .num{color:var(--alert);}
-  .status-stat .lbl{font-size:11px;color:var(--muted);margin-top:1px;}
-
-  .status-row{
-    display:flex; align-items:center; gap:10px;
-    background:var(--paper); border:1px solid var(--line);
-    border-radius:5px; padding:10px 12px; margin-bottom:6px;
-  }
-  .status-badge{width:8px;height:8px;border-radius:50%;flex-shrink:0;}
-  .status-badge.ok{background:var(--live);}
-  .status-badge.error{background:var(--alert);}
-  .status-badge.hopeless{background:var(--ink);opacity:.35;}
-  .status-badge.unknown{background:var(--muted);}
-  .status-row .info{flex:1;min-width:0;}
-  .status-row .name{font-size:13px;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-  .status-row .detail{font-size:11.5px;color:var(--muted);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-  .status-filter{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap;}
-
-  /* ---------- Karte ---------- */
-  #mapContainer{
-    width:100%; height:calc(100vh - 300px); min-height:340px;
-    border-radius:5px; border:1px solid var(--line); overflow:hidden;
-  }
-  .map-note{font-size:11.5px;color:var(--muted);margin:9px 2px 0;line-height:1.45;}
-  .leaflet-popup-content{font-family:inherit;min-width:180px;}
-  .map-popup h3{margin:0 0 5px;font-size:13.5px;font-weight:600;color:var(--ink);}
-  .map-popup .tags{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px;}
-  .map-popup .tag{font-size:11.5px;font-weight:600;padding:2px 7px;border-radius:3px;background:var(--surface);color:var(--ink-soft);}
-  .map-popup a{font-size:12.5px;font-weight:600;color:var(--ink);}
-
-  .draw-toolbar{display:flex;gap:6px;margin-bottom:9px;flex-wrap:wrap;}
-  .draw-toolbar-controls{display:none;gap:6px;}
-  .draw-btn{
-    border:1px solid var(--line); border-radius:5px;
-    padding:9px 13px; font-size:13px; font-weight:600;
-    background:var(--paper); color:var(--ink);
-  }
-  .draw-btn.primary{background:var(--ink);border-color:var(--ink);color:#fff;}
-  .draw-btn.danger{color:var(--alert);}
-  .draw-btn:active{opacity:.75;}
-  .draw-banner{
-    background:#FFF8D6; color:var(--signal-deep);
-    border-radius:5px; padding:10px 12px;
-    font-size:12.5px; font-weight:600; margin-bottom:9px;
-  }
-  .draw-point-marker{
-    background:var(--ink); border:2px solid #fff; border-radius:50%;
-    width:12px;height:12px;
-  }
-
-  /* ---------- Einstellungen ---------- */
-  .settings-card{
-    background:var(--paper); border:1px solid var(--line);
-    border-radius:6px; padding:15px; margin-bottom:10px;
-  }
-  .settings-card h3{margin:0 0 5px;font-size:14.5px;font-weight:600;color:var(--ink);}
-  .settings-card p.help{margin:0 0 12px;font-size:12.5px;color:var(--muted);line-height:1.5;}
-  .toggle-row{display:flex;align-items:center;justify-content:space-between;padding:6px 0;gap:12px;}
-  .toggle-row .label{font-size:13.5px;font-weight:500;color:var(--ink);}
-  .switch{position:relative;width:46px;height:27px;flex-shrink:0;}
-  .switch input{opacity:0;width:0;height:0;}
-  .switch .slider{position:absolute;inset:0;background:var(--surface-2);border-radius:14px;transition:background .15s;}
-  .switch .slider:before{
-    content:"";position:absolute;width:21px;height:21px;left:3px;top:3px;
-    background:#fff;border-radius:50%;transition:transform .15s;
-    box-shadow:0 1px 3px rgba(0,0,0,.2);
-  }
-  .switch input:checked + .slider{background:var(--ink);}
-  .switch input:checked + .slider:before{transform:translateX(19px);}
-
-  .field-label{font-size:12.5px;font-weight:600;color:var(--muted);margin:13px 0 5px;}
-  .field-label:first-child{margin-top:0;}
-  .text-input{
-    width:100%; padding:10px 12px; border-radius:5px;
-    border:1px solid var(--line); background:var(--paper);
-    font-size:14px; color:var(--ink);
-  }
-  .text-input:focus{outline:2px solid var(--ink);outline-offset:-2px;}
-  .save-btn{
-    width:100%; margin-top:14px; padding:13px;
-    border:none; border-radius:5px;
-    background:var(--ink); color:#fff;
-    font-size:14.5px; font-weight:700;
-  }
-  .save-btn:active{background:var(--ink-soft);}
-  .save-btn:disabled{opacity:.45;}
-  .settings-msg{margin-top:10px;font-size:12.5px;line-height:1.45;}
-  .settings-msg.ok{color:var(--live);}
-  .settings-msg.err{color:var(--alert);}
-
-  @media (prefers-reduced-motion: reduce){
-    *{transition:none !important;}
-  }
-  :focus-visible{outline:2px solid var(--ink);outline-offset:2px;}
+.bottom-nav{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));max-width:616px;margin:0 auto;z-index:20;display:flex;
+  background:var(--card);border:1px solid var(--line);border-radius:22px;padding:6px;box-shadow:0 8px 28px rgba(10,20,40,.16)}
+.nav-item{flex:1;position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;background:none;border:0;border-radius:16px;padding:7px 2px;color:var(--muted)}
+.nav-item.active{background:var(--accent-soft);color:var(--accent)}
+.nav-item svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nav-label{font-size:11px;font-weight:600}
+.nav-badge{position:absolute;top:2px;left:calc(50% + 6px);min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--alert);color:var(--card);font-size:11px;font-weight:700;line-height:18px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 
 <header>
-  <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;">
+  <div class="head-row">
     <div>
-      <p class="eyebrow">Berlin</p>
-      <h1>Wohnungssuche</h1>
+      <h1>Wohnungen</h1>
+      <div class="meta"><span class="dot" id="statusDot"></span><span id="lastUpdate">Lade Stand …</span></div>
     </div>
     <button class="run-now-btn" id="runNowBtn">Jetzt suchen</button>
   </div>
-  <div class="meta"><span class="dot" id="statusDot"></span><span id="lastUpdate">Lade Stand …</span></div>
-  <div id="runNowMsg" style="font-size:12px;margin-top:8px;color:var(--signal);display:none;"></div>
+  <div id="runNowMsg" style="display:none;" role="status"></div>
 </header>
 
 <nav class="bottom-nav">
-  <button class="nav-item active" data-tab="feed">
-    <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/></svg></span>
-    <span class="nav-label">Inserate</span>
-    <span class="nav-badge" id="feedTabCount" style="display:none;"></span>
-  </button>
-  <button class="nav-item" data-tab="favorites">
-    <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="m12 3.8 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 10l5.9-.9z"/></svg></span>
-    <span class="nav-label">Gemerkt</span>
-    <span class="nav-badge" id="favTabCount" style="display:none;"></span>
-  </button>
-  <button class="nav-item" data-tab="nearmiss">
-    <span class="nav-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v5l3 1.8"/></svg></span>
-    <span class="nav-label">Knapp</span>
-    <span class="nav-badge" id="nearTabCount" style="display:none;"></span>
-  </button>
-  <button class="nav-item" data-tab="hidden">
-    <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M3 3l18 18"/><path d="M10.6 10.6a2 2 0 0 0 2.8 2.8"/><path d="M9.4 5.4A9.5 9.5 0 0 1 12 5c5 0 9 4.5 9 7a11 11 0 0 1-2.4 3.4M6.3 6.8C4.2 8.2 3 10.3 3 12c0 2.5 4 7 9 7a9 9 0 0 0 3.3-.6"/></svg></span>
-    <span class="nav-label">Verborgen</span>
-    <span class="nav-badge" id="hiddenTabCount" style="display:none;"></span>
-  </button>
-  <button class="nav-item" data-tab="map">
-    <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M9 4 3 6.5v13.5L9 17.5l6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg></span>
-    <span class="nav-label">Karte</span>
-  </button>
-  <button class="nav-item" data-tab="status">
-    <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M4 19V11M9.3 19V5M14.7 19v-6M20 19V8"/></svg></span>
-    <span class="nav-label">Status</span>
-    <span class="nav-badge" id="statusTabCount" style="display:none;"></span>
-  </button>
-  <button class="nav-item" data-tab="settings">
-    <span class="nav-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 14.5a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.9 2.9l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5v.2a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.9-2.9l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H2.6a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.9-2.9l.1.1a1.7 1.7 0 0 0 1.9.3h.1A1.7 1.7 0 0 0 9.8 2.7V2.6a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.9 2.9l-.1.1a1.7 1.7 0 0 0-.3 1.9v.1a1.7 1.7 0 0 0 1.5 1h.2a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></span>
-    <span class="nav-label">Mehr</span>
-  </button>
+  <button class="nav-item active" data-tab="feed"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/></svg><span class="nav-label">Inserate</span><span class="nav-badge" id="feedTabCount" style="display:none;"></span></button>
+  <button class="nav-item" data-tab="favorites"><svg viewBox="0 0 24 24"><path d="m12 3.8 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 10l5.9-.9z"/></svg><span class="nav-label">Gemerkt</span></button>
+  <button class="nav-item" data-tab="map"><svg viewBox="0 0 24 24"><path d="M9 4 3 6.5v13.5L9 17.5l6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg><span class="nav-label">Karte</span></button>
+  <button class="nav-item" data-tab="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 14.5a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.9 2.9l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5v.2a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.9-2.9l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H2.6a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.9-2.9l.1.1a1.7 1.7 0 0 0 1.9.3h.1A1.7 1.7 0 0 0 9.8 2.7V2.6a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.9 2.9l-.1.1a1.7 1.7 0 0 0-.3 1.9v.1a1.7 1.7 0 0 0 1.5 1h.2a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span class="nav-label">Mehr</span></button>
 </nav>
 
 <main>
 
   <div id="panel-feed">
+    <div class="segmented" data-group="feed">
+      <button class="selected" data-view="match">Passend<span id="matchSegCount"></span></button>
+      <button data-view="near">Knapp daneben<span id="nearSegCount"></span></button>
+    </div>
     <div class="filter-toggle">
       <input class="searchbox" id="searchBox" placeholder="Adresse oder Stichwort">
       <button id="filterToggleBtn">Filter<span class="active-count" id="activeFilterCount" style="display:none;"></span></button>
@@ -474,34 +228,28 @@
     </div>
 
     <div class="count-row">
-      <span class="n" id="countLabel">Lade Inserate …</span>
+      <span id="countLabel"></span>
       <button class="refresh" onclick="location.reload()">Aktualisieren</button>
     </div>
     <div id="feedList"></div>
+    <div id="nearList" style="display:none;"></div>
   </div>
 
   <div id="panel-favorites" style="display:none;">
-    <div class="count-row" style="margin-top:4px;">
-      <span class="n" id="favCountLabel"></span>
+    <div class="segmented" data-group="saved">
+      <button class="selected" data-view="fav">Gemerkt<span id="favSegCount"></span></button>
+      <button data-view="hidden">Verborgen<span id="hiddenSegCount"></span></button>
     </div>
     <div id="favList"></div>
-  </div>
-
-  <div id="panel-nearmiss" style="display:none;">
-    <p class="hint" style="margin:0 0 12px;">
-      Diese Inserate scheitern an genau einem Kriterium — und das nur knapp.
-      Ob 79 statt 80 m² noch passt, entscheidest besser du als der Filter.
-    </p>
-    <div class="count-row"><span class="n" id="nearCountLabel"></span></div>
-    <div id="nearList"></div>
-  </div>
-
-  <div id="panel-hidden" style="display:none;">
-    <div class="count-row" style="margin-top:4px;">
-      <span class="n" id="hiddenCountLabel"></span>
-      <button class="refresh" id="resetHiddenBtn">Alle zurückholen</button>
+    <div id="hiddenBox" style="display:none;">
+      <div class="count-row"><span></span><button class="refresh" id="resetHiddenBtn">Alle zurückholen</button></div>
+      <div id="hiddenList"></div>
     </div>
-    <div id="hiddenList"></div>
+  </div>
+
+  <div class="segmented" data-group="more" id="moreSwitch" style="display:none;">
+    <button class="selected" data-view="settings">Einstellungen</button>
+    <button data-view="status">Quellen</button>
   </div>
 
   <div id="panel-status" style="display:none;">
@@ -608,7 +356,7 @@
   </div>
 
   <div class="hint" id="feedHint">
-    Der Bot prüft werktags um 10 und 16 Uhr alle hinterlegten Seiten. Bei neuen Treffern kommt eine Push-Nachricht.
+    Der Bot sucht montags bis samstags mehrmals täglich. Bei neuen Treffern kommt eine Push-Nachricht.
   </div>
 </main>
 
@@ -616,11 +364,48 @@
 const FAV_KEY = 'immo-watcher-favorites';
 const HIDDEN_KEY = 'immo-watcher-hidden';
 
-function setNavBadge(id, value){
-  const el = document.getElementById(id);
-  if(value){ el.textContent = value; el.style.display = 'inline-block'; }
-  else{ el.textContent = ''; el.style.display = 'none'; }
+const SEEN_KEY = 'immo-watcher-seen';
+
+// Inserate stammen von fremden Seiten: alles vor dem Einsetzen ins HTML
+// maskieren, denn auf diesem Gerät liegt auch der GitHub-Token.
+function esc(v){
+  return String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 }
+function safeUrl(u){ return /^https?:\/\//i.test(u || '') ? esc(u) : '#'; }
+
+// Die Zahl am Tab zeigt nur Treffer, die noch nie angesehen wurden.
+let seen = null;          // Stand in localStorage
+let newKeys = new Set();  // in dieser Sitzung neu (Markierung an der Karte)
+const itemKeys = m => [m.key, ...(m.alias_keys || [])];
+const has = (set, m) => itemKeys(m).some(k => set.has(k));
+const isActive = m => m.still_listed !== false && !has(hidden, m);
+
+function detectNew(){
+  const active = allMatches.filter(isActive);
+  if(localStorage.getItem(SEEN_KEY) === null){
+    seen = new Set(allMatches.flatMap(itemKeys));   // erster Start: nichts ist "neu"
+    saveSet(SEEN_KEY, seen);
+  }else{
+    seen = getSet(SEEN_KEY);
+  }
+  newKeys = new Set(active.filter(m => !itemKeys(m).some(k => seen.has(k))).map(m => m.key));
+  updateBadge();
+}
+function updateBadge(){
+  const n = allMatches.filter(m => isActive(m) && !itemKeys(m).some(k => seen.has(k))).length;
+  const el = document.getElementById('feedTabCount');
+  el.textContent = n || '';
+  el.style.display = n ? 'inline-block' : 'none';
+}
+function markSeen(){
+  if(!seen) return;
+  allMatches.forEach(m => itemKeys(m).forEach(k => seen.add(k)));
+  saveSet(SEEN_KEY, seen);
+  updateBadge();
+}
+document.addEventListener('visibilitychange', () => {
+  if(document.visibilityState === 'hidden' && currentTab === 'feed') markSeen();
+});
 
 function getSet(key){
   try{ return new Set(JSON.parse(localStorage.getItem(key) || '[]')); }
@@ -635,6 +420,7 @@ let siteStatus = [];
 let runStats = null;
 let runStatsFast = null;
 let allNearMisses = [];
+let criteria = {min_rent:1200, max_rent:2100};
 let timeOnline = {};
 let currentTab = 'feed';
 let statusFilterMode = 'all';
@@ -651,6 +437,8 @@ async function loadAll(){
     allNearMisses = data.near_misses || [];
     timeOnline = data.time_online || {};
     renderHeader(data);
+    criteria = data.criteria || criteria;
+    detectNew();
     setupDistrictChips(data.criteria);
     renderFeed();
     renderFavorites();
@@ -698,8 +486,11 @@ function relTime(iso){
 function renderHeader(data){
   const updated = fmtDate(data.generated_at);
   document.getElementById('lastUpdate').textContent = updated
-    ? 'Letzter Check: ' + updated + ' Uhr'
+    ? 'Geprüft ' + relTime(data.generated_at) + ', ' + updated + ' Uhr'
     : 'Noch kein automatischer Lauf erfolgt';
+  // Sonntags läuft nichts, deshalb erst ab 40 Stunden warnen
+  document.getElementById('statusDot').classList.toggle('stale',
+    !data.generated_at || Date.now() - new Date(data.generated_at) > 40 * 3600000);
 }
 
 function setupDistrictChips(criteria){
@@ -721,7 +512,7 @@ function setupDistrictChips(criteria){
 }
 
 function passesFilter(m){
-  if(hidden.has(m.key)) return false;
+  if(has(hidden, m)) return false;
   if(filterState.hideGone && m.still_listed === false) return false;
   if(filterState.search){
     const hay = `${m.title||''} ${m.district||''} ${m.plz||''} ${m.source_name||''}`.toLowerCase();
@@ -751,108 +542,106 @@ function sortMatches(list){
   return arr;
 }
 
-function cardHTML(m, opts){
-  opts = opts || {};
+function euro(v){ return Number(v).toLocaleString('de-DE', {maximumFractionDigits:0}); }
 
-  // Die Miete ist die Zahl, nach der zuerst entschieden wird - sie bekommt
-  // eigene Prominenz statt als einer von vielen Tags unterzugehen.
-  const tags = [];
-  if(m.rooms) tags.push(`<span class="tag">${m.rooms} Zi.</span>`);
-  if(m.size_qm) tags.push(`<span class="tag">${m.size_qm} m²</span>`);
-  if(m.district) tags.push(`<span class="tag">${m.district}${m.plz ? ' ' + m.plz : ''}</span>`);
-  else if(m.plz) tags.push(`<span class="tag">${m.plz}</span>`);
-  if(m.frei_ab) tags.push(`<span class="tag">frei ab ${m.frei_ab}</span>`);
-
-  const isFav = favorites.has(m.key);
-  const link = m.url || m.site_url || '#';
-  const gone = m.still_listed === false;
-  const alsoOn = (m.also_on && m.also_on.length) ? ` · auch bei ${m.also_on.join(', ')}` : '';
-
-  const rentBlock = m.rent
-    ? `<div style="text-align:right;">
-         <div class="rent-figure">${Number(m.rent).toLocaleString('de-DE')}<span class="unit">€</span></div>
-         ${m.price_per_sqm ? `<div class="rent-sub">${String(m.price_per_sqm).replace('.', ',')} €/m²</div>` : ''}
-       </div>`
-    : m.rent_warm
-    ? `<div style="text-align:right;">
-         <div class="rent-figure">${Number(m.rent_warm).toLocaleString('de-DE')}<span class="unit">€ warm</span></div>
-         ${m.rent_kalt_geschaetzt ? `<div class="rent-sub">kalt ca. ${Number(m.rent_kalt_geschaetzt).toLocaleString('de-DE')} €</div>` : ''}
-       </div>`
-    : `<div class="rent-sub">Miete auf Anfrage</div>`;
-
-  return `
-    <div class="card${gone ? ' card-gone' : ''}" data-key="${m.key}">
-      ${gone ? `<div class="gone-banner">Weg${m.gone_since ? ' — seit ' + relTime(m.gone_since) : ''}</div>` : ''}
-      <div class="card-top-row">
-        <a class="card-link" href="${link}" target="_blank" rel="noopener" style="flex:1;min-width:0;">
-          <h2>${(m.title || 'Wohnungsinserat')}</h2>
-        </a>
-        ${rentBlock}
-        <button class="fav-btn ${isFav ? 'active' : ''}" onclick="toggleFav('${m.key}')"
-                aria-label="${isFav ? 'Aus Merkliste entfernen' : 'Merken'}">${isFav ? '★' : '☆'}</button>
-      </div>
-      <a class="card-link" href="${link}" target="_blank" rel="noopener">
-        <div class="tags">${tags.join('')}</div>
-        <div class="site">${m.source_name || ''}${alsoOn}</div>
-        <div class="found">${m.found_at ? relTime(m.found_at) + ' gefunden' : ''}</div>
-      </a>
-      ${opts.showHide ? `
-      <div class="card-actions">
-        <a href="${link}" target="_blank" rel="noopener">Inserat öffnen</a>
-        <button class="hide-btn" onclick="hideListing('${m.key}')">Verbergen</button>
-      </div>` : ''}
-      ${opts.showRestore ? `
-      <div class="card-actions">
-        <a href="${link}" target="_blank" rel="noopener">Inserat öffnen</a>
-        <button onclick="unhideListing('${m.key}')">Wieder zeigen</button>
-      </div>` : ''}
-    </div>`;
+// Wo liegt die Kaltmiete in der eigenen Spanne?
+function rentScale(rent){
+  const lo = criteria.min_rent, hi = criteria.max_rent;
+  if(!rent || !(hi > lo)) return '';
+  const pos = Math.max(0, Math.min(100, (rent - lo) / (hi - lo) * 100));
+  return `<div class="scale${rent > hi ? ' over' : ''}" aria-hidden="true"><i style="left:${pos}%"></i></div>
+    <div class="scale-labels"><span>${euro(lo)} €</span><span>${euro(hi)} €</span></div>`;
 }
 
-function renderFeed(){
-  const filtered = allMatches.filter(passesFilter);
-  const sorted = sortMatches(filtered);
+const NEAR_LABELS = {groesse:'Etwas zu klein', miete:'Etwas zu teuer', zimmer:'Ein Zimmer zu wenig',
+  lage_unklar:'Lage prüfen', miete_unklar:'Miete prüfen'};
 
-  document.getElementById('countLabel').innerHTML = sorted.length
-    ? `<strong>${sorted.length}</strong> passende Inserate`
-    : 'Keine Inserate für diese Filter';
-  setNavBadge('feedTabCount', allMatches.filter(m => !hidden.has(m.key)).length);
+function cardHTML(m){
+  const isFav = has(favorites, m);
+  const isHidden = has(hidden, m);
+  const link = safeUrl(m.url || m.site_url);
+  const gone = m.still_listed === false;
+  const flags = [
+    gone ? `<span class="flag">Nicht mehr online${m.gone_since ? ', seit ' + relTime(m.gone_since).replace('vor ','') : ''}</span>` : '',
+    !gone && newKeys.has(m.key) ? '<span class="flag new">Neu</span>' : '',
+    m.miss_reason ? `<span class="flag near">${esc(NEAR_LABELS[m.miss_reason] || m.miss_reason)}</span>` : '',
+  ].join('');
+
+  const cold = m.rent || m.rent_kalt_geschaetzt;
+  const price = m.rent
+    ? `<div class="rent-figure">${euro(m.rent)} €<small>kalt</small></div>`
+    : m.rent_warm
+    ? `<div class="rent-figure">${euro(m.rent_warm)} €<small>warm</small></div>`
+    : `<div class="rent-figure">–<small>Miete auf Anfrage</small></div>`;
+  const sub = m.rent && m.price_per_sqm ? `${esc(String(m.price_per_sqm).replace('.', ','))} €/m²`
+    : (!m.rent && m.rent_kalt_geschaetzt ? `kalt ca. ${euro(m.rent_kalt_geschaetzt)} €` : '');
+
+  const place = [m.district, m.plz].filter(Boolean).join(' ');
+  const facts = [
+    m.rooms ? `<div><b>${esc(String(m.rooms).replace('.', ','))}</b>Zimmer</div>` : '',
+    m.size_qm ? `<div><b>${esc(Math.round(m.size_qm))} m²</b>Fläche</div>` : '',
+    place ? `<div><b>${esc(place)}</b>${m.street ? esc(m.street) : 'Lage'}</div>` : '',
+    m.frei_ab ? `<div><b>${esc(m.frei_ab)}</b>frei ab</div>` : '',
+  ].join('');
+  const also = (m.also_on && m.also_on.length) ? `, auch bei ${m.also_on.join(', ')}` : '';
+
+  return `
+    <article class="card${gone ? ' card-gone' : ''}" data-key="${esc(m.key)}">
+      ${flags ? `<div class="flags">${flags}</div>` : ''}
+      <div class="price-row">${price}<div class="rent-sub">${sub}</div></div>
+      ${rentScale(cold)}
+      <div class="facts">${facts}</div>
+      <h2>${esc(m.title || 'Wohnungsinserat')}</h2>
+      <div class="site">${esc((m.source_name || '') + also)}${m.found_at ? ', ' + relTime(m.found_at) + ' gefunden' : ''}</div>
+      <div class="card-actions">
+        <a href="${link}" target="_blank" rel="noopener">Inserat öffnen</a>
+        <button class="fav-btn${isFav ? ' active' : ''}" data-act="fav" aria-pressed="${isFav}">${isFav ? 'Gemerkt' : 'Merken'}</button>
+        <button data-act="hide">${isHidden ? 'Zeigen' : 'Verbergen'}</button>
+      </div>
+    </article>`;
+}
+
+document.addEventListener('click', e => {
+  const btn = e.target.closest('[data-act]');
+  if(!btn) return;
+  const key = btn.closest('.card').dataset.key;
+  if(btn.dataset.act === 'fav') toggleFav(key);
+  else if(has(hidden, itemFor(key))) unhideListing(key);
+  else hideListing(key);
+});
+
+function itemFor(key){ return allItems().find(m => m.key === key) || {key}; }
+
+function emptyHTML(title, text){ return `<div class="empty"><h3>${title}</h3><p>${text}</p></div>`; }
+
+function renderFeed(){
+  const sorted = sortMatches(allMatches.filter(passesFilter));
+  document.getElementById('matchSegCount').textContent = sorted.length;
 
   const activeFilters = filterState.districts.size + (filterState.minRooms>0?1:0) + (filterState.minSize>0?1:0) + (filterState.maxRent<3000?1:0);
   const badge = document.getElementById('activeFilterCount');
-  if(activeFilters > 0){ badge.style.display='inline'; badge.textContent = activeFilters; }
-  else { badge.style.display='none'; }
+  badge.style.display = activeFilters ? 'inline-block' : 'none';
+  badge.textContent = activeFilters || '';
 
-  const list = document.getElementById('feedList');
-  if(sorted.length === 0){
-    list.innerHTML = `
-      <div class="empty">
-        <h3>Keine passenden Inserate</h3>
-        <p>Der Bot prüft werktags um 10 und 16 Uhr.<br>Treffer erscheinen hier und als Push-Nachricht.</p>
-      </div>`;
-    return;
-  }
-  list.innerHTML = sorted.map(m => cardHTML(m, {showHide:true})).join('');
+  document.getElementById('feedList').innerHTML = sorted.length
+    ? sorted.map(cardHTML).join('')
+    : emptyHTML('Gerade nichts Passendes', 'Sieh bei „Knapp daneben“ nach oder lockere die Filter.');
+  renderNearMisses();
+}
+
+// Gemerkte und verborgene Inserate können auch aus "Knapp daneben" stammen
+function allItems(){
+  const byKey = new Map();   // Schlüssel allein ist nicht immer eindeutig
+  [...allNearMisses, ...allMatches].forEach(m => byKey.set(m.key + "|" + m.title, m));
+  return [...byKey.values()];
 }
 
 function renderFavorites(){
-  const favList = allMatches.filter(m => favorites.has(m.key));
-  const sorted = sortMatches(favList);
-  setNavBadge('favTabCount', favorites.size);
-  document.getElementById('favCountLabel').innerHTML = sorted.length
-    ? `<strong>${sorted.length}</strong> gemerkte Wohnung${sorted.length===1?'':'en'}`
-    : '';
-
-  const list = document.getElementById('favList');
-  if(sorted.length === 0){
-    list.innerHTML = `
-      <div class="empty">
-        <h3>Nichts gemerkt</h3>
-        <p>Tippe den Stern an einem Inserat an,<br>um es hier zu sammeln.</p>
-      </div>`;
-    return;
-  }
-  list.innerHTML = sorted.map(m => cardHTML(m, {showHide:false})).join('');
+  const sorted = sortMatches(allItems().filter(m => has(favorites, m)));
+  document.getElementById('favSegCount').textContent = sorted.length;
+  document.getElementById('favList').innerHTML = sorted.length
+    ? sorted.map(cardHTML).join('')
+    : emptyHTML('Nichts gemerkt', 'Tippe bei einem Inserat auf „Merken“.');
 }
 
 function laufEffizienz(s){
@@ -888,7 +677,7 @@ function renderTimeOnline(){
   if(!entries.length) return '';
   const rows = entries.map(([name, v]) => `
     <div style="display:flex;justify-content:space-between;padding:3px 0;font-size:12.5px;">
-      <span style="color:var(--muted);">${name}</span>
+      <span style="color:var(--muted);">${esc(name)}</span>
       <strong>${v.median_hours} h<span style="font-weight:400;color:var(--muted);"> (${v.samples})</span></strong>
     </div>`).join('');
   return `
@@ -909,6 +698,7 @@ function renderRunStats(){
   const labels = {
     lage: 'Lage außerhalb der Gebiete',
     lage_unklar: 'Lage ohne Adresse nicht prüfbar',
+    miete_unklar: 'Miete nicht erkennbar',
     miete: 'Miete außerhalb der Spanne',
     groesse: 'zu klein',
     zimmer: 'zu wenige Zimmer',
@@ -953,7 +743,6 @@ function renderStatus(){
   document.getElementById('statErrNum').textContent = err;
   document.getElementById('statWarnNum').textContent = warn;
   document.getElementById('statHopelessNum').textContent = hopeless;
-  setNavBadge('statusTabCount', (err + hopeless) > 0 ? (err + hopeless) : 0);
 
   let rows = siteStatus.slice();
   if(statusFilterMode === 'error') rows = rows.filter(s => s.status === 'error' && !s.hopeless);
@@ -990,71 +779,55 @@ function renderStatus(){
     <div class="status-row">
       <span class="status-badge ${badgeClass}"></span>
       <div class="info">
-        <div class="name">${s.source_name || s.url}</div>
-        <div class="detail">${detail}</div>
+        <div class="name">${esc(s.source_name || s.url)}</div>
+        <div class="detail">${esc(detail)}</div>
       </div>
     </div>`;
   }).join('');
 }
 
 function renderNearMisses(){
-  const labels = {groesse:'zu klein', miete:'zu teuer', zimmer:'zu wenige Zimmer', lage_unklar:'Lage prüfen (ohne Adresse)'};
-  const list = document.getElementById('nearList');
-  setNavBadge('nearTabCount', allNearMisses.length);
-  document.getElementById('nearCountLabel').innerHTML = allNearMisses.length
-    ? `<strong>${allNearMisses.length}</strong> knapp verfehlt`
-    : '';
-  if(!allNearMisses.length){
-    list.innerHTML = `<div class="empty"><h3>Nichts knapp verfehlt</h3>
-      <p>Hier landen Inserate, die nur an einem Kriterium<br>und nur knapp scheitern.</p></div>`;
-    return;
-  }
-  list.innerHTML = sortMatches(allNearMisses).map(m => {
-    const html = cardHTML(m, {});
-    const tag = `<span class="tag" style="background:#FFF8D6;color:var(--signal-deep);">${labels[m.miss_reason] || m.miss_reason}</span>`;
-    return html.replace('<div class="tags">', '<div class="tags">' + tag);
-  }).join('');
+  const rows = sortMatches(allNearMisses.filter(passesFilter));
+  document.getElementById('nearSegCount').textContent = rows.length;
+  document.getElementById('nearList').innerHTML = rows.length
+    ? '<p class="hint">Diese Inserate scheitern nur an einem Punkt. Ob er zählt, entscheidest du.</p>' + rows.map(cardHTML).join('')
+    : emptyHTML('Nichts knapp daneben', 'Hier landen Inserate, die nur an einem Kriterium scheitern.');
 }
 
 function renderHidden(){
-  const hiddenList = allMatches.filter(m => hidden.has(m.key));
-  const sorted = sortMatches(hiddenList);
-  setNavBadge('hiddenTabCount', hidden.size);
-  document.getElementById('hiddenCountLabel').innerHTML = sorted.length
-    ? `<strong>${sorted.length}</strong> ausgeblendete Wohnung${sorted.length===1?'':'en'}`
-    : '';
-
-  const list = document.getElementById('hiddenList');
-  if(sorted.length === 0){
-    list.innerHTML = `
-      <div class="empty">
-        <h3>Nichts verborgen</h3>
-        <p>Verborgene Inserate sammeln sich hier<br>und lassen sich jederzeit zurückholen.</p>
-      </div>`;
-    return;
-  }
-  list.innerHTML = sorted.map(m => cardHTML(m, {showRestore:true})).join('');
+  const rows = sortMatches(allItems().filter(m => has(hidden, m)));
+  document.getElementById('hiddenSegCount').textContent = rows.length;
+  document.getElementById('resetHiddenBtn').style.display = rows.length ? 'inline' : 'none';
+  document.getElementById('hiddenList').innerHTML = rows.length
+    ? rows.map(cardHTML).join('')
+    : emptyHTML('Nichts verborgen', 'Verborgene Inserate kannst du hier zurückholen.');
 }
 
 function toggleFav(key){
-  if(favorites.has(key)) favorites.delete(key);
+  const m = itemFor(key);
+  if(has(favorites, m)) itemKeys(m).forEach(k => favorites.delete(k));
   else favorites.add(key);
   saveSet(FAV_KEY, favorites);
   renderFeed();
   renderFavorites();
+  renderHidden();
 }
 function hideListing(key){
   hidden.add(key);
   saveSet(HIDDEN_KEY, hidden);
   renderFeed();
   renderHidden();
+  renderFavorites();
+  updateBadge();
 }
 
 function unhideListing(key){
-  hidden.delete(key);
+  itemKeys(itemFor(key)).forEach(k => hidden.delete(k));
   saveSet(HIDDEN_KEY, hidden);
   renderFeed();
   renderHidden();
+  renderFavorites();
+  updateBadge();
 }
 
 document.getElementById('resetHiddenBtn').addEventListener('click', () => {
@@ -1064,28 +837,44 @@ document.getElementById('resetHiddenBtn').addEventListener('click', () => {
   saveSet(HIDDEN_KEY, hidden);
   renderFeed();
   renderHidden();
+  renderFavorites();
+  updateBadge();
   renderMap();
 });
 
+const view = {feed:'match', saved:'fav', more:'settings'};
+function show(id, on){ document.getElementById(id).style.display = on ? 'block' : 'none'; }
+function updateView(){
+  show('panel-feed', currentTab === 'feed');
+  show('panel-favorites', currentTab === 'favorites');
+  show('panel-map', currentTab === 'map');
+  const more = currentTab === 'settings';
+  document.getElementById('moreSwitch').style.display = more ? 'flex' : 'none';
+  show('panel-settings', more && view.more === 'settings');
+  show('panel-status', more && view.more === 'status');
+  show('feedHint', currentTab === 'feed');
+  show('feedList', view.feed === 'match');
+  show('nearList', view.feed === 'near');
+  show('favList', view.saved === 'fav');
+  show('hiddenBox', view.saved === 'hidden');
+}
+document.querySelectorAll('.segmented button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const group = btn.parentElement;
+    group.querySelectorAll('button').forEach(b => b.classList.toggle('selected', b === btn));
+    view[group.dataset.group] = btn.dataset.view;
+    updateView();
+  });
+});
 document.querySelectorAll('.nav-item').forEach(btn => {
   btn.addEventListener('click', () => {
-    document.querySelectorAll('.nav-item').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
+    if(currentTab === 'feed' && btn.dataset.tab !== 'feed') markSeen();
+    document.querySelectorAll('.nav-item').forEach(b => b.classList.toggle('active', b === btn));
     currentTab = btn.dataset.tab;
-    document.getElementById('panel-feed').style.display = currentTab === 'feed' ? 'block' : 'none';
-    document.getElementById('panel-favorites').style.display = currentTab === 'favorites' ? 'block' : 'none';
-    document.getElementById('panel-hidden').style.display = currentTab === 'hidden' ? 'block' : 'none';
-    document.getElementById('panel-nearmiss').style.display = currentTab === 'nearmiss' ? 'block' : 'none';
-    document.getElementById('panel-status').style.display = currentTab === 'status' ? 'block' : 'none';
-    document.getElementById('panel-map').style.display = currentTab === 'map' ? 'block' : 'none';
-    document.getElementById('panel-settings').style.display = currentTab === 'settings' ? 'block' : 'none';
-    document.getElementById('feedHint').style.display = currentTab === 'feed' ? 'block' : 'none';
-    if(currentTab === 'map'){
-      setTimeout(() => { initMap(); renderMap(); }, 0);
-    }
-    if(currentTab === 'settings'){
-      loadSettingsPanel();
-    }
+    updateView();
+    window.scrollTo(0, 0);
+    if(currentTab === 'map') setTimeout(() => { initMap(); renderMap(); }, 0);
+    if(currentTab === 'settings') loadSettingsPanel();
   });
 });
 
@@ -1181,7 +970,7 @@ function renderMap(){
   if(!leafletMap || !mapMarkersLayer) return;
   mapMarkersLayer.clearLayers();
 
-  const visible = allMatches.filter(m => !hidden.has(m.key));
+  const visible = allMatches.filter(isActive);
   const bounds = [];
 
   visible.forEach(m => {
@@ -1199,9 +988,9 @@ function renderMap(){
 
     const popupHtml = `
       <div class="map-popup">
-        <h3>${m.title || 'Wohnungsinserat'}</h3>
-        <div class="tags">${tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>
-        <a href="${m.url || m.site_url || '#'}" target="_blank" rel="noopener">Zum Inserat →</a>
+        <h3>${esc(m.title || 'Wohnungsinserat')}</h3>
+        <p>${esc(tags.join(', '))}</p>
+        <a href="${safeUrl(m.url || m.site_url)}" target="_blank" rel="noopener">Zum Inserat</a>
       </div>`;
 
     const marker = L.marker(pos).bindPopup(popupHtml);
@@ -1437,6 +1226,7 @@ document.getElementById('saveSettingsBtn').addEventListener('click', async () =>
         prenzlauer_berg: document.getElementById('areaPrenzlauerBerg').checked,
         charlottenburg: document.getElementById('areaCharlottenburg').checked,
         tiergarten_moabit_spree: document.getElementById('areaTiergartenMoabit').checked,
+        viktoria_luise: document.getElementById('areaViktoriaLuise').checked,
       },
     };
 
@@ -1465,7 +1255,7 @@ document.getElementById('runNowBtn').addEventListener('click', async () => {
   msgEl.style.display = 'block';
 
   if(!repo || !token){
-    msgEl.textContent = 'Bitte zuerst im ⚙️-Tab Repository & Token hinterlegen.';
+    msgEl.textContent = 'Bitte zuerst unter „Mehr“ Repository & Token hinterlegen.';
     return;
   }
 
@@ -1512,15 +1302,15 @@ function redrawDrawLayer(){
   drawMarkersLayer = L.layerGroup(
     drawPoints.map((p, i) => L.circleMarker(p, {
       radius: 7, className: 'draw-point-marker',
-      color: '#fff', weight: 2, fillColor: '#c96f4a', fillOpacity: 1,
+      color: '#fff', weight: 2, fillColor: '#2148C0', fillOpacity: 1,
     }))
   ).addTo(leafletMap);
 
   // ab 3 Punkten geschlossene Fläche zeigen, davor nur eine Verbindungslinie
   if(drawPoints.length >= 3){
-    drawShapeLayer = L.polygon(drawPoints, { color: '#c96f4a', weight: 2, fillOpacity: 0.15, dashArray: '5,5' }).addTo(leafletMap);
+    drawShapeLayer = L.polygon(drawPoints, { color: '#2148C0', weight: 2, fillOpacity: 0.15, dashArray: '5,5' }).addTo(leafletMap);
   }else if(drawPoints.length === 2){
-    drawShapeLayer = L.polyline(drawPoints, { color: '#c96f4a', weight: 2, dashArray: '5,5' }).addTo(leafletMap);
+    drawShapeLayer = L.polyline(drawPoints, { color: '#2148C0', weight: 2, dashArray: '5,5' }).addTo(leafletMap);
   }
 }
 
@@ -1528,7 +1318,7 @@ function renderCustomAreaLayer(points){
   if(!leafletMap) return;
   if(customAreaLayer){ leafletMap.removeLayer(customAreaLayer); customAreaLayer = null; }
   if(points && points.length >= 3){
-    customAreaLayer = L.polygon(points, { color: '#1e5c54', weight: 2, fillOpacity: 0.08 }).addTo(leafletMap);
+    customAreaLayer = L.polygon(points, { color: '#2148C0', weight: 2, fillOpacity: 0.08 }).addTo(leafletMap);
   }
 }
 
@@ -1580,7 +1370,7 @@ document.getElementById('saveDrawAreaBtn').addEventListener('click', async () =>
     return;
   }
   if(!repo || !token){
-    msgEl.textContent = 'Bitte zuerst im ⚙️-Tab Repository & Token hinterlegen.';
+    msgEl.textContent = 'Bitte zuerst unter „Mehr“ Repository & Token hinterlegen.';
     return;
   }
 

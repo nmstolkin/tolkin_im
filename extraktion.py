@@ -198,6 +198,10 @@ def normalisiere_inserat(listing):
     m = _PLZ_BERLIN.search(plz) or _PLZ_BERLIN.search(
         f"{out.get('street') or ''} {out.get('title') or ''} {out.get('district') or ''}")
     out["plz"] = m.group(0) if m else None
+    # Eine fremde Postleitzahl nicht einfach vergessen: ohne sie sah eine
+    # Wohnung in Minden aus wie eine Berliner Adresse ohne PLZ.
+    if not m and re.fullmatch(r"\s*(?:D-)?\d{5}\s*", plz):
+        out["plz_fremd"] = True
     for k in ("wbs", "moebliert", "befristet", "wg"):
         out[k] = _bool(out.get(k))
     if out.get("wbs_required") is not None:

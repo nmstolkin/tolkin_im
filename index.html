@@ -272,9 +272,10 @@ main{padding:10px 16px}
   <div id="panel-map" style="display:none;">
     <div class="draw-toolbar">
       <button class="draw-btn primary" id="drawAreaBtn">Gebiet zeichnen</button>
+      <button class="draw-btn danger" id="removeAreaBtn" style="display:none;">Gebiet entfernen</button>
       <div id="drawAreaControls" class="draw-toolbar-controls">
         <button class="draw-btn" id="undoDrawPointBtn" title="Letzten Punkt entfernen">↩︎</button>
-        <button class="draw-btn danger" id="clearDrawAreaBtn">Löschen</button>
+        <button class="draw-btn danger" id="clearDrawAreaBtn">Punkte verwerfen</button>
         <button class="draw-btn primary" id="saveDrawAreaBtn">Speichern</button>
       </div>
     </div>
@@ -282,6 +283,7 @@ main{padding:10px 16px}
       Tippe auf die Karte, um Eckpunkte zu setzen · <span class="draw-point-count">0</span> Punkte gesetzt
       <span style="opacity:.8;"> (mind. 3 nötig)</span>
     </div>
+    <div id="crossWarning" class="draw-banner" role="alert" style="display:none;"></div>
     <div id="mapContainer"></div>
     <p class="map-note" id="mapNote">Positionen basieren auf der Postleitzahl bzw. dem Stadtteil des Inserats und sind daher ungefähr, nicht die exakte Adresse.</p>
     <p class="map-note" id="drawAreaMsg"></p>
@@ -1295,6 +1297,7 @@ function redrawDrawLayer(){
 
   document.querySelectorAll('.draw-point-count').forEach(el => el.textContent = drawPoints.length);
   document.getElementById('undoDrawPointBtn').disabled = drawPoints.length === 0;
+  updateCrossWarning();
 
   if(drawPoints.length === 0) return;
 
@@ -1314,7 +1317,36 @@ function redrawDrawLayer(){
   }
 }
 
+// Kreuzen sich zwei Kanten, entstehen "Löcher": Adressen darin gelten als
+// außerhalb (gleiche Prüfung wie polygon_ueberschneidungen im Bot).
+function hasCrossing(pts){
+  const n = (pts || []).length;
+  const ccw = (a,b,c) => (c[0]-a[0])*(b[1]-a[1]) - (b[0]-a[0])*(c[1]-a[1]);
+  for(let i=0;i<n;i++){
+    for(let j=i+2;j<n;j++){
+      if(i === 0 && j === n-1) continue;
+      const a=pts[i], b=pts[(i+1)%n], c=pts[j], d=pts[(j+1)%n];
+      if(ccw(a,c,d)*ccw(b,c,d) < 0 && ccw(a,b,c)*ccw(a,b,d) < 0) return true;
+    }
+  }
+  return false;
+}
+
+let savedAreaPoints = [];
+function updateCrossWarning(){
+  const el = document.getElementById('crossWarning');
+  const drawing = drawMode && drawPoints.length > 0;
+  const crossed = hasCrossing(drawing ? drawPoints : savedAreaPoints);
+  el.style.display = crossed ? 'block' : 'none';
+  el.textContent = drawing
+    ? 'Zwei Linien kreuzen sich. Nimm den letzten Punkt zurück und setze die Punkte der Reihe nach am Rand entlang.'
+    : 'Im gespeicherten Gebiet kreuzen sich Linien. Dadurch können Wohnungen fehlen – bitte neu zeichnen.';
+}
+
 function renderCustomAreaLayer(points){
+  savedAreaPoints = points && points.length >= 3 ? points.slice() : [];
+  document.getElementById('removeAreaBtn').style.display = savedAreaPoints.length ? 'inline-block' : 'none';
+  updateCrossWarning();
   if(!leafletMap) return;
   if(customAreaLayer){ leafletMap.removeLayer(customAreaLayer); customAreaLayer = null; }
   if(points && points.length >= 3){
@@ -1334,6 +1366,7 @@ function setDrawMode(active){
   btn.textContent = drawMode ? 'Zeichnen beenden' : 'Gebiet zeichnen';
   document.getElementById('drawAreaControls').style.display = drawMode ? 'flex' : 'none';
   document.getElementById('drawBanner').style.display = drawMode ? 'block' : 'none';
+  updateCrossWarning();
 
   if(!leafletMap) return;
   if(drawMode){
@@ -1374,6 +1407,8 @@ document.getElementById('saveDrawAreaBtn').addEventListener('click', async () =>
     return;
   }
 
+  if(hasCrossing(drawPoints) && !confirm('Zwei Linien kreuzen sich, dadurch können Wohnungen fehlen. Trotzdem speichern?')) return;
+
   msgEl.textContent = 'Speichere …';
   try{
     const { content: current, sha } = await fetchCurrentConfig(repo, token);
@@ -1385,6 +1420,28 @@ document.getElementById('saveDrawAreaBtn').addEventListener('click', async () =>
     setDrawMode(false);
   }catch(e){
     msgEl.textContent = 'Fehler: ' + (e.message || 'Speichern fehlgeschlagen.');
+  }
+});
+
+document.getElementById('removeAreaBtn').addEventListener('click', async () => {
+  const { repo, token } = getRepoAndToken();
+  const msgEl = document.getElementById('drawAreaMsg');
+  if(!repo || !token){
+    msgEl.textContent = 'Bitte zuerst unter „Mehr“ Repository & Token hinterlegen.';
+    return;
+  }
+  if(!confirm('Gezeichnetes Gebiet entfernen? Die Gebiete aus den Einstellungen bleiben aktiv.')) return;
+
+  msgEl.textContent = 'Entferne …';
+  try{
+    const { content: current, sha } = await fetchCurrentConfig(repo, token);
+    current.criteria = current.criteria || {};
+    current.criteria.custom_area = { enabled: false, points: [] };
+    await writeConfig(repo, token, current, sha, 'Eigenes Suchgebiet entfernt (über die App)');
+    renderCustomAreaLayer([]);
+    msgEl.textContent = 'Entfernt. Gilt ab dem nächsten Lauf.';
+  }catch(e){
+    msgEl.textContent = 'Fehler: ' + (e.message || 'Entfernen fehlgeschlagen.');
   }
 });
 

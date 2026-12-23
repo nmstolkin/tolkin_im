@@ -1,5 +1,5 @@
 {
-  "cooldown_enabled": true,
+  "cooldown_enabled": false,
   "ki_cache": true,
   "ki_cache_stunden": 24,
   "ki_cache_leer_stunden": 8,

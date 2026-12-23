@@ -144,3 +144,118 @@ def test_gemini_abgeschnitten_und_schema_fallback(monkeypatch):
     assert [r["title"] for r in ergebnis] == ["A"]
     assert "responseSchema" in aufrufe[0] and "responseSchema" not in aufrufe[1]
     assert e.ki_abgeschnitten >= 1
+
+
+# ---------------------------------------------------------------------------
+# Mietpreiserkennung
+# ---------------------------------------------------------------------------
+# Echte Schreibweisen aus den Quellen. Frueher verlangte der Ausdruck das Label
+# unmittelbar VOR dem Betrag - 41 % der Inserate blieben dadurch ohne Miete.
+
+def test_miete_label_vor_betrag():
+    assert e.mieten_aus_text("3 Zimmer, 90 m², Kaltmiete 1.450 €") == {"rent": 1450}
+    assert e.mieten_aus_text("Grundmiete 1.980 Euro") == {"rent": 1980}
+    assert e.mieten_aus_text("Kaltmiete € 1.450") == {"rent": 1450}
+
+
+def test_miete_label_nach_betrag():
+    """Kachel-Layouts (kip.net) stellen den Betrag voran."""
+    assert e.mieten_aus_text("1.299,00 € Kaltmiete 2 Anzahl Zimmer") == {"rent": 1299}
+    assert e.mieten_aus_text("1.790,00 € Warmmiete 65 m²") == {"rent_warm": 1790}
+    assert e.mieten_aus_text("1.650,00 EUR Nettokaltmiete") == {"rent": 1650}
+
+
+def test_miete_mit_ab_praefix():
+    """Wohnungsbaugesellschaften schreiben 'Gesamtmiete ab 2.028,80€'."""
+    t = "Schönhauser Allee 102 Gesamtmiete ab 2.028,80€ 3 Zimmer | 89,13 m²"
+    assert e.mieten_aus_text(t) == {"rent_warm": 2028.8}
+
+
+def test_miete_kalt_und_warm():
+    assert e.mieten_aus_text("Kaltmiete 1.800 € Warmmiete 2.150 €") == \
+        {"rent": 1800, "rent_warm": 2150}
+
+
+def test_miete_ohne_label_wird_gekennzeichnet():
+    assert e.mieten_aus_text("3 Zi | 92 m² | 1.750 €") == \
+        {"rent": 1750, "rent_unmarkiert": True}
+
+
+def test_miete_fremde_betraege_werden_nicht_genommen():
+    """Das naechstgelegene Label entscheidet - Nebenkosten bleiben aussen vor."""
+    assert e.mieten_aus_text("Kaltmiete 1.450 € Nebenkosten 250 € Kaution 4.350 €") == \
+        {"rent": 1450}
+    assert e.mieten_aus_text("Nebenkosten 250 €") == {}
+    assert e.mieten_aus_text("Kaufpreis 890.000 €") == {}
+    assert e.mieten_aus_text("Provision 2.380,00 €") == {}
+
+
+def test_miete_quadratmeterpreis_ist_keine_miete():
+    assert e.mieten_aus_text("Kaltmiete 12,50 €/m² bei 90 m²") == {}
+    assert e.mieten_aus_text("18,00 € pro m²") == {}
+
+
+def test_miete_ohne_waehrung_wird_ignoriert():
+    assert e.mieten_aus_text("10439 Berlin, 3 Zimmer, Baujahr 1904") == {}
+
+
+GEWOBAG_TEXT = (
+    "Mietangebote "
+    "Langer-See-Str. 8 Gesamtmiete ab 1.695,69€ 3 Zimmer | 84,89 m² 12587 Berlin "
+    "Daumstr. 203 Gesamtmiete ab 1.196,16€ 2 Zimmer | 59,85 m² 13599 Berlin "
+    "Schönhauser Allee 102 Gesamtmiete ab 2.028,80€ 3 Zimmer | 89,13 m² 10439 Berlin"
+)
+
+
+def test_ergaenze_miete_trifft_das_richtige_inserat():
+    """Das Fenster endet am naechsten Titel - sonst wandert der Preis des
+    Nachbarinserats in den Eintrag."""
+    listings = [
+        {"title": "Schönhauser Allee 102", "rooms": 3, "size_qm": 89.13},
+        {"title": "Daumstr. 203", "rooms": 2, "size_qm": 59.85},
+        {"title": "Langer-See-Str. 8", "rooms": 3, "size_qm": 84.89},
+    ]
+    e.ergaenze_miete(listings, GEWOBAG_TEXT)
+    assert listings[0]["rent_warm"] == 2028.8
+    assert listings[1]["rent_warm"] == 1196.16
+    assert listings[2]["rent_warm"] == 1695.69
+    assert all(x["rent_quelle"] == "seitentext" for x in listings)
+
+
+def test_ergaenze_miete_laesst_vorhandene_werte_stehen():
+    listings = [{"title": "Daumstr. 203", "rent": 999, "size_qm": 59.85}]
+    e.ergaenze_miete(listings, GEWOBAG_TEXT)
+    assert listings[0]["rent"] == 999
+    assert "rent_quelle" not in listings[0]
+
+
+def test_ergaenze_miete_erfindet_nichts():
+    listings = [{"title": "Irgendwo ganz anders 5", "rooms": 3, "size_qm": 90}]
+    e.ergaenze_miete(listings, GEWOBAG_TEXT)
+    assert listings[0].get("rent") is None and listings[0].get("rent_warm") is None
+
+
+def test_ergaenze_miete_detailseite_preis_vor_titel():
+    listings = [{"title": "Moderne 3 Zimmer Dachgeschosswohnung", "size_qm": 101.89}]
+    e.ergaenze_miete(listings, "1.681,20 € Kaltmiete Moderne 3 Zimmer "
+                               "Dachgeschosswohnung mit Dachterrasse")
+    assert listings[0]["rent"] == 1681.2
+
+
+def test_ergaenze_miete_verwirft_unplausible_betraege():
+    """Ein Betrag, der je m² voellig aus dem Rahmen faellt, ist keine Miete."""
+    listings = [{"title": "Beispielstraße 7", "size_qm": 90}]
+    e.ergaenze_miete(listings, "Beispielstraße 7 Miete 120 € 90 m²")
+    assert listings[0].get("rent") is None
+
+
+def test_ergaenze_miete_ohne_label_bleibt_leer():
+    """Unbeschriftete Betraege sind fuer den Seitentext-Rueckfall zu unsicher."""
+    listings = [{"title": "Beispielstraße 7", "size_qm": 90}]
+    e.ergaenze_miete(listings, "Beispielstraße 7 | 3 Zimmer | 90 m² | 1.750 €")
+    assert listings[0].get("rent") is None
+
+
+def test_werte_aus_freitext_nutzt_neuen_parser():
+    got = e._werte_aus_freitext("Schöne 3-Zimmer-Wohnung, 92 m², 1.299,00 € Kaltmiete")
+    assert got["rooms"] == 3 and got["size_qm"] == 92 and got["rent"] == 1299

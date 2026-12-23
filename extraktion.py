@@ -62,6 +62,12 @@ Felder je Inserat (nicht angegeben -> null):
 - size_qm: Wohnfläche in m² als Zahl
 - rent: NUR die Kaltmiete (Nettokalt/Grundmiete) in Euro als Zahl. Steht nur
   eine Warm-/Brutto-/Gesamtmiete da: rent = null und den Betrag in rent_warm.
+  Das Label kann VOR oder HINTER dem Betrag stehen ("Kaltmiete 1.450 €" wie
+  auch "1.299,00 € Kaltmiete"). Ein "ab" davor ("Gesamtmiete ab 2.028,80€")
+  gehoert dazu: nimm den Betrag trotzdem auf. Lass rent/rent_warm nur dann
+  leer, wenn auf der Seite wirklich kein Betrag steht ("Preis auf Anfrage").
+  Nebenkosten, Heizkosten, Kaution, Provision, Hausgeld und Stellplatzmieten
+  sind KEINE Miete. Betraege je Quadratmeter ("12,50 €/m²") auch nicht.
 - rent_warm: Warmmiete/Gesamtmiete in Euro, falls angegeben
 - district: Ortsteil/Bezirk/Kiez
 - plz: 5-stellige Postleitzahl als Text
@@ -296,11 +302,164 @@ _WOHN_WORTE = re.compile(r"wohnung|zimmer|apartment|maisonette|penthouse|\bloft\
 _RE_ZIMMER = re.compile(r"(\d{1,2}(?:[.,]5)?)\s*(?:-\s*)?(?:zimmer|zi\.|raum|räume|rooms?)\b",
                         re.IGNORECASE)
 _RE_QM = re.compile(r"(\d{2,4}(?:[.,]\d{1,2})?)\s*(?:m²|m2|qm|quadratmeter)", re.IGNORECASE)
-_RE_KALT = re.compile(r"(?:kaltmiete|nettokaltmiete|grundmiete|miete kalt|kalt)\D{0,25}"
-                      r"(\d{1,2}\.?\d{3}(?:,\d{2})?|\d{3,4}(?:,\d{2})?)", re.IGNORECASE)
-_RE_WARM = re.compile(r"(?:warmmiete|gesamtmiete|bruttomiete|miete warm|warm)\D{0,25}"
-                      r"(\d{1,2}\.?\d{3}(?:,\d{2})?|\d{3,4}(?:,\d{2})?)", re.IGNORECASE)
+# --- Mietpreise ------------------------------------------------------------
+# Schreibweisen, die in echten Inseraten vorkommen:
+#   "Kaltmiete 1.450 €"         Label vor dem Betrag
+#   "1.299,00 € Kaltmiete"      Label NACH dem Betrag (Kachel-Layouts, z. B. kip.net)
+#   "Gesamtmiete ab 2.028,80€"  mit "ab" (Wohnungsbaugesellschaften, z. B. Gewobag)
+#   "Miete: 1.450 €"            nur "Miete"/"Preis" ohne kalt/warm
+#   "3 Zi | 92 m² | 1.750 €"    ganz ohne Label
+# Frueher verlangte der Ausdruck das Label unmittelbar VOR dem Betrag; alles
+# andere lieferte gar keine Miete - 41 % der Inserate blieben ohne Preis.
+_SCHMALRAUM = "\u00a0\u202f\u2009"
+_WR = rf"[ {_SCHMALRAUM}]*"
+_BETRAG = (rf"\d{{1,3}}(?:[.{_SCHMALRAUM} ]\d{{3}})+(?:,\d{{1,2}})?"   # 1.450 / 1 450,00
+           r"|\d{3,5}(?:,\d{1,2})?"                                    # 950 / 1450,00
+           r"|\d{1,3},\d{1,2}")                                        # 12,50 (pro m²)
+_RE_GELD = re.compile(
+    rf"(?:(?P<vor>€|EUR|Euro){_WR})?(?P<betrag>{_BETRAG})"
+    rf"(?:{_WR}(?P<nach>€|EUR\b|Euro\b))?", re.IGNORECASE)
+
+_L_KALT = re.compile(r"nettokaltmiete|kaltmiete|kalt-?miete|grundmiete|nettomiete|"
+                     r"miete\s*\(kalt\)|miete kalt|\bkalt\b|\bnettokalt\b", re.IGNORECASE)
+_L_WARM = re.compile(r"warmmiete|gesamtmiete|bruttomiete|brutto-?warm|miete warm|"
+                     r"\bwarm\b|gesamtbetrag|inkl\.?\s*nebenkosten", re.IGNORECASE)
+_L_MIETE = re.compile(r"\bmiete\b|\bmietpreis\b|\bmietzins\b|\bpreis\b", re.IGNORECASE)
+# Betraege, die keine Miete sind - wird nur verworfen, wenn so ein Wort NAEHER
+# steht als ein Mietlabel ("Kaltmiete 1.450 € Nebenkosten 250 €" bleibt gueltig).
+_L_STOER = re.compile(
+    r"nebenkosten|betriebskosten|heizkosten|heizung|kaution|provision|courtage|"
+    r"maklergeb|hausgeld|stellplatz|garage|tiefgarage|kaufpreis|wohngeld|"
+    r"genossenschaftsanteil|geschäftsanteil|gebühr|pauschale|zuschlag|rücklage",
+    re.IGNORECASE)
 _RE_KAUF = re.compile(r"\b(kaufpreis|zu verkaufen|eigentumswohnung|kaufen)\b", re.IGNORECASE)
+_PRO_QM = re.compile(rf"^{_WR}(?:/|pro{_WR}|je{_WR}){_WR}(?:m²|m2|qm)", re.IGNORECASE)
+_LABEL_FENSTER = 45
+# Kaltmiete je m²: alles ausserhalb ist kein Mietpreis (Kaufpreis, Nebenkosten)
+_PRO_QM_KALT = (4.0, 60.0)
+_PRO_QM_WARM = (5.0, 75.0)
+
+
+def _geld_kandidaten(text):
+    """Alle Betraege mit Waehrungszeichen, als (Wert, Anfang, Ende)."""
+    for m in _RE_GELD.finditer(text):
+        if not (m.group("vor") or m.group("nach")):
+            continue                      # ohne € / EUR ist es kein Preis
+        if _PRO_QM.match(text[m.end():m.end() + 14]):
+            continue                      # 12,50 €/m² ist ein Quadratmeterpreis
+        wert = zahl_aus_text(m.group("betrag"))
+        if wert is not None:
+            yield wert, m.start(), m.end()
+
+
+def _label_abstand(text, start, ende, muster):
+    """Kleinster Abstand eines Labels zum Betrag - davor oder danach."""
+    vor = text[max(0, start - _LABEL_FENSTER):start]
+    nach = text[ende:ende + _LABEL_FENSTER]
+    abstaende = [len(vor) - t.end() for t in muster.finditer(vor)]
+    abstaende += [t.start() for t in muster.finditer(nach)]
+    return min(abstaende) if abstaende else None
+
+
+def mieten_aus_text(text):
+    """Kalt- und Warmmiete aus Freitext.
+
+    Das naechstgelegene Label entscheidet, wofuer ein Betrag steht - egal ob
+    es vor oder hinter ihm steht. Ohne jedes Label gilt der Betrag als
+    Kaltmiete (so stehen Preise auf Inserats-Kacheln ueblicherweise), wird
+    aber als 'rent_unmarkiert' gekennzeichnet."""
+    if not text:
+        return {}
+    t = re.sub(rf"[{_SCHMALRAUM}]", " ", text)
+    kalt = warm = unmarkiert = None
+    for wert, a, b in _geld_kandidaten(t):
+        abstand = {"kalt": _label_abstand(t, a, b, _L_KALT),
+                   "warm": _label_abstand(t, a, b, _L_WARM),
+                   "miete": _label_abstand(t, a, b, _L_MIETE),
+                   "stoer": _label_abstand(t, a, b, _L_STOER)}
+        vorhanden = {k: v for k, v in abstand.items() if v is not None}
+        art = min(vorhanden, key=vorhanden.get) if vorhanden else None
+        if art == "stoer":
+            continue
+        if art == "kalt" or art == "miete":
+            kalt = wert if kalt is None else kalt
+        elif art == "warm":
+            warm = wert if warm is None else warm
+        elif art is None and unmarkiert is None:
+            unmarkiert = wert
+    out = {}
+    if kalt is not None:
+        out["rent"] = kalt
+    if warm is not None:
+        out["rent_warm"] = warm
+    if kalt is None and warm is None and unmarkiert is not None:
+        out["rent"] = unmarkiert
+        out["rent_unmarkiert"] = True
+    return out
+
+
+def _miete_plausibel(wert, size, grenzen):
+    if wert is None or not (100 <= wert <= 30000):
+        return False
+    if size:
+        return grenzen[0] <= wert / size <= grenzen[1]
+    return True
+
+
+def _anker(text_klein, eintrag):
+    """Position des Inserats im Seitentext (Titel, sonst Adresse)."""
+    for feld in ("title", "street", "address"):
+        wert = eintrag.get(feld)
+        if not isinstance(wert, str) or len(wert.strip()) < 8:
+            continue
+        nadel = re.sub(r"\s+", " ", wert.strip().lower())[:60]
+        pos = text_klein.find(nadel)
+        if pos >= 0:
+            return pos
+    return None
+
+
+def ergaenze_miete(listings, text, fenster=420):
+    """Rueckfall: fehlt einem Inserat die Miete, wird sie im Seitentext rund um
+    seinen Titel/seine Adresse gesucht.
+
+    Noetig, weil KI- und XHR-Ergebnisse den Regex-Weg gar nicht durchlaufen:
+    stand der Preis nur im Seitentext (Gewobag: "Gesamtmiete ab 2.028,80€"),
+    blieb das Inserat ohne Miete und landete unter 'miete_unklar'.
+
+    Das Fenster endet am naechsten Inseratstitel - sonst wuerde auf
+    Uebersichtsseiten der Preis des Nachbarinserats uebernommen. Nur eindeutig
+    beschriftete Betraege werden uebernommen."""
+    if not text or not listings:
+        return listings
+    t = re.sub(r"\s+", " ", re.sub(rf"[{_SCHMALRAUM}]", " ", text))
+    flach = t.lower()
+    eintraege = [e for e in listings if isinstance(e, dict)]
+    # Alle Inserate verankern - auch die mit Miete, denn sie begrenzen die Fenster
+    anker = sorted((p, i) for i, e in enumerate(eintraege)
+                   if (p := _anker(flach, e)) is not None)
+    grenzen = {i: (p, anker[n + 1][0] if n + 1 < len(anker) else len(t))
+               for n, (p, i) in enumerate(anker)}
+    for i, eintrag in enumerate(eintraege):
+        if _wert_zahl(eintrag.get("rent")) or _wert_zahl(eintrag.get("rent_warm")):
+            continue
+        if i not in grenzen:
+            continue
+        pos, naechster = grenzen[i]
+        gefunden = mieten_aus_text(t[pos:min(naechster, pos + fenster)])
+        if not gefunden and len(anker) == 1:
+            # Einzelinserat (Detailseite): Preis kann auch vor dem Titel stehen
+            gefunden = mieten_aus_text(t[max(0, pos - fenster):pos])
+        if gefunden.get("rent_unmarkiert"):
+            continue                      # zu unsicher fuer diesen Rueckfall
+        size = _wert_zahl(eintrag.get("size_qm"))
+        if _miete_plausibel(gefunden.get("rent"), size, _PRO_QM_KALT):
+            eintrag["rent"] = gefunden["rent"]
+            eintrag["rent_quelle"] = "seitentext"
+        elif _miete_plausibel(gefunden.get("rent_warm"), size, _PRO_QM_WARM):
+            eintrag["rent_warm"] = gefunden["rent_warm"]
+            eintrag["rent_quelle"] = "seitentext"
+    return listings
 
 
 def _werte_aus_freitext(text):
@@ -312,12 +471,7 @@ def _werte_aus_freitext(text):
     m = _RE_QM.search(text)
     if m:
         out["size_qm"] = zahl_aus_text(m.group(1))
-    m = _RE_KALT.search(text)
-    if m:
-        out["rent"] = zahl_aus_text(m.group(1))
-    m = _RE_WARM.search(text)
-    if m:
-        out["rent_warm"] = zahl_aus_text(m.group(1))
+    out.update(mieten_aus_text(text))
     return out
 
 

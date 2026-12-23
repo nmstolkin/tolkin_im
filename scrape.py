@@ -548,7 +548,9 @@ def abschliessen(r):
         r, pw_neu = kaskade(r)
     r = folgeseiten(r)
 
-    listings = [l for l in (extraktion.normalisiere_inserat(x) for x in (r["listings"] or [])) if l]
+    # Fehlt die Miete, im Seitentext nachschlagen (KI/XHR liefern sie oft nicht mit)
+    roh = extraktion.ergaenze_miete(r["listings"] or [], r.get("text"))
+    listings = [l for l in (extraktion.normalisiere_inserat(x) for x in roh) if l]
     S["zaehler"][r["quelle"] or "?"] += 1
     print(f"  -> {len(listings)} Inserat(e) [{r['quelle']}, {r['strategie']}, {r['seiten']} Seite(n)]")
 

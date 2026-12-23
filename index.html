@@ -253,6 +253,7 @@ main{padding:10px 16px}
   </div>
 
   <div id="panel-status" style="display:none;">
+    <div id="runLogBox"></div>
     <div id="runStatsBox"></div>
     <div class="status-summary">
       <div class="status-stat ok"><div class="num" id="statOkNum">–</div><div class="lbl">erreichbar</div></div>
@@ -468,6 +469,7 @@ async function loadAll(){
     runStats = null; runStatsFast = null;
   }
   renderStatus();
+  renderRunLog();
 }
 
 function fmtDate(iso){
@@ -691,6 +693,46 @@ function renderTimeOnline(){
       </p>
       ${rows}
     </div>`;
+}
+
+// Verlauf direkt von GitHub: zeigt auch fehlgeschlagene und laufende Läufe.
+const RUN_LOG_LAEUFE = [
+  {datei: 'check.yml', name: 'Vollständig', anzahl: 3},
+  {datei: 'check-fast.yaml', name: 'Schnell', anzahl: 5},
+];
+
+function laufZeile(r){
+  const wann = new Date(r.run_started_at || r.created_at).toLocaleString('de-DE', {
+    timeZone: 'Europe/Berlin', weekday: 'short', day: '2-digit', month: '2-digit',
+    hour: '2-digit', minute: '2-digit'});
+  const art = r.event === 'schedule' ? 'geplant' : 'von Hand';
+  const stand = r.status !== 'completed' ? 'läuft'
+    : r.conclusion === 'success' ? 'ok'
+    : r.conclusion === 'cancelled' ? 'abgebrochen' : 'Fehler';
+  const farbe = stand === 'Fehler' || stand === 'abgebrochen' ? 'var(--alert)' : 'var(--muted)';
+  return `<div style="display:flex;justify-content:space-between;gap:8px;padding:3px 0;font-size:12.5px;">
+      <span>${esc(wann)} <span style="color:var(--muted);">· ${art}</span></span>
+      <strong style="color:${farbe};">${stand}</strong>
+    </div>`;
+}
+
+async function renderRunLog(){
+  const box = document.getElementById('runLogBox');
+  const repo = (localStorage.getItem('immo-watcher-gh-repo') || 'nmstolkin/tolkin_im').trim();
+  let inhalt;
+  try{
+    const teile = await Promise.all(RUN_LOG_LAEUFE.map(async l => {
+      const res = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/${l.datei}/runs?per_page=${l.anzahl}`);
+      if(!res.ok) throw new Error(res.status);
+      const runs = (await res.json()).workflow_runs || [];
+      return `<p class="help" style="margin:8px 0 2px;"><strong>${l.name}</strong></p>`
+        + (runs.map(laufZeile).join('') || '<p class="help" style="margin:0;">Noch kein Lauf.</p>');
+    }));
+    inhalt = teile.join('');
+  }catch(e){
+    inhalt = '<p class="help" style="margin:0;">Verlauf gerade nicht abrufbar. Später neu laden.</p>';
+  }
+  box.innerHTML = `<div class="settings-card" style="margin-bottom:14px;"><h3>Letzte Läufe</h3>${inhalt}</div>`;
 }
 
 function renderRunStats(){

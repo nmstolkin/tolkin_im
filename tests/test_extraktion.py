@@ -308,10 +308,31 @@ def test_503_wird_wiederholt_und_als_fehlschlag_gezaehlt(monkeypatch):
         def raise_for_status(self):
             raise e.requests.exceptions.HTTPError("503")
     anfragen = []
-    monkeypatch.setattr(e.requests, "post", lambda *a, **k: anfragen.append(1) or Antwort())
+    monkeypatch.setattr(e.requests, "post", lambda u, **k: anfragen.append(u) or Antwort())
     monkeypatch.setattr(e.time, "sleep", lambda s: None)
     monkeypatch.setattr(e._gemini_takt, "warte", lambda: None)
     monkeypatch.setattr(e, "quota_exhausted", False)
     vorher = e.ki_fehlschlaege
     assert e.call_gemini_extract("https://x.de", "x" * 100) == []
-    assert len(anfragen) == 3 and e.ki_fehlschlaege == vorher + 1
+    assert len(anfragen) == 4 and e.GEMINI_ERSATZ_MODELL in anfragen[-1] and e.ki_fehlschlaege == vorher + 1
+
+
+def test_ersatzmodell_springt_ein(monkeypatch):
+    class Antwort:
+        text = ""
+        def __init__(self, code):
+            self.status_code = code
+        def raise_for_status(self):
+            pass
+        def json(self):
+            if self.status_code != 200:
+                return {"error": {"message": "high demand"}}
+            return {"candidates": [{"content": {"parts": [{"text": '[{"title": "W"}]'}]}}]}
+    monkeypatch.setattr(e.requests, "post", lambda u, **k: Antwort(
+        200 if e.GEMINI_ERSATZ_MODELL in u else 503))
+    monkeypatch.setattr(e.time, "sleep", lambda s: None)
+    monkeypatch.setattr(e._gemini_takt, "warte", lambda: None)
+    monkeypatch.setattr(e, "quota_exhausted", False)
+    vorher = (e.ki_ersatz, e.ki_fehlschlaege)
+    assert e.call_gemini_extract("https://x.de", "x" * 100)[0]["title"] == "W"
+    assert (e.ki_ersatz, e.ki_fehlschlaege) == (vorher[0] + 1, vorher[1])

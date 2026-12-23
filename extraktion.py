@@ -44,6 +44,18 @@ _schema_abgelehnt = False
 quota_exhausted = False
 ki_fehlschlaege = 0       # Anfragen ohne Antwort - zaehlen NICHT als "0 Inserate"
 GEMINI_SERVER_WARTEZEITEN = (5, 20)   # Sekunden vor den Wiederholungen bei 5xx
+GEMINI_ERSATZ_MODELL = "gemini-3.1-flash-lite"   # ein Versuch, wenn 5xx bleibt
+ki_ersatz = 0             # Anfragen, die erst das Ersatzmodell beantwortet hat
+
+
+def _gemini_fehlertext(resp):
+    try:
+        text = resp.json()["error"]["message"]
+    except Exception:
+        text = getattr(resp, "text", "")
+    if GEMINI_API_KEY:
+        text = str(text).replace(GEMINI_API_KEY, "***")
+    return " ".join(str(text).split())[:200]
 
 
 def _fehlschlag():
@@ -924,7 +936,7 @@ def resolve_gemini_model():
 def call_gemini_extract(url, text, _retry=0, _model=None, _timeout_retry=0,
                         _server_retry=0):
     global _consecutive_rate_limited, quota_exhausted, _schema_abgelehnt
-    global ki_aufrufe, ki_abgeschnitten
+    global ki_aufrufe, ki_abgeschnitten, ki_ersatz
     if not text or len(text) < 50:
         return []
     if quota_exhausted:
@@ -959,13 +971,19 @@ def call_gemini_extract(url, text, _retry=0, _model=None, _timeout_retry=0,
         print(f"    Gemini-Anfrage endgültig fehlgeschlagen für {url}: {e}")
         return _fehlschlag()
 
+    ist_ersatz = _server_retry > len(GEMINI_SERVER_WARTEZEITEN)
+    if resp.status_code >= 400:
+        print(f"    Gemini {resp.status_code} ({model}): {_gemini_fehlertext(resp)}")
+        if ist_ersatz:
+            print(f"    Gemini-Anfrage fehlgeschlagen für {url}: auch Ersatzmodell ohne Antwort")
+            return _fehlschlag()
     if resp.status_code == 404 and _retry < 1:
         return call_gemini_extract(url, text, _retry + 1, resolve_gemini_model())
     if resp.status_code == 400 and not _schema_abgelehnt:
         # Meist: Modell kennt das Schema-Format nicht. Einmal ohne versuchen.
         print(f"    Gemini: HTTP 400 mit Antwortschema ({resp.text[:160]!r}) - weiter ohne Schema.")
         _schema_abgelehnt = True
-        return call_gemini_extract(url, text, _retry, model)
+        return call_gemini_extract(url, text, _retry, model, _timeout_retry, _server_retry)
     if resp.status_code == 429:
         if _retry < 2:
             wait = 20 * (_retry + 1)
@@ -982,6 +1000,10 @@ def call_gemini_extract(url, text, _retry=0, _model=None, _timeout_retry=0,
         print(f"    Gemini gerade nicht verfügbar ({resp.status_code}), warte {wait}s …")
         time.sleep(wait)
         return call_gemini_extract(url, text, _retry, model, _timeout_retry, _server_retry + 1)
+    if resp.status_code >= 500 and model != GEMINI_ERSATZ_MODELL:
+        print(f"    Versuche Ersatzmodell {GEMINI_ERSATZ_MODELL} …")
+        return call_gemini_extract(url, text, _retry, GEMINI_ERSATZ_MODELL, _timeout_retry,
+                                   len(GEMINI_SERVER_WARTEZEITEN) + 1)
     try:
         resp.raise_for_status()
     except requests.exceptions.HTTPError as e:
@@ -989,6 +1011,9 @@ def call_gemini_extract(url, text, _retry=0, _model=None, _timeout_retry=0,
         return _fehlschlag()
 
     _consecutive_rate_limited = 0
+    if ist_ersatz:
+        ki_ersatz += 1
+        print("    -> Ersatzmodell hat geantwortet")
     data = resp.json()
     kandidaten = data.get("candidates") or []
     if not kandidaten:

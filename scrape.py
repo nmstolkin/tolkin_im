@@ -1038,6 +1038,7 @@ def _run():
         "near_misses": len(S["near"]),
         "quota_exhausted": extraktion.quota_exhausted,
         "ki_fehler": extraktion.ki_fehlschlaege,
+        "ki_ersatz": extraktion.ki_ersatz,
         "laufzeit_min": round(util.minuten_seit_start(), 1),
         "run_type": "voll" if is_full_run else "schnell",
     }

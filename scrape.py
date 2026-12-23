@@ -673,7 +673,9 @@ def abschliessen(r):
     """Kaskade, Folgeseiten, Cache, Kriterien, Sofort-Push, Status."""
     site = r["site"]
     pw_neu = None
-    if not r["listings"] and not r.get("aus_cache") and r["quelle"] != "fehler":
+    ki_vorher = S.get("ki_vorher", extraktion.ki_fehlschlaege)
+    if not r["listings"] and not r.get("aus_cache") and r["quelle"] != "fehler" \
+            and extraktion.ki_fehlschlaege == ki_vorher:
         r, pw_neu = kaskade(r)
     r = folgeseiten(r)
 
@@ -681,6 +683,19 @@ def abschliessen(r):
     roh = extraktion.ergaenze_miete(r["listings"] or [], r.get("text"))
     listings = [l for l in (extraktion.normalisiere_inserat(x) for x in roh) if l]
     markiere_uebersichtslinks(listings, site, r["page_url"])
+    # KI nicht erreichbar: zuletzt bekannte Inserate behalten und beim
+    # naechsten Lauf erneut fragen (kein Hash = kein Cache-Treffer).
+    ki_ausfall = extraktion.ki_fehlschlaege > ki_vorher
+    if ki_ausfall:
+        alt_c = S["cache"].get(site) or {}
+        bekannt = {listing_key(l, site) for l in listings}
+        if not listings and alt_c:
+            r = dict(r, **{k: alt_c[k] for k in ("strategie", "ziel_url", "page_url", "seiten")
+                           if k in alt_c})
+        listings = listings + [l for l in alt_c.get("inserate") or []
+                               if listing_key(l, site) not in bekannt]
+        r = dict(r, hash=None)
+        print("  -> KI-Ausfall: letzte bekannte Inserate bleiben, neuer Versuch beim nächsten Lauf")
     S["zaehler"][r["quelle"] or "?"] += 1
     print(f"  -> {len(listings)} Inserat(e) [{r['quelle']}, {r['strategie']}, {r['seiten']} Seite(n)]")
 
@@ -699,7 +714,7 @@ def abschliessen(r):
         "quelle": r["quelle"],
         # bei Wiederverwendung das urspruengliche Datum behalten, sonst
         # wuerde die Hoechstdauer nie ablaufen
-        "at": alt.get("at") if r.get("aus_cache") else now_iso(),
+        "at": alt.get("at") if r.get("aus_cache") or ki_ausfall else now_iso(),
     }
 
     extra = {"strategie": r["strategie"], "quelle": r["quelle"]}
@@ -856,6 +871,7 @@ def speichere_zwischenstand(status, errors):
 
 
 def _verarbeite_quelle(site, abruf_url, html, err, status, errors, batch):
+    S["ki_vorher"] = extraktion.ki_fehlschlaege
     if err and abruf_url != site:
         # gemerkte Unterseite/Feed tot -> normale Seite versuchen
         html, err = abruf.fetch(site)
@@ -1021,6 +1037,7 @@ def _run():
         "quellen_nach_art": dict(z),
         "near_misses": len(S["near"]),
         "quota_exhausted": extraktion.quota_exhausted,
+        "ki_fehler": extraktion.ki_fehlschlaege,
         "laufzeit_min": round(util.minuten_seit_start(), 1),
         "run_type": "voll" if is_full_run else "schnell",
     }

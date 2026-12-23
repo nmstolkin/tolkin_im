@@ -299,3 +299,19 @@ def test_direktlink_meldet_nichts_erneut():
     eintrag = {"key": vorher, "title": "A", "url": _SEITE}
     scrape.ziehe_um([eintrag], {vorher: (scrape.listing_key(l, _SEITE), l["url"], "A", 90)})
     assert eintrag["url"].endswith("objekt/1") and eintrag["alias_keys"] == [vorher]
+
+
+def test_503_wird_wiederholt_und_als_fehlschlag_gezaehlt(monkeypatch):
+    class Antwort:
+        status_code = 503
+        text = ""
+        def raise_for_status(self):
+            raise e.requests.exceptions.HTTPError("503")
+    anfragen = []
+    monkeypatch.setattr(e.requests, "post", lambda *a, **k: anfragen.append(1) or Antwort())
+    monkeypatch.setattr(e.time, "sleep", lambda s: None)
+    monkeypatch.setattr(e._gemini_takt, "warte", lambda: None)
+    monkeypatch.setattr(e, "quota_exhausted", False)
+    vorher = e.ki_fehlschlaege
+    assert e.call_gemini_extract("https://x.de", "x" * 100) == []
+    assert len(anfragen) == 3 and e.ki_fehlschlaege == vorher + 1

@@ -42,6 +42,14 @@ _gemini_takt = RateLimiter(GEMINI_MIN_ABSTAND_S)
 _resolved_gemini_model = None
 _schema_abgelehnt = False
 quota_exhausted = False
+ki_fehlschlaege = 0       # Anfragen ohne Antwort - zaehlen NICHT als "0 Inserate"
+GEMINI_SERVER_WARTEZEITEN = (5, 20)   # Sekunden vor den Wiederholungen bei 5xx
+
+
+def _fehlschlag():
+    global ki_fehlschlaege
+    ki_fehlschlaege += 1
+    return []
 _consecutive_rate_limited = 0
 ki_aufrufe = 0               # fuer die Lauf-Statistik
 ki_abgeschnitten = 0         # Antworten, die am Token-Limit endeten
@@ -913,11 +921,14 @@ def resolve_gemini_model():
     return pick
 
 
-def call_gemini_extract(url, text, _retry=0, _model=None, _timeout_retry=0):
+def call_gemini_extract(url, text, _retry=0, _model=None, _timeout_retry=0,
+                        _server_retry=0):
     global _consecutive_rate_limited, quota_exhausted, _schema_abgelehnt
     global ki_aufrufe, ki_abgeschnitten
-    if not text or len(text) < 50 or quota_exhausted:
+    if not text or len(text) < 50:
         return []
+    if quota_exhausted:
+        return _fehlschlag()
 
     model = _model or _resolved_gemini_model or GEMINI_MODEL
     gen_cfg = {"temperature": 0, "maxOutputTokens": MAX_OUTPUT_TOKENS}
@@ -943,9 +954,10 @@ def call_gemini_extract(url, text, _retry=0, _model=None, _timeout_retry=0):
             wait = 10 * (_timeout_retry + 1)
             print(f"    Gemini-Anfrage fehlgeschlagen ({e.__class__.__name__}), warte {wait}s …")
             time.sleep(wait)
-            return call_gemini_extract(url, text, _retry, model, _timeout_retry + 1)
+            return call_gemini_extract(url, text, _retry, model, _timeout_retry + 1,
+                                       _server_retry)
         print(f"    Gemini-Anfrage endgültig fehlgeschlagen für {url}: {e}")
-        return []
+        return _fehlschlag()
 
     if resp.status_code == 404 and _retry < 1:
         return call_gemini_extract(url, text, _retry + 1, resolve_gemini_model())
@@ -964,12 +976,17 @@ def call_gemini_extract(url, text, _retry=0, _model=None, _timeout_retry=0):
         if _consecutive_rate_limited >= QUOTA_EXHAUSTED_AFTER:
             quota_exhausted = True
             print("    Kontingent offenbar erschöpft – weitere Extraktionen werden übersprungen.")
-        return []
+        return _fehlschlag()
+    if resp.status_code >= 500 and _server_retry < len(GEMINI_SERVER_WARTEZEITEN):
+        wait = GEMINI_SERVER_WARTEZEITEN[_server_retry]
+        print(f"    Gemini gerade nicht verfügbar ({resp.status_code}), warte {wait}s …")
+        time.sleep(wait)
+        return call_gemini_extract(url, text, _retry, model, _timeout_retry, _server_retry + 1)
     try:
         resp.raise_for_status()
     except requests.exceptions.HTTPError as e:
-        print(f"    Gemini-Anfrage fehlgeschlagen für {url}: {e}")
-        return []
+        print(f"    Gemini-Anfrage fehlgeschlagen für {url}: HTTP {resp.status_code}")
+        return _fehlschlag()
 
     _consecutive_rate_limited = 0
     data = resp.json()

@@ -1,17 +1,5 @@
 {
   "https://www.kip.net/berlin/mieten/wohnungen/1": [
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|56|1190|12527",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|40|900|10315",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|72|732|12349",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|35|1225|12163",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|80||10713",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::4|110||12207",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::4|93||12163",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|37||12279",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|69|1600|10317",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|18||12459",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|76||10245",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|25||12049",
     "https://www.kip.net/berlin/mieten/wohnungen/1::1|25|765|12459",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|60|1400|12109",
     "https://www.kip.net/berlin/mieten/wohnungen/1::4|110|1960|12683",
@@ -399,24 +387,21 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7602707",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7605519",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7587409",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7584049"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7584049",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7601709",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7437695",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7593751",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7597377",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7602363",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7603051",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7597307",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7568931",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7596055",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7606283",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7605773",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7434021"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::5|198||10117",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|172|3230|13156",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|73|1460|12623",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|35|845|14193",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|80|1444|12623",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|56|1190|12527",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|56|1240|12527",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|102|2750|10625",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|67|2100|10785",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|53||12489",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|127|2159|10707",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|93||12163",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|29|670|13127",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|94|1600|12555",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|104|1940|10245",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|52|515|13581",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|61|1594|10439",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|110|1960|12683",
@@ -801,7 +786,22 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7605869",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7590487",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7584443",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7434021"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7434021",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7595585",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7437355",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7603507",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7600659",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7601121",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7601709",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7594113",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7600683",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7574307",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7597307",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7590457",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w6530649",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7595869",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7436189",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7570113"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -1586,7 +1586,20 @@
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/stilvolles-wohnen-in-den-europacity-ensembles-2-zimmer-perfekt-fuer-sie",
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/exklusive-2-zimmer-wohnung-mit-atemberaubender-dachterrasse",
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/your-urban-oasis-grosszuegiges-3-zimmer-apartment-im-crown-ii",
-    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/brigh-and-stylish-modernes-2-zimmer-apartment-mit-loggia-im-crown-ii"
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/brigh-and-stylish-modernes-2-zimmer-apartment-mit-loggia-im-crown-ii",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/central-living-in-berlin-europacity-exklusives-2-zimmer-apartment-mit-balkon-und-einbaukueche",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/bright-and-stylish-modernes-2-zimmer-apartment-mit-loggia-im-crown-ii-2",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/charmante-3-zimmer-wohnung-mit-loggia-u-in-berlin-mitte",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/berlin-europacity-komfortables-3-zimmer-apartment-mit-loggia-und-balkon-in-den-colonnades",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/modern-living-at-the-colonnades-exklusives-3-zimmer-apartment-mit-zwei-loggien-und-einbaukueche-3",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/modern-living-at-the-colonnades-exklusives-3-zimmer-apartment-mit-zwei-loggien-und-einbaukueche-2",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/komfortables-3-zimmer-apartment-mit-zentraler-anbindung-2-2",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/live-central-komfortables-3-zimmer-apartment-mit-loggia-und-balkon-in-den-colonnades",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/exklusives-3-zimmer-penthouse-ueber-den-daechern-von-berlin",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/2-zimmer-wohnung-in-berlin-mitte-wohnkomfort-pur-2-2",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/spring-tower-vibes-helles-2-zimmer-apartment-mit-loggia-mitten-in-der-europacity-2",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/spring-tower-exklusives-3-zimmer-penthouse-mit-zwei-loggien-und-luxus-feeling",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/own-your-style-stylisches-1-zimmer-apartment-mit-loggia-im-herzen-berlins"
   ],
   "https://www.mueller-merkle.de/projekte/wasserstadt-berlin-mitte/": [],
   "https://carat24-immobilien.de/zur-miete/": [],
@@ -2018,7 +2031,8 @@
     "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/hier-macht-wohnen-spass-1-zimmer-single-appartment-82-1016360005",
     "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/schoene-praktische-25-zimmer-wohnung-in-gruener-lage-82-1016430005",
     "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/klein-aber-fein-15-zimmer-appartment-82-1165970011",
-    "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/hier-laesst-es-sich-aushalten-praktisches-1-zi-appartment-82-1306200038"
+    "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/hier-laesst-es-sich-aushalten-praktisches-1-zi-appartment-82-1306200038",
+    "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/ansprechende-zentrale-2-zimmer-wohnung-82-0480080002"
   ],
   "https://progenea-berlin.de/immobilien-mieten/": [],
   "https://www.livinginberlin.de/angebote/mieten": [
@@ -2767,7 +2781,8 @@
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01032-1501-0450",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02571-0207-0632",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6020-32563-0103-0102",
-    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6020-32563-0104-0202"
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6020-32563-0104-0202",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-73710-0203-0100"
   ],
   "https://www.wegner-immoconsult.de/vermietung": [],
   "https://ar-immobilien.de/immobilienangebote.html": [],
@@ -5054,7 +5069,9 @@
     "https://www.auen-immobilien.de/objekte::6|670||12099",
     "https://www.auen-immobilien.de/objekte::https://www.auen-immobilien.de/objekte/flexible-gewerbeflaeche-mit-ca-670-m2-und-vielseitigen-nutzungsmoeglichkeiten-provisionsfrei"
   ],
-  "https://moellerherm-immobilien.de/aktuelle-angebote-wohnen/": [],
+  "https://moellerherm-immobilien.de/aktuelle-angebote-wohnen/": [
+    "https://moellerherm-immobilien.de/aktuelle-angebote-wohnen/::büro-, laden- or lagerfläche"
+  ],
   "https://www.poeppel-immobilien.de/aktuelle-immobilien/": [],
   "https://www.saxowert.de/berlin/vermietung/wohnungen": [],
   "https://www.sawall-immobilien.de/immobilienangebote/immobilie-mieten/": [
@@ -5203,7 +5220,8 @@
     "https://kensington-international.com/de/de/kaufen-mieten/immobilie-mieten::u:|150|",
     "https://kensington-international.com/de/de/kaufen-mieten/immobilie-mieten::u:|56|",
     "https://kensington-international.com/de/de/kaufen-mieten/immobilie-mieten::u:|81|",
-    "https://kensington-international.com/de/de/kaufen-mieten/immobilie-mieten::u:|165|"
+    "https://kensington-international.com/de/de/kaufen-mieten/immobilie-mieten::u:|165|",
+    "https://kensington-international.com/de/de/kaufen-mieten/immobilie-mieten::u:|140|"
   ],
   "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote": [
     "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2|58.0||14197",

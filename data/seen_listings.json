@@ -1,22 +1,5 @@
 {
   "https://www.kip.net/berlin/mieten/wohnungen/1": [
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|45|1000|12459",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|36|800|10439",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|39|950|10711",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|100|1950|14195",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::5|198||10117",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|56|1240|12527",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|60||10243",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::4|172|3230|13156",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|47|720|12439",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|70|1750|12555",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::4|190|2990|14055",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|44||10439",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|53|1600|10119",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|25|600|12459",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|66|2293|10629",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|78|1466|10318",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::4|114|2069|10405",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|60|1180|12357",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|52|1050|12487",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|94|1600|12555",
@@ -399,7 +382,24 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7592829",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7574131",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7569957",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7605837"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7605837",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7597933",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7590457",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7433763",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7430415",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7602429",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7602275",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7605437",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7590731",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7600683",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7601121",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7438707",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7561989",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7597579",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7592967",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7563757",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7595869",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7605869"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|111|2220|13509",
@@ -867,7 +867,6 @@
     "https://www.core-berlin.de/vermietung::https://www.core-berlin.de/candidates/public/expose/c06f0044-dbd2-4a0a-81c9-cc32231ec2f8"
   ],
   "https://inberlinwohnen.de/wohnungsfinder/": [
-    "https://inberlinwohnen.de/wohnungsfinder/::3|87.4|1565.0|13409",
     "https://inberlinwohnen.de/wohnungsfinder/::1|51.1|1021.7|13409",
     "https://inberlinwohnen.de/wohnungsfinder/::1.5|47.3|908.5|13409",
     "https://inberlinwohnen.de/wohnungsfinder/::3|66.7|432.1|10365",
@@ -1266,7 +1265,8 @@
     "https://inberlinwohnen.de/wohnungsfinder/::2|45.7|356.8|12437",
     "https://inberlinwohnen.de/wohnungsfinder/::3|70.1|806.5|13599",
     "https://inberlinwohnen.de/wohnungsfinder/::2|60.0|998.0|13599",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|64.3|976.2|12524"
+    "https://inberlinwohnen.de/wohnungsfinder/::2|64.3|976.2|12524",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|60.2|500.1|13595"
   ],
   "https://www.wbm.de/wohnungen-berlin/angebote/": [
     "https://www.wbm.de/wohnungen-berlin/angebote/::4|99.0||10179",
@@ -2748,7 +2748,11 @@
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01122-0101-0019",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-70703-0101-0039",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01033-0201-0023",
-    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6011-31046-0201-0140"
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6011-31046-0201-0140",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01036-1303-0540",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-70806-0101-0096",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6011-31046-0301-0257",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6011-31045-0252-deal"
   ],
   "https://www.wegner-immoconsult.de/vermietung": [],
   "https://ar-immobilien.de/immobilienangebote.html": [],

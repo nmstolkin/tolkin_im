@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T20:57:17.870476+00:00",
+  "generated_at": "2026-12-23T09:05:18.850309+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
     "min_rent": 1200,
-    "max_rent": 2100,
+    "max_rent": 2300,
     "areas": [
       "mitte",
       "prenzlauer_berg",
@@ -14,6 +14,24 @@
     ]
   },
   "matches": [
+    {
+      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::4|86||prenzlauer berg",
+      "title": "Sanierte Altbauwohnung mit Loggia im Gleimkiez",
+      "rooms": 4,
+      "size_qm": 86,
+      "rent": null,
+      "price_per_sqm": 25.5,
+      "district": "Prenzlauer Berg",
+      "plz": null,
+      "street": null,
+      "url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
+      "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
+      "source_name": "engelvoelkers.com",
+      "found_at": "2026-12-23T09:02:50.509805+00:00",
+      "rent_warm": 2450,
+      "rent_kalt_geschaetzt": 2192,
+      "still_listed": true
+    },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::3|83||10117",
       "title": "Großer Sonnen-Balkon! Gut geschnittene 3 Zimmer Wohnung mit ca. 82m² und EBK in Mitte!",
@@ -69,8 +87,7 @@
       "rent_warm": 2028.8,
       "rent_kalt_geschaetzt": 1761,
       "frei_ab": "01.12.2026",
-      "still_listed": false,
-      "gone_since": "2026-12-22T16:56:24.867348+00:00"
+      "still_listed": true
     },
     {
       "key": "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::3||2011|10115",
@@ -88,22 +105,6 @@
       "found_at": "2026-12-17T10:17:33.081266+00:00",
       "still_listed": false,
       "gone_since": "2026-12-17T12:56:14.695498+00:00"
-    },
-    {
-      "key": "https://www.berlinhaus.com/mietangebote/::https://www.berlinhaus.com/mietangebote/",
-      "title": "Viel Platz für die ganze Familie – 6-Zimmer-Wohnung mit Balkon",
-      "rooms": 6,
-      "size_qm": 122.16,
-      "rent": 1399,
-      "price_per_sqm": 11.5,
-      "district": "Bärenkämpen",
-      "plz": null,
-      "street": "Leibnizstr. 1",
-      "url": "https://www.berlinhaus.com/mietangebote/",
-      "site_url": "https://www.berlinhaus.com/mietangebote/",
-      "source_name": "berlinhaus.com",
-      "found_at": "2026-12-16T18:12:52.465850+00:00",
-      "still_listed": true
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::4|126|2100|13127",
@@ -428,7 +429,8 @@
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::3|82|1990|10707"
       ],
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-23T09:05:18.850039+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|114|2069|10405",
@@ -664,7 +666,7 @@
       "gone_since": "2026-11-09T15:55:11.683038+00:00"
     },
     {
-      "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
+      "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::u:3|101.9|10405",
       "title": "+++ Moderne 3 Zimmer Dachgeschosswohnung mit Dachterrasse im begehrten Kollwitzkiez +++",
       "rooms": 3.0,
       "size_qm": 101.89,
@@ -677,7 +679,10 @@
       "site_url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
       "source_name": "klingerimmobilien.de",
       "found_at": "2026-11-09T11:39:55.603465+00:00",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/"
+      ]
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|99.1||10179",
@@ -1184,8 +1189,7 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-10-27T15:28:06.297703+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-22T10:39:05.795065+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::5.5|268||prenzlauer berg",
@@ -1235,8 +1239,7 @@
       "site_url": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml",
       "source_name": "smartsite2.myonoffice.de",
       "found_at": "2026-10-27T15:24:59.084624+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-21T07:03:27.268487+00:00"
+      "still_listed": true
     },
     {
       "key": "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::3|94.3|2260|10407",
@@ -1269,11 +1272,256 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-10-26T22:36:26.521291+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-17T14:52:04.625397+00:00"
+      "still_listed": true
     }
   ],
   "near_misses": [
+    {
+      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::3|149||10117",
+      "title": "Luxuriöse & exklusive 3-Zimmer-Wohnung im Regierungsviertel von Berlin",
+      "rooms": 3,
+      "size_qm": 149,
+      "rent": null,
+      "price_per_sqm": 17.0,
+      "district": "Regierungsviertel",
+      "plz": "10117",
+      "street": null,
+      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten",
+      "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten",
+      "source_name": "immobilie1.de",
+      "found_at": "2026-12-23T09:05:12.684340+00:00",
+      "rent_warm": 2980,
+      "rent_kalt_geschaetzt": 2533,
+      "miss_reason": "miete",
+      "still_listed": true
+    },
+    {
+      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::3|87||10555",
+      "title": "Moderne Wohnung mit eigenem Garten - im beliebten Hansaviertel zwischen Spree und Tiergarten",
+      "rooms": 3,
+      "size_qm": 87,
+      "rent": null,
+      "price_per_sqm": 18.0,
+      "district": "Hansaviertel",
+      "plz": "10555",
+      "street": null,
+      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten",
+      "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten",
+      "source_name": "immobilie1.de",
+      "found_at": "2026-12-23T09:05:12.683976+00:00",
+      "rent_warm": 1830,
+      "rent_kalt_geschaetzt": 1569,
+      "miss_reason": "lage_unklar",
+      "still_listed": true
+    },
+    {
+      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten::3|149||10117",
+      "title": "Luxuriöse & exklusive 3-Zimmer-Wohnung im Regierungsviertel von Berlin",
+      "rooms": 3,
+      "size_qm": 149,
+      "rent": null,
+      "price_per_sqm": 17.0,
+      "district": null,
+      "plz": "10117",
+      "street": null,
+      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten",
+      "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten",
+      "source_name": "immobilie1.de",
+      "found_at": "2026-12-23T09:04:38.946382+00:00",
+      "rent_warm": 2980,
+      "rent_kalt_geschaetzt": 2533,
+      "miss_reason": "miete",
+      "still_listed": true
+    },
+    {
+      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::4|88|2500|10117",
+      "title": "Großzügige 4 Zimmer Wohnung mit ca. 87m², EBK und Balkon in Berlin-Mitte!",
+      "rooms": 4,
+      "size_qm": 88,
+      "rent": 2500,
+      "price_per_sqm": 28.4,
+      "district": "Berlin-Mitte",
+      "plz": "10117",
+      "street": null,
+      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten",
+      "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten",
+      "source_name": "immobilie1.de",
+      "found_at": "2026-12-23T09:04:27.220514+00:00",
+      "miss_reason": "miete",
+      "still_listed": true
+    },
+    {
+      "key": "https://www.berlinhaus.com/mietangebote/::u:|263.0|10785",
+      "title": "Exklusives Teilgewerbe am Schöneberger Ufer",
+      "rooms": null,
+      "size_qm": 262.97,
+      "rent": null,
+      "price_per_sqm": null,
+      "district": "Tiergarten",
+      "plz": "10785",
+      "street": "Schöneberger Ufer 59",
+      "url": "https://www.berlinhaus.com/mietangebote/",
+      "site_url": "https://www.berlinhaus.com/mietangebote/",
+      "source_name": "berlinhaus.com",
+      "found_at": "2026-12-23T09:02:50.975188+00:00",
+      "miss_reason": "miete_unklar",
+      "still_listed": true
+    },
+    {
+      "key": "https://www.berlinhaus.com/mietangebote/::u:|110.7|10439",
+      "title": "ALTBAU-CHARME TRIFFT KIEZGEFÜHL",
+      "rooms": null,
+      "size_qm": 110.66,
+      "rent": null,
+      "price_per_sqm": null,
+      "district": "Prenzl.Berg",
+      "plz": "10439",
+      "street": "Wichertstraße 51 A",
+      "url": "https://www.berlinhaus.com/mietangebote/",
+      "site_url": "https://www.berlinhaus.com/mietangebote/",
+      "source_name": "berlinhaus.com",
+      "found_at": "2026-12-23T09:02:50.975087+00:00",
+      "miss_reason": "miete_unklar",
+      "still_listed": true
+    },
+    {
+      "key": "https://www.berlinhaus.com/mietangebote/::u:|173.9|10785",
+      "title": "Attraktives Teilgewerbe in TOP Lage auf der Potsdamer Straße",
+      "rooms": null,
+      "size_qm": 173.93,
+      "rent": null,
+      "price_per_sqm": null,
+      "district": "Tiergarten",
+      "plz": "10785",
+      "street": "Potsdamer Str. 70",
+      "url": "https://www.berlinhaus.com/mietangebote/",
+      "site_url": "https://www.berlinhaus.com/mietangebote/",
+      "source_name": "berlinhaus.com",
+      "found_at": "2026-12-23T09:02:50.975007+00:00",
+      "miss_reason": "miete_unklar",
+      "still_listed": true
+    },
+    {
+      "key": "https://www.berlinhaus.com/mietangebote/::u:|146.8|10785",
+      "title": "Teilgewerbe am Schöneberger Ufer 59",
+      "rooms": null,
+      "size_qm": 146.85,
+      "rent": null,
+      "price_per_sqm": null,
+      "district": "Tiergarten",
+      "plz": "10785",
+      "street": "Schöneberger Ufer 59",
+      "url": "https://www.berlinhaus.com/mietangebote/",
+      "site_url": "https://www.berlinhaus.com/mietangebote/",
+      "source_name": "berlinhaus.com",
+      "found_at": "2026-12-23T09:02:50.974341+00:00",
+      "miss_reason": "miete_unklar",
+      "still_listed": true
+    },
+    {
+      "key": "https://www.berlinhaus.com/mietangebote/::u:|188|10785",
+      "title": "Beeindruckende Loftfläche 188 m² nahe Potsdamer Platz",
+      "rooms": null,
+      "size_qm": 188,
+      "rent": null,
+      "price_per_sqm": null,
+      "district": "Tiergarten",
+      "plz": "10785",
+      "street": "Potsdamer Str. 68",
+      "url": "https://www.berlinhaus.com/mietangebote/",
+      "site_url": "https://www.berlinhaus.com/mietangebote/",
+      "source_name": "berlinhaus.com",
+      "found_at": "2026-12-23T09:02:50.973664+00:00",
+      "miss_reason": "miete_unklar",
+      "still_listed": true
+    },
+    {
+      "key": "https://www.berlinhaus.com/mietangebote/::u:7|156.3|10435",
+      "title": "Ihre neue Praxisadresse im Ärztehaus DANZIGER TOR",
+      "rooms": 7,
+      "size_qm": 156.32,
+      "rent": null,
+      "price_per_sqm": null,
+      "district": "Berlin",
+      "plz": "10435",
+      "street": "Danziger Str. 5",
+      "url": "https://www.berlinhaus.com/mietangebote/",
+      "site_url": "https://www.berlinhaus.com/mietangebote/",
+      "source_name": "berlinhaus.com",
+      "found_at": "2026-12-23T09:02:50.973479+00:00",
+      "miss_reason": "miete_unklar",
+      "still_listed": true
+    },
+    {
+      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::3|84||moabit",
+      "title": "Modernes Wohnen in der Euopacity: 3-Zimmer-Apartment mit Wasserblick",
+      "rooms": 3,
+      "size_qm": 84,
+      "rent": null,
+      "price_per_sqm": 25.5,
+      "district": "Moabit",
+      "plz": null,
+      "street": null,
+      "url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
+      "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
+      "source_name": "engelvoelkers.com",
+      "found_at": "2026-12-23T09:02:24.477420+00:00",
+      "rent_warm": 2395,
+      "rent_kalt_geschaetzt": 2143,
+      "miss_reason": "lage_unklar",
+      "still_listed": true
+    },
+    {
+      "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3.5|99|1432|14059",
+      "title": "Dreieinhalb Zimmer Altbauwohnung mit Balkon in Charlottenburg",
+      "rooms": 3.5,
+      "size_qm": 99,
+      "rent": 1432,
+      "price_per_sqm": 14.5,
+      "district": "Charlottenburg",
+      "plz": "14059",
+      "street": null,
+      "url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
+      "site_url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
+      "source_name": "kip.net",
+      "found_at": "2026-12-23T09:00:22.949760+00:00",
+      "miss_reason": "lage_unklar",
+      "still_listed": true
+    },
+    {
+      "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::u:3|91|10623",
+      "title": "+++ 3 Zimmer und 2 Terrassen in zentraler Lage – mitten im Herzen von Charlottenburg +++",
+      "rooms": 3,
+      "size_qm": 91,
+      "rent": 1300,
+      "price_per_sqm": 14.3,
+      "district": "Berlin",
+      "plz": "10623",
+      "street": null,
+      "url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
+      "site_url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
+      "source_name": "klingerimmobilien.de",
+      "found_at": "2026-12-23T08:59:06.889819+00:00",
+      "miss_reason": "lage_unklar",
+      "still_listed": true
+    },
+    {
+      "key": "https://www.schacher-immobilien.de/angebote/wohnungen/?pageIdc99d0251=2#list_c99d0251::5|117|1995|finkenkrug",
+      "title": "Bezugsfreies Einfamilienhaus im Bungalowstil in begehrter Spitzenlage von Falkensee-Finkenkrug",
+      "rooms": 5,
+      "size_qm": 117,
+      "rent": 1995,
+      "price_per_sqm": 17.1,
+      "district": "Finkenkrug",
+      "plz": null,
+      "street": null,
+      "url": "https://www.schacher-immobilien.de/angebote/wohnungen/?pageIdc99d0251=2#list_c99d0251",
+      "site_url": "https://www.schacher-immobilien.de/angebote/wohnungen/?pageIdc99d0251=2#list_c99d0251",
+      "source_name": "schacher-immobilien.de",
+      "found_at": "2026-12-23T08:58:16.270105+00:00",
+      "miss_reason": "lage_unklar",
+      "still_listed": true
+    },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::6|217||10435",
       "title": "Kastanienallee 32 - Komplette 4. Etage - 217 qm - Wohnzimmer 50 qm - von privat - Preissenkung!",
@@ -1419,7 +1667,7 @@
       "gone_since": "2026-12-19T13:49:17.981151+00:00"
     },
     {
-      "key": "https://www.berlinhaus.com/mietangebote/::https://www.berlinhaus.com/mietangebote/",
+      "key": "https://www.berlinhaus.com/mietangebote/::u:|700|10707",
       "title": "Erstbezug in eines der exklusivsten Dachgeschosse am Kurfürstendamm",
       "rooms": null,
       "size_qm": 700,
@@ -1433,7 +1681,10 @@
       "source_name": "berlinhaus.com",
       "found_at": "2026-12-16T18:12:00.370593+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.berlinhaus.com/mietangebote/::https://www.berlinhaus.com/mietangebote/"
+      ]
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3.5|99.2||14059",
@@ -1488,7 +1739,8 @@
       "source_name": "kip.net",
       "found_at": "2026-12-16T03:19:09.326752+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-23T09:05:18.850196+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::3.5|76|1892|10439",
@@ -1619,42 +1871,6 @@
       "gone_since": "2026-12-15T04:26:41.709612+00:00"
     },
     {
-      "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|80|2180|10439",
-      "title": "Erstbezug: 3-Zimmer-Wohnung in Prenzlauer Berg",
-      "rooms": 3,
-      "size_qm": 80,
-      "rent": 2180,
-      "price_per_sqm": 27.2,
-      "district": "Prenzlauer Berg",
-      "plz": "10439",
-      "street": null,
-      "url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
-      "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
-      "source_name": "ohne-makler.net",
-      "found_at": "2026-12-07T21:13:41.469577+00:00",
-      "miss_reason": "miete",
-      "still_listed": false,
-      "gone_since": "2026-12-08T20:09:40.177355+00:00"
-    },
-    {
-      "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|92|1700|10557",
-      "title": "Gegenüber Innenministerium - 3-Zi. /92 m² mit großem Balkon im 4. OG",
-      "rooms": 3,
-      "size_qm": 92,
-      "rent": 1700,
-      "price_per_sqm": 18.5,
-      "district": "Moabit",
-      "plz": "10557",
-      "street": null,
-      "url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
-      "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
-      "source_name": "ohne-makler.net",
-      "found_at": "2026-12-07T21:13:41.469544+00:00",
-      "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-08T20:09:40.177355+00:00"
-    },
-    {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|92|1650|10557",
       "title": "Gegenüber Innenministerium - 3-Zi. /92 m² mit großem Balkon im 4. OG",
       "rooms": 3,
@@ -1731,24 +1947,6 @@
       "gone_since": "2026-12-16T03:30:12.560089+00:00"
     },
     {
-      "key": "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::3|94.3|2190|10407",
-      "title": "Schöne 3 Zimmer Wohnung",
-      "rooms": 3,
-      "size_qm": 94.3,
-      "rent": 2190,
-      "price_per_sqm": 23.2,
-      "district": null,
-      "plz": "10407",
-      "street": null,
-      "url": "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00",
-      "site_url": "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00",
-      "source_name": "pandion-service.de",
-      "found_at": "2026-12-03T09:01:04.969834+00:00",
-      "miss_reason": "miete",
-      "still_listed": false,
-      "gone_since": "2026-12-08T20:09:40.177355+00:00"
-    },
-    {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::3|90|2340|10117",
       "title": "NEU Tolle 3 Zimmer Wohnung mit ca. 90m², EBK und sonnigem Südbalkon in Berlin-Mitte!",
       "rooms": 3,
@@ -1816,7 +2014,8 @@
       "source_name": "flatbee.de",
       "found_at": "2026-11-26T09:51:33.768828+00:00",
       "miss_reason": "miete",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-23T09:05:18.850196+00:00"
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::3|87|1830|10555",
@@ -1851,7 +2050,8 @@
       "source_name": "flatbee.de",
       "found_at": "2026-11-25T11:05:42.577433+00:00",
       "miss_reason": "miete",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-23T09:05:18.850196+00:00"
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::5|550||friedrichshain",
@@ -1868,8 +2068,7 @@
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-23T19:51:38.991470+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-21T07:03:27.268651+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|96.3||10179",
@@ -1906,8 +2105,7 @@
       "source_name": "smartsite2.myonoffice.de",
       "found_at": "2026-11-22T18:29:41.377440+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-21T07:03:27.268651+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.tela-immobilien.de/angebote-mietimmobilien::4|133|2112|frohnau",
@@ -1983,8 +2181,7 @@
       "source_name": "smartsite2.myonoffice.de",
       "found_at": "2026-11-14T13:48:39.335278+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-21T07:03:27.268651+00:00"
+      "still_listed": true
     },
     {
       "key": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::3|81||10719",
@@ -2001,8 +2198,7 @@
       "source_name": "smartsite2.myonoffice.de",
       "found_at": "2026-11-14T13:48:39.335036+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-21T07:03:27.268651+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|76|1892|10439",
@@ -2039,8 +2235,7 @@
       "rent_warm": 1831,
       "rent_kalt_geschaetzt": 1426,
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-22T10:39:05.795198+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::12|718||charlottenburg",
@@ -2112,10 +2307,11 @@
       "source_name": "guthmann.estate",
       "found_at": "2026-11-09T15:37:54.104882+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-23T09:05:18.850196+00:00"
     },
     {
-      "key": "https://imw-wus.de/::https://imw-wus.de/",
+      "key": "https://imw-wus.de/::u:4|121|10707",
       "title": null,
       "rooms": 4,
       "size_qm": 121,
@@ -2129,10 +2325,14 @@
       "source_name": "imw-wus.de",
       "found_at": "2026-11-09T15:29:57.390884+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "alias_keys": [
+        "https://imw-wus.de/::https://imw-wus.de/"
+      ],
+      "gone_since": "2026-12-23T09:05:18.850196+00:00"
     },
     {
-      "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
+      "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::u:3|99|10405",
       "title": "++ Bezugsfreie Loft-Wohnung mit Balkon in begehrter Prenzlauer Berg Lage ++",
       "rooms": 3.0,
       "size_qm": 99.0,
@@ -2146,7 +2346,10 @@
       "source_name": "klingerimmobilien.de",
       "found_at": "2026-11-09T11:40:01.657266+00:00",
       "miss_reason": "miete",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/"
+      ]
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|82|1990|10707",
@@ -2163,7 +2366,8 @@
       "source_name": "kip.net",
       "found_at": "2026-11-06T20:14:06.526778+00:00",
       "miss_reason": "groesse",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-23T09:05:18.850196+00:00"
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::4|86||prenzlauer berg",
@@ -2180,8 +2384,7 @@
       "source_name": "engelvoelkers.com",
       "found_at": "2026-10-27T15:28:06.297667+00:00",
       "miss_reason": "groesse",
-      "still_listed": false,
-      "gone_since": "2026-12-22T10:39:05.795198+00:00"
+      "still_listed": true
     }
   ],
   "time_online": {
@@ -2193,12 +2396,8 @@
       "median_hours": 16.2,
       "samples": 4
     },
-    "gewobag.de": {
-      "median_hours": 59.3,
-      "samples": 2
-    },
     "kip.net": {
-      "median_hours": 486.9,
+      "median_hours": 474.0,
       "samples": 8
     },
     "ohne-makler.net": {
@@ -2226,15 +2425,11 @@
       "samples": 3
     },
     "engelvoelkers.com": {
-      "median_hours": 644.5,
-      "samples": 14
+      "median_hours": 566.2,
+      "samples": 13
     },
     "caseaberlino.com": {
       "median_hours": 45.3,
-      "samples": 2
-    },
-    "smartsite2.myonoffice.de": {
-      "median_hours": 812.1,
       "samples": 2
     }
   }

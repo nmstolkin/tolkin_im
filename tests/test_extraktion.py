@@ -259,3 +259,43 @@ def test_ergaenze_miete_ohne_label_bleibt_leer():
 def test_werte_aus_freitext_nutzt_neuen_parser():
     got = e._werte_aus_freitext("Schöne 3-Zimmer-Wohnung, 92 m², 1.299,00 € Kaltmiete")
     assert got["rooms"] == 3 and got["size_qm"] == 92 and got["rent"] == 1299
+
+
+# --- Direktlinks ------------------------------------------------------------
+
+_KACHELN = """
+<nav><a href="/objekt/menue">Schöne Wohnung am Park</a></nav>
+<div class="liste">
+  <div class="kachel"><h3>Schöne Wohnung am Park</h3><p>90 m²</p><a href="/objekt/1">Details</a></div>
+  <div class="kachel"><h3>Helle Altbauwohnung Mitte</h3><p>100 m²</p><a href="/objekt/2">Details</a></div>
+  <a href="/objekt/3"><h3>Dachgeschoss mit Terrasse</h3></a>
+  <div class="kachel"><h3>Ohne eigenen Link hier</h3></div>
+</div>"""
+_SEITE = "https://www.beispiel.de/mieten/"
+
+
+def test_links_aus_der_richtigen_kachel():
+    l = [{"title": t, "url": _SEITE} for t in (
+        "Schöne Wohnung am Park", "Helle Altbauwohnung Mitte",
+        "Dachgeschoss mit Terrasse", "Ohne eigenen Link hier")]
+    e.ergaenze_links(l, _KACHELN, _SEITE, _SEITE)
+    assert [x["url"].removeprefix("https://www.beispiel.de") for x in l[:3]] == \
+        ["/objekt/1", "/objekt/2", "/objekt/3"]
+    assert l[3]["url"] == _SEITE and "url_vorher" not in l[3]
+
+
+def test_vorhandener_direktlink_bleibt():
+    l = [{"title": "Schöne Wohnung am Park", "url": "/expose/9"}]
+    e.ergaenze_links(l, _KACHELN, _SEITE, _SEITE)
+    assert l[0]["url"] == "/expose/9"
+
+
+def test_direktlink_meldet_nichts_erneut():
+    import scrape
+    l = {"title": "A", "rooms": 3, "size_qm": 90, "district": "Mitte", "url": _SEITE}
+    vorher = scrape.listing_key(l, _SEITE)
+    l.update(url_vorher=_SEITE, url=_SEITE + "objekt/1")
+    assert vorher in scrape.fruehere_schluessel(l, _SEITE)
+    eintrag = {"key": vorher, "title": "A", "url": _SEITE}
+    scrape.ziehe_um([eintrag], {vorher: (scrape.listing_key(l, _SEITE), l["url"], "A", 90)})
+    assert eintrag["url"].endswith("objekt/1") and eintrag["alias_keys"] == [vorher]

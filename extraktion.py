@@ -14,7 +14,7 @@ import json
 import os
 import re
 import time
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -227,6 +227,88 @@ def _dedupe(listings):
             gesehen.add(k)
             raus.append(e)
     return raus
+
+
+# ---------------------------------------------------------------------------
+# Direktlinks
+# ---------------------------------------------------------------------------
+# Die KI liest nur Text und sieht deshalb keine Links. Sie werden hier aus dem
+# Quelltext nachgetragen - lieber keiner als der der Nachbarwohnung.
+_KEIN_EXPOSE = re.compile(r"impressum|datenschutz|kontakt|contact|login|agb|cookie|karriere|"
+                          r"newsletter|\.(?:jpe?g|png|webp|svg)(?:\?|$)", re.IGNORECASE)
+
+
+def _glatt(s):
+    return " ".join(re.sub(r"[^\w²]+", " ", str(s or "").lower()).split())
+
+
+def _adresse(basis, href):
+    return urljoin(basis, href or "").rstrip("#/")
+
+
+def ergaenze_links(listings, html, site_url, page_url):
+    """Sucht zu jedem Inserat ohne eigenen Link den Link aus seiner Kachel."""
+    if not listings or not html:
+        return listings
+    uebersicht = {_adresse(site_url, site_url).lower(), _adresse(site_url, page_url).lower()}
+    host = urlparse(page_url).netloc.lower().removeprefix("www.")
+    soup = BeautifulSoup(html, "html.parser")
+    for tag in soup(["script", "style", "nav", "footer", "noscript", "template"]):
+        tag.decompose()
+
+    ziele = {}   # id(<a>) -> Adresse
+    anker = []
+    for a in soup.find_all("a", href=True):
+        url = _adresse(page_url, a["href"].strip())
+        teile = urlparse(url)
+        if teile.scheme not in ("http", "https") or url.lower() in uebersicht \
+                or teile.netloc.lower().removeprefix("www.") != host \
+                or (teile.path in ("", "/") and not teile.query) or _KEIN_EXPOSE.search(url):
+            continue
+        ziele[id(a)] = url
+        beschriftung = [a.get_text(" "), a.get("title"), a.get("aria-label")] + \
+            [img.get("alt") for img in a.find_all("img")]
+        anker.append((url, [_glatt(b) for b in beschriftung if b]))
+
+    eintraege = [l for l in listings if isinstance(l, dict)]
+    links = [_adresse(site_url, l["url"]).lower() if l.get("url") else None for l in eintraege]
+    offen = [l for l, link in zip(eintraege, links)
+             if link is None or link in uebersicht or links.count(link) > 1]
+    nadeln = {id(l): [n for n in (_glatt(l.get("title")), _glatt(l.get("street")))
+                      if len(n) >= 10] for l in eintraege}
+
+    def suche(listing):
+        fremde = [n for l in eintraege if l is not listing for n in nadeln[id(l)]
+                  if n not in nadeln[id(listing)]]
+        for nadel in nadeln[id(listing)]:
+            # 1. Der Linktext selbst nennt das Inserat
+            treffer = {u for u, texte in anker
+                       if any(nadel in t or (len(t) >= 20 and t in nadel) for t in texte)}
+            if len(treffer) == 1:
+                return treffer.pop()
+            # 2. Titel steht in einer Kachel mit genau einem Ziel
+            funde = set()
+            for knoten in soup.find_all(string=lambda s: s and nadel in _glatt(s)):
+                for eltern in list(knoten.parents)[:7]:
+                    if any(f in _glatt(eltern.get_text(" ")) for f in fremde):
+                        break
+                    hier = {ziele[id(a)] for a in [eltern, *eltern.find_all("a")] if id(a) in ziele}
+                    if hier:
+                        if len(hier) == 1:
+                            funde |= hier
+                        break
+            if len(funde) == 1:
+                return funde.pop()
+        return None
+
+    gefunden = [(l, suche(l)) for l in offen]
+    vergeben = [u for _, u in gefunden if u]
+    for listing, url in gefunden:
+        if url and vergeben.count(url) == 1:
+            listing["url_vorher"] = listing.get("url_vorher", listing.get("url"))
+            listing["url"] = url
+            listing.pop("url_uebersicht", None)
+    return listings
 
 
 # ---------------------------------------------------------------------------

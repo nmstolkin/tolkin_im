@@ -128,6 +128,32 @@ def _seite(basis, url):
     return urljoin(basis, url).rstrip("#/").lower()
 
 
+def fruehere_schluessel(listing, site_url):
+    """Schluessel, unter denen ein Inserat ohne Direktlink gefuehrt wurde."""
+    if "url_vorher" not in listing:
+        return []
+    ohne = dict(listing, url=None, url_uebersicht=False)
+    alte = [listing_key(dict(listing, url=site_url), site_url),
+            listing_key(ohne, site_url), listing_key(dict(ohne, rent=None), site_url)]
+    if listing["url_vorher"]:
+        alte.append(listing_key(dict(listing, url=listing["url_vorher"],
+                                     url_uebersicht=False), site_url))
+    neu = listing_key(listing, site_url)
+    return [k for k in dict.fromkeys(alte) if k != neu]
+
+
+def ziehe_um(eintraege, umzug):
+    """Gibt gespeicherten Eintraegen Direktlink und neuen Schluessel."""
+    for m in eintraege:
+        ziel = umzug.get(m.get("key"))
+        if not ziel:
+            continue
+        neu, url, titel, qm = ziel
+        if m.get("title") == titel or (qm and m.get("size_qm") == qm):
+            m.setdefault("alias_keys", []).append(m["key"])
+            m["key"], m["url"] = neu, url
+
+
 def markiere_uebersichtslinks(listings, site_url, page_url):
     """Kennzeichnet Links, die nicht zu genau einem Inserat fuehren."""
     titel_je_link = {}
@@ -249,6 +275,7 @@ def update_app_data(new_matches, seen_keys_this_run=None, near_misses=None):
     Treffern aufgerufen, damit ein Abbruch nichts doppelt meldet."""
     existing = load_json(APP_DATA_FILE, {"matches": []})
     matches = existing.get("matches", [])
+    ziehe_um(matches + existing.get("near_misses", []), S.get("umzug", {}))
     keys = {k for m in matches for k in _alle_keys(m)}
     for m in new_matches:
         if m["key"] not in keys:
@@ -430,6 +457,13 @@ def _neu(site, page_url, html, strategie, ziel_url=None, xhr=None, gerendert=Fal
 
 
 def auswerten(r, mit_cache=True, batch_erlaubt=False):
+    r = _inserate_lesen(r, mit_cache, batch_erlaubt)
+    if r["quelle"] != "feed":
+        extraktion.ergaenze_links(r["listings"], r["html"], r["site"], r["page_url"])
+    return r
+
+
+def _inserate_lesen(r, mit_cache, batch_erlaubt):
     """Eine Seite auswerten: strukturiert -> Feed -> Cache -> Vorfilter -> KI."""
     gefunden, art = extraktion.strukturierte_inserate(r["html"], r["page_url"], r["xhr"])
     if gefunden:
@@ -650,6 +684,17 @@ def pruefe_inserate(site, listings):
             known.add(key)
             bekannt_liste.append(key)
 
+        alte = fruehere_schluessel(listing, site)
+        if alte:
+            url = urljoin(site, listing["url"])
+            for alt in alte:
+                S["umzug"][alt] = (key, url, listing.get("title"), listing.get("size_qm"))
+            gemeldet = [S["gemeldet"][k] for k in [key, *alte] if k in S["gemeldet"]]
+            if gemeldet:
+                # auch den Uebersichtsschluessel merken, falls der Link einmal fehlt
+                S["gemeldet"].setdefault(key, gemeldet[0])
+                S["gemeldet"].setdefault(alte[0], gemeldet[0])
+
         # Kriterien auf JEDES Inserat (nicht nur neue) - sonst greift eine
         # Lockerung der Kriterien nie fuer laengst bekannte Wohnungen.
         passt, gruende = kriterien.matches_criteria(listing)
@@ -674,6 +719,9 @@ def pruefe_inserate(site, listings):
         melde_sofort(neu_hier)
         for m in neu_hier:
             S["gemeldet"][m["key"]] = m["found_at"]
+        for alt, (neu, *_) in S["umzug"].items():
+            if neu in S["gemeldet"] and "::u:" in alt:
+                S["gemeldet"].setdefault(alt, S["gemeldet"][neu])
         S["treffer"].extend(neu_hier)
         update_app_data(neu_hier)
         _speichere_gemeldet()
@@ -811,7 +859,7 @@ def _run():
     S.update(
         seen=load_json(SEEN_FILE, {}), status=status, cache=load_json(SITE_CACHE_FILE, {}),
         gemeldet=_lade_gemeldet(), seen_keys=set(), listings_seen=0, rejected={},
-        near=[], treffer=[], zaehler=Counter(),
+        near=[], treffer=[], umzug={}, zaehler=Counter(),
     )
     errors = {}
     kriterien.load_geocode_cache()
@@ -886,6 +934,7 @@ def _run():
             if budget_exceeded():
                 break
             r.update(listings=ergebnisse.get(str(n)) or [], quelle="ki")
+            extraktion.ergaenze_links(r["listings"], r["html"], r["site"], r["page_url"])
             print(f"Batch-Ergebnis: {r['site']}")
             try:
                 abschliessen(r)

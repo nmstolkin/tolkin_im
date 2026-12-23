@@ -30,7 +30,7 @@ GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 AI_PROVIDER = os.environ.get("AI_PROVIDER", "anthropic").strip().lower()
 
 MODEL = "claude-haiku-4-5-20251001"
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash-lite")
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 GEMINI_MIN_ABSTAND_S = 4.5   # Free-Tier-RPM-Limit
 GEMINI_TIMEOUT = 90
 GEMINI_MAX_TIMEOUT_RETRIES = 2

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:20:56.220852+00:00",
+  "generated_at": "2026-12-23T10:29:41.992580+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -1514,7 +1514,7 @@
       "still_listed": true
     },
     {
-      "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::6|217||10435",
+      "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/301794",
       "title": "Kastanienallee 32 - Komplette 4. Etage - 217 qm - Wohnzimmer 50 qm - von privat - Preissenkung!",
       "rooms": 6,
       "size_qm": 217,
@@ -1523,13 +1523,16 @@
       "district": "Prenzlauer Berg",
       "plz": "10435",
       "street": "Kastanienallee 32",
-      "url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
+      "url": "https://www.ohne-makler.net/immobilie/301794",
       "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
       "source_name": "ohne-makler.net",
       "found_at": "2026-12-22T15:10:29.681857+00:00",
       "miss_reason": "miete_unklar",
       "still_listed": false,
-      "gone_since": "2026-12-22T16:56:24.867469+00:00"
+      "gone_since": "2026-12-22T16:56:24.867469+00:00",
+      "alias_keys": [
+        "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::6|217||10435"
+      ]
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/f9s6fp",

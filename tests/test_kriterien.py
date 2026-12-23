@@ -239,3 +239,23 @@ def test_migration_meldet_nichts_erneut_und_entfernt_fremde_orte():
 def test_potsdamer_plz_ist_nicht_berlin():
     import kriterien
     assert kriterien.pruefe_lage({"plz": "14467", "district": "Potsdam"}) == "lage"
+
+
+def test_kaufangebot_faellt_raus():
+    kauf = {"title": "4 Zimmer mit Balkon", "rooms": 4, "size_qm": 90,
+            "url": "https://x.de/immobilien/wohnung-eigentumswohnung-in-berlin-kaufen-fam-1/"}
+    assert k.matches_criteria(kauf) == (False, ["kaufangebot"])
+    assert not k.looks_for_sale({"title": "Eigentumswohnung zur Miete", "url": "https://x.de/expose/1"})
+    assert not k.looks_for_sale({"url": "https://x.de/kaufen-mieten/expose/1"})
+    assert not k.looks_for_sale({"url": "https://x.de/nah-am-einkaufen/1"})
+
+
+def test_gleicher_link_wird_zusammengefasst():
+    import scrape
+    a = {"key": "a", "url": "https://x.de/e/1", "site_url": "https://x.de/mitte", "rooms": 4,
+         "size_qm": 88, "rent": None, "found_at": "2026-01-01"}
+    b = dict(a, key="b", site_url="https://x.de/pberg", rent=2000, found_at="2026-02-01")
+    c = dict(a, key="c", size_qm=120)
+    ergebnis = scrape.fasse_gleiche_links_zusammen([b, a, c])
+    assert [m["key"] for m in ergebnis] == ["a", "c"]
+    assert ergebnis[0]["alias_keys"] == ["b"] and ergebnis[0]["rent"] == 2000

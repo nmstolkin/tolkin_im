@@ -176,7 +176,7 @@ def migriere_app_daten(app, gemeldet):
     for liste in ("matches", "near_misses"):
         bleibt = []
         for m in app.get(liste, []):
-            if kriterien.ausserhalb_berlins(m):
+            if kriterien.ausserhalb_berlins(m) or kriterien.looks_for_sale(m):
                 continue
             site, alt = m.get("site_url"), m.get("key")
             if site and alt == f"{site}::{_normalize_key_part(m.get('url'))}":
@@ -186,6 +186,8 @@ def migriere_app_daten(app, gemeldet):
                     m.setdefault("alias_keys", []).append(alt)
                     if alt in gemeldet:
                         gemeldet[neu] = gemeldet[alt]
+            if liste == "matches" and link_signatur(m):
+                gemeldet.setdefault(f"link::{link_signatur(m)}", m.get("found_at"))
             bleibt.append(m)
         if liste in app:
             app[liste] = bleibt
@@ -238,6 +240,44 @@ def _alle_keys(m):
     return [m.get("key")] + list(m.get("alias_keys") or [])
 
 
+def link_signatur(m):
+    """Gleicher direkter Link, gleiche Zimmer und Flaeche = dieselbe Wohnung,
+    auch wenn sie auf zwei Uebersichtsseiten steht. None ohne eigenen Link."""
+    url = str(m.get("url") or "").split("#")[0].rstrip("/")
+    seite = str(m.get("site_url") or "").split("#")[0].rstrip("/")
+    zimmer, groesse = m.get("rooms"), m.get("size_qm")
+    if not url or url == seite or not isinstance(groesse, (int, float)):
+        return None
+    return f"{url}|{zimmer}|{round(groesse)}"
+
+
+def fasse_gleiche_links_zusammen(eintraege):
+    """Behaelt je Wohnung den aeltesten Eintrag (stabiler Schluessel), ergaenzt
+    fehlende Angaben und merkt die uebrigen Schluessel als alias_keys."""
+    je_sig, weg = {}, set()
+    for m in sorted(eintraege, key=lambda x: x.get("found_at") or ""):
+        sig = link_signatur(m)
+        if not sig:
+            continue
+        p = je_sig.setdefault(sig, m)
+        if p is m:
+            continue
+        for k in _alle_keys(m):
+            if k and k != p.get("key") and k not in p.setdefault("alias_keys", []):
+                p["alias_keys"].append(k)
+        for feld, wert in m.items():
+            if wert is not None and p.get(feld) is None and feld not in ("gone_since", "miss_reason"):
+                p[feld] = wert
+        if m.get("still_listed") is True:
+            p["still_listed"] = True
+            p.pop("gone_since", None)
+        name = m.get("source_name")
+        if name and name != p.get("source_name") and name not in p.setdefault("also_on", []):
+            p["also_on"].append(name)
+        weg.add(id(m))
+    return [m for m in eintraege if id(m) not in weg]
+
+
 # ---------------------------------------------------------------------------
 # App-Daten (data.json)
 # ---------------------------------------------------------------------------
@@ -284,6 +324,7 @@ def update_app_data(new_matches, seen_keys_this_run=None, near_misses=None):
 
     if seen_keys_this_run:
         _markiere_gelistet(matches, seen_keys_this_run)
+    matches = fasse_gleiche_links_zusammen(matches)
 
     # Dubletten: Schluessel des Duplikats als alias_keys am Haupteintrag
     # merken. Frueher fiel das Duplikat ganz heraus - sein Schluessel galt
@@ -311,6 +352,9 @@ def update_app_data(new_matches, seen_keys_this_run=None, near_misses=None):
     near = existing.get("near_misses", [])
     if near_misses is not None or seen_keys_this_run:
         near = merge_near_misses(near, near_misses or [], seen_keys_this_run)
+    # Was schon Treffer ist, braucht nicht zusaetzlich unter "knapp" zu stehen
+    treffer_sigs = {link_signatur(m) for m in deduped} - {None}
+    near = [m for m in near if link_signatur(m) not in treffer_sigs]
 
     save_json(APP_DATA_FILE, {
         "generated_at": now_iso(),
@@ -328,7 +372,7 @@ def update_app_data(new_matches, seen_keys_this_run=None, near_misses=None):
 
 
 def merge_near_misses(existing, new_items, seen_keys_this_run=None):
-    keys = {m.get("key") for m in existing}
+    keys = {k for m in existing for k in _alle_keys(m)}
     for m in new_items:
         if m.get("key") not in keys:
             existing.append(m)
@@ -337,6 +381,7 @@ def merge_near_misses(existing, new_items, seen_keys_this_run=None):
         _markiere_gelistet(existing, seen_keys_this_run)
         existing = [m for m in existing if m.get("still_listed") is not False
                     or hours_since(m.get("gone_since")) <= MAX_NEAR_MISS_GONE_DAYS * 24]
+    existing = fasse_gleiche_links_zusammen(existing)
     existing.sort(key=lambda m: m.get("found_at", ""), reverse=True)
     return existing[:MAX_NEAR_MISSES]
 
@@ -708,8 +753,15 @@ def pruefe_inserate(site, listings):
                 S["near"].append(rec)
             continue
         if key not in S["gemeldet"]:
+            rec = build_match_record(key, listing, site)
+            sig = link_signatur(rec)
+            if sig and f"link::{sig}" in S["gemeldet"]:
+                S["gemeldet"][key] = S["gemeldet"][f"link::{sig}"]
+                # Trotzdem speichern, damit der Eintrag die Quelle vermerkt
+                update_app_data([rec])
+                continue
             print(f"     TREFFER: {listing.get('title')}")
-            neu_hier.append(build_match_record(key, listing, site))
+            neu_hier.append(rec)
 
     S["seen"][site] = bekannt_liste[-MAX_SEEN_PER_SITE:]
 
@@ -719,6 +771,8 @@ def pruefe_inserate(site, listings):
         melde_sofort(neu_hier)
         for m in neu_hier:
             S["gemeldet"][m["key"]] = m["found_at"]
+            if link_signatur(m):
+                S["gemeldet"][f"link::{link_signatur(m)}"] = m["found_at"]
         for alt, (neu, *_) in S["umzug"].items():
             if neu in S["gemeldet"] and "::u:" in alt:
                 S["gemeldet"].setdefault(alt, S["gemeldet"][neu])

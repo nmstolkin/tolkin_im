@@ -451,6 +451,20 @@ def looks_like_reference(listing):
     return any(kw in _hay(listing) for kw in REFERENCE_KEYWORDS)
 
 
+_URL_KAUF = re.compile(r"(?<![a-zäöü])(kaufen|zum-kauf|kaufobjekt)(?![a-zäöü])", re.IGNORECASE)
+_TITEL_KAUF = re.compile(r"\b(zu verkaufen|zum kauf|kaufpreis)\b", re.IGNORECASE)
+
+
+def looks_for_sale(listing):
+    """Kaufangebot statt Mietangebot. "Eigentumswohnung" allein genuegt nicht -
+    die werden auch vermietet."""
+    url = str(listing.get("url") or "")
+    if _URL_KAUF.search(url) and "miet" not in url.lower():
+        return True
+    titel = str(listing.get("title") or "")
+    return bool(_TITEL_KAUF.search(titel)) and "miet" not in titel.lower()
+
+
 def looks_commercial(listing):
     hay = _hay(listing)
     if not _COMMERCIAL.search(hay):
@@ -623,6 +637,8 @@ def matches_criteria(listing):
     """(passt, gruende). Alle verletzten Kriterien werden gesammelt."""
     if looks_like_reference(listing):
         return False, ["referenzobjekt"]
+    if looks_for_sale(listing):
+        return False, ["kaufangebot"]
     if looks_commercial(listing):
         return False, ["gewerbe"]
     if not has_enough_data(listing):

@@ -1,11 +1,5 @@
 {
   "https://www.kip.net/berlin/mieten/wohnungen/1": [
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|25|765|12459",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|60|1400|12109",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::4|110|1960|12683",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|52|1250|10119",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|25|700|12681",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|34|600|12105",
     "https://www.kip.net/berlin/mieten/wohnungen/1::3|69||13595",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|51|745|12526",
     "https://www.kip.net/berlin/mieten/wohnungen/1::3|69|1350|12557",
@@ -399,20 +393,15 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7596055",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7606283",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7605773",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7434021"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7434021",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7438755",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7551243",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7592855",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7437283",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7540273",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7605781"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|52|515|13581",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|61|1594|10439",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|110|1960|12683",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|104|2124|10247",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|12|690|13593",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::5|172|3230|13156",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|56|1310|10179",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|86|1590|12555",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|48|510|12557",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|70|555|13349",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|65||10437",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|88|1100|10249",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|125|1899|12683",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|92|1650|13407",
@@ -801,7 +790,18 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w6530649",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7595869",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7436189",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7570113"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7570113",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7601859",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7592855",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7602249",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7606291",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7437695",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7591165",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7540273",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7569957",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7585519",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7434871",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7541465"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -2826,7 +2826,9 @@
     "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::3|104|1500|dahlem",
     "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::8|152.4||",
     "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::https://www.plaza-immobilien.de/index.php4?cmd=searchdetails&objq[cursor]=0&ortnamegenau=berlin&kaufartids=2&objq[order_down]=preis&vkall=1&rqs=578b26l21pzxrlbi1czxjsaw4uahrtba%3d%3d",
-    "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::https://www.plaza-immobilien.de/index.php4?cmd=searchdetails&objq[cursor]=3&ortnamegenau=berlin&kaufartids=2&objq[order_down]=preis&vkall=1&rqs=578b26l21pzxrlbi1czxjsaw4uahrtba%3d%3d"
+    "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::https://www.plaza-immobilien.de/index.php4?cmd=searchdetails&objq[cursor]=3&ortnamegenau=berlin&kaufartids=2&objq[order_down]=preis&vkall=1&rqs=578b26l21pzxrlbi1czxjsaw4uahrtba%3d%3d",
+    "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::https://www.plaza-immobilien.de/index.php4?cmd=searchdetails&objq[cursor]=6&ortnamegenau=berlin&kaufartids=2&objq[order_down]=preis&vkall=1&skop=1&rqs=578b26l21pzxrlbi1czxjsaw4uahrtba%3d%3d",
+    "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::https://www.plaza-immobilien.de/index.php4?cmd=searchdetails&objq[cursor]=7&ortnamegenau=berlin&kaufartids=2&objq[order_down]=preis&vkall=1&skop=1&rqs=578b26l21pzxrlbi1czxjsaw4uahrtba%3d%3d"
   ],
   "https://www.mj-immobilien.de/mietangebote-in-berlin.html": [],
   "https://www.gottschau-immobilien.de/miete.xhtml": [],

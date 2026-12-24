@@ -1293,23 +1293,6 @@
   ],
   "near_misses": [
     {
-      "key": "https://www.schacher-immobilien.de/angebote/wohnungen/?pageIdc99d0251=2#list_c99d0251::https://www.schacher-immobilien.de/objekte/bezugsfreies-einfamilienhaus-im-bungalowstil-in-begehrter-spitzenlage-von-falkensee-finkenkrug_4653.php",
-      "title": "Bezugsfreies Einfamilienhaus im Bungalowstil in begehrter Spitzenlage von Falkensee-Finkenkrug",
-      "rooms": 5,
-      "size_qm": 117,
-      "rent": 1995,
-      "price_per_sqm": 17.1,
-      "district": "Finkenkrug",
-      "plz": null,
-      "street": null,
-      "url": "https://www.schacher-immobilien.de/objekte/bezugsfreies-einfamilienhaus-im-bungalowstil-in-begehrter-spitzenlage-von-falkensee-finkenkrug_4653.php",
-      "site_url": "https://www.schacher-immobilien.de/angebote/wohnungen/?pageIdc99d0251=2#list_c99d0251",
-      "source_name": "schacher-immobilien.de",
-      "found_at": "2026-12-24T07:59:36.842452+00:00",
-      "miss_reason": "lage_unklar",
-      "still_listed": true
-    },
-    {
       "key": "https://www.ruedrich-immobilien.de/immobilie-mieten-berlin/::https://www.ruedrich-immobilien.de/immobilien/erstbezug-nach-sanierung-gewerbeflaeche-4-zimmer-im-denkmalgeschuetzten-altbau-in-berlin-blankenfelde",
       "title": "4 Zimmer im denkmalgeschützten Altbau in Berlin-Blankenfelde",
       "rooms": 4,

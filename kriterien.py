@@ -544,11 +544,21 @@ gropiusstadt plänterwald baumschulenweg johannisthal niederschöneweide altglie
 bohnsdorf oberschöneweide friedrichshagen rahnsdorf grünau müggelheim schmöckwitz biesdorf kaulsdorf
 mahlsdorf friedrichsfelde karlshorst hohenschönhausen alt-hohenschönhausen neu-hohenschönhausen
 fennpfuhl rummelsburg tegel konradshöhe heiligensee frohnau hermsdorf waidmannslust lübars wittenau
-märkisches borsigwalde alt-treptow alt-moabit city prenzlberg""".split()
+märkisches borsigwalde alt-treptow alt-moabit city prenzlberg blankenfelde""".split()
 _BERLIN_ANFANG = re.compile(
     r"^\W*(?:ortsteil |bezirk )?(?:" + "|".join(map(re.escape, _BERLINER_ORTE)) + r")\b")
 _ANDERE_STAEDTE = {"dresden", "minden", "kassel", "potsdam", "leipzig", "hamburg", "hannover",
                    "düsseldorf", "frankfurt", "erfurt", "görlitz", "köln", "münchen"}
+
+# Orte im Umland. Bewusst ohne Namen, die es auch in Berlin gibt
+# (Blankenfelde, Buch, Rosenthal ...).
+_UMLAND = re.compile(
+    r"\b(?:falkensee|finkenkrug|dallgow|d\u00f6beritz|schönwalde|hennigsdorf|velten|oranienburg|"
+    r"hohen neuendorf|birkenwerder|glienicke/nordbahn|mühlenbeck|wandlitz|bernau|panketal|zepernick|"
+    r"ahrensfelde|werneuchen|hoppegarten|neuenhagen|fredersdorf|strausberg|petershagen|"
+    r"schöneiche|woltersdorf|erkner|königs wusterhausen|wildau|zeuthen|eichwalde|schulzendorf|"
+    r"schönefeld|mahlow|rangsdorf|zossen|ludwigsfelde|großbeeren|teltow|stahnsdorf|kleinmachnow|"
+    r"michendorf|werder|nauen|brieselang)\b")
 
 
 def ausserhalb_berlins(listing):
@@ -567,7 +577,7 @@ def ausserhalb_berlins(listing):
     ort = str(listing.get("district") or "").strip().lower()
     if not ort:
         return None
-    if ort in _ANDERE_STAEDTE:
+    if ort in _ANDERE_STAEDTE or _UMLAND.search(ort):
         return "lage"
     kieze = [h for hints in CRITERIA.get("kiez_hints", {}).values() for h in hints]
     if _BERLIN_ANFANG.search(ort) or any(h in ort for h in kieze):

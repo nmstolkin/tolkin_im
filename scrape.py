@@ -61,6 +61,7 @@ PLAYWRIGHT_RETRY_EVERY = 10
 HOPELESS_THRESHOLD = 5
 HOPELESS_RECHECK_HOURS = 24 * 21
 MAX_EXTRA_PAGES = 2
+MAX_LINK_SEITEN = 25
 SLEEP_BETWEEN_PAGES = 1.0
 # Wie lange ein Ergebnis bei unveraendertem Seitentext wiederverwendet wird.
 # Leere Ergebnisse kuerzer, weil JS-Seiten ihre Huelle nicht aendern, auch
@@ -642,6 +643,39 @@ def kaskade(r):
     return leer_ref, pw_ergebnis
 
 
+def links_nachtragen(r):
+    """Manche Seiten liefern alle Inserate auf einmal (eingebettetes JSON),
+    zeigen die Kacheln mit den Links aber seitenweise. Dann die Folgeseiten
+    nur nach Links absuchen - ohne KI. Gibt True zurueck, wenn das so ist."""
+    if r.get("aus_cache") or r["quelle"] in ("ki", "feed") or r["gerendert"]:
+        return False
+    listings = [l for l in r["listings"] or [] if isinstance(l, dict)]
+    uebersicht = {_seite(r["site"], r["site"]), _seite(r["site"], r["page_url"])}
+
+    def offen():
+        return [l for l in listings
+                if not l.get("url") or _seite(r["site"], l["url"]) in uebersicht]
+
+    if len(listings) < 30 or len(offen()) * 3 < len(listings) * 2:
+        return False
+    html, url, gesehen = r["html"], r["page_url"], {r["site"], r["page_url"]}
+    for _ in range(MAX_LINK_SEITEN):
+        next_url = abruf.find_next_page_url(html, url, mit_pfeil=True)
+        if not next_url or next_url in gesehen or not offen() or budget_exceeded():
+            break
+        gesehen.add(next_url)
+        time.sleep(SLEEP_BETWEEN_PAGES)
+        html, _ = abruf.fetch(next_url)
+        if not html:
+            break
+        url = next_url
+        extraktion.ergaenze_links(listings, html, r["site"], url)
+    if len(gesehen) == len({r["site"], r["page_url"]}):
+        return False
+    print(f"  -> Links nachgetragen: {len(listings) - len(offen())} von {len(listings)} mit Direktlink")
+    return True
+
+
 def folgeseiten(r):
     """'Weiter'-Links verfolgen (nur bei normal abgerufenen HTML-Seiten)."""
     if not r["listings"] or r.get("aus_cache") or r["quelle"] == "feed" or r["gerendert"]:
@@ -677,7 +711,8 @@ def abschliessen(r):
     if not r["listings"] and not r.get("aus_cache") and r["quelle"] != "fehler" \
             and extraktion.ki_fehlschlaege == ki_vorher:
         r, pw_neu = kaskade(r)
-    r = folgeseiten(r)
+    if not links_nachtragen(r):
+        r = folgeseiten(r)
 
     # Fehlt die Miete, im Seitentext nachschlagen (KI/XHR liefern sie oft nicht mit)
     roh = extraktion.ergaenze_miete(r["listings"] or [], r.get("text"))

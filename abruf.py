@@ -293,7 +293,7 @@ LISTING_LINK_KEYWORDS = [
 ]
 
 
-def find_next_page_url(html, current_url):
+def find_next_page_url(html, current_url, mit_pfeil=False):
     soup = BeautifulSoup(html, "html.parser")
     base_host = urlparse(current_url).netloc
     rel_next = soup.find("a", rel=lambda v: v and "next" in v)
@@ -305,6 +305,8 @@ def find_next_page_url(html, current_url):
         text = a.get_text(strip=True).lower()
         classes = " ".join(a.get("class", [])).lower()
         aria = (a.get("aria-label") or "").lower()
+        if mit_pfeil:
+            text = text.rstrip(" →")   # "Weiter →"
         if text in NEXT_PAGE_TEXTS or "next" in classes or "next" in aria:
             c = urljoin(current_url, a["href"])
             if urlparse(c).netloc == base_host and c != current_url:

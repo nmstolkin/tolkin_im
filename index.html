@@ -166,7 +166,8 @@ main{padding:10px 16px}
   <button class="nav-item active" data-tab="feed"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/></svg><span class="nav-label">Inserate</span><span class="nav-badge" id="feedTabCount" style="display:none;"></span></button>
   <button class="nav-item" data-tab="favorites"><svg viewBox="0 0 24 24"><path d="m12 3.8 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 10l5.9-.9z"/></svg><span class="nav-label">Gemerkt</span></button>
   <button class="nav-item" data-tab="map"><svg viewBox="0 0 24 24"><path d="M9 4 3 6.5v13.5L9 17.5l6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg><span class="nav-label">Karte</span></button>
-  <button class="nav-item" data-tab="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 14.5a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.9 2.9l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5v.2a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.9-2.9l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H2.6a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.9-2.9l.1.1a1.7 1.7 0 0 0 1.9.3h.1A1.7 1.7 0 0 0 9.8 2.7V2.6a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.9 2.9l-.1.1a1.7 1.7 0 0 0-.3 1.9v.1a1.7 1.7 0 0 0 1.5 1h.2a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span class="nav-label">Mehr</span></button>
+  <button class="nav-item" data-tab="status"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg><span class="nav-label">Quellen</span></button>
+  <button class="nav-item" data-tab="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 14.5a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.9 2.9l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5v.2a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.9-2.9l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H2.6a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.9-2.9l.1.1a1.7 1.7 0 0 0 1.9.3h.1A1.7 1.7 0 0 0 9.8 2.7V2.6a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.9 2.9l-.1.1a1.7 1.7 0 0 0-.3 1.9v.1a1.7 1.7 0 0 0 1.5 1h.2a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span class="nav-label">Einstellungen</span></button>
 </nav>
 
 <main>
@@ -245,11 +246,6 @@ main{padding:10px 16px}
       <div class="count-row"><span></span><button class="refresh" id="resetHiddenBtn">Alle zurückholen</button></div>
       <div id="hiddenList"></div>
     </div>
-  </div>
-
-  <div class="segmented" data-group="more" id="moreSwitch" style="display:none;">
-    <button class="selected" data-view="settings">Einstellungen</button>
-    <button data-view="status">Quellen</button>
   </div>
 
   <div id="panel-status" style="display:none;">
@@ -887,16 +883,14 @@ document.getElementById('resetHiddenBtn').addEventListener('click', () => {
   renderMap();
 });
 
-const view = {feed:'match', saved:'fav', more:'settings'};
+const view = {feed:'match', saved:'fav'};
 function show(id, on){ document.getElementById(id).style.display = on ? 'block' : 'none'; }
 function updateView(){
   show('panel-feed', currentTab === 'feed');
   show('panel-favorites', currentTab === 'favorites');
   show('panel-map', currentTab === 'map');
-  const more = currentTab === 'settings';
-  document.getElementById('moreSwitch').style.display = more ? 'flex' : 'none';
-  show('panel-settings', more && view.more === 'settings');
-  show('panel-status', more && view.more === 'status');
+  show('panel-settings', currentTab === 'settings');
+  show('panel-status', currentTab === 'status');
   show('feedHint', currentTab === 'feed');
   show('feedList', view.feed === 'match');
   show('nearList', view.feed === 'near');
@@ -920,6 +914,7 @@ document.querySelectorAll('.nav-item').forEach(btn => {
     window.scrollTo(0, 0);
     if(currentTab === 'map') setTimeout(() => { initMap(); renderMap(); }, 0);
     if(currentTab === 'settings') loadSettingsPanel();
+    if(currentTab === 'status') renderRunLog();
   });
 });
 
@@ -1300,7 +1295,7 @@ document.getElementById('runNowBtn').addEventListener('click', async () => {
   msgEl.style.display = 'block';
 
   if(!repo || !token){
-    msgEl.textContent = 'Bitte zuerst unter „Mehr“ Repository & Token hinterlegen.';
+    msgEl.textContent = 'Bitte zuerst unter „Einstellungen“ Repository & Token hinterlegen.';
     return;
   }
 
@@ -1446,7 +1441,7 @@ document.getElementById('saveDrawAreaBtn').addEventListener('click', async () =>
     return;
   }
   if(!repo || !token){
-    msgEl.textContent = 'Bitte zuerst unter „Mehr“ Repository & Token hinterlegen.';
+    msgEl.textContent = 'Bitte zuerst unter „Einstellungen“ Repository & Token hinterlegen.';
     return;
   }
 
@@ -1470,7 +1465,7 @@ document.getElementById('removeAreaBtn').addEventListener('click', async () => {
   const { repo, token } = getRepoAndToken();
   const msgEl = document.getElementById('drawAreaMsg');
   if(!repo || !token){
-    msgEl.textContent = 'Bitte zuerst unter „Mehr“ Repository & Token hinterlegen.';
+    msgEl.textContent = 'Bitte zuerst unter „Einstellungen“ Repository & Token hinterlegen.';
     return;
   }
   if(!confirm('Gezeichnetes Gebiet entfernen? Die Gebiete aus den Einstellungen bleiben aktiv.')) return;

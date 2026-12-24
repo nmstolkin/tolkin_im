@@ -1,11 +1,5 @@
 {
   "https://www.kip.net/berlin/mieten/wohnungen/1": [
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|87|1740|12459",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::5|160|3520|13627",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|29|590|13127",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|61|1500|13187",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|41|1200|10115",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|40|690|10318",
     "https://www.kip.net/berlin/mieten/wohnungen/1::4|66|500|12163",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|57|730|10553",
     "https://www.kip.net/berlin/mieten/wohnungen/1::3|75|1800|10115",
@@ -399,23 +393,15 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7541465",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7598665",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7591937",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7597931"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7597931",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7430317",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7598511",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7438439",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7546851",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7591165",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7590487"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|45|1300|10623",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|60|1180|12357",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|51|745|12526",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|80|2100|14197",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|44||10439",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|89|1690|12683",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|59||12163",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|116|1920|12489",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|163|4100|10961",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|29|1150|10715",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|58|1299|13127",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|58|1050|12689",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|58||13469",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|56|1650|10407",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|87|1695|12459",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|35|1225|12163",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|50|1300|10707",
@@ -801,7 +787,21 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7591993",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7563757",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7539691",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7563761"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7563761",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7605837",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7600343",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7557975",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7430415",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7605519",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7597503",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7544639",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7602311",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7596989",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7598621",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7602563",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7597933",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7600923",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7606681"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -2457,7 +2457,8 @@
     "https://www.agas-immobilien.de/immobilien/::https://www.agas-immobilien.de/immobilien/immobilien-makler-berlin-agas.xhtml?f[20999-27]=0&s[20999-39]=1&s[20999-37]=1&s[20999-49]=1&id[obj0]=10387",
     "https://www.agas-immobilien.de/immobilien/::https://www.agas-immobilien.de/immobilien/immobilien-makler-berlin-agas.xhtml?f[20999-27]=0&s[20999-39]=1&s[20999-37]=1&s[20999-49]=1&id[obj0]=10371",
     "https://www.agas-immobilien.de/immobilien/::https://www.agas-immobilien.de/immobilien/immobilien-makler-berlin-agas.xhtml?f[20999-27]=0&s[20999-39]=1&s[20999-37]=1&s[20999-49]=1&id[obj0]=10289",
-    "https://www.agas-immobilien.de/immobilien/::https://www.agas-immobilien.de/immobilien/immobilien-makler-berlin-agas.xhtml?f[20999-27]=0&s[20999-39]=1&s[20999-37]=1&s[20999-49]=1&id[obj0]=10163"
+    "https://www.agas-immobilien.de/immobilien/::https://www.agas-immobilien.de/immobilien/immobilien-makler-berlin-agas.xhtml?f[20999-27]=0&s[20999-39]=1&s[20999-37]=1&s[20999-49]=1&id[obj0]=10163",
+    "https://www.agas-immobilien.de/immobilien/::https://www.agas-immobilien.de/immobilien/immobilien-makler-berlin-agas.xhtml?f[20999-27]=0&s[20999-39]=1&s[20999-37]=1&s[20999-49]=1&id[obj0]=9603"
   ],
   "https://immodo-berlin.de/immobilien/": [],
   "https://www.beckerundkries.de/mietende/angebote-wohnen/": [
@@ -4871,7 +4872,20 @@
     "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1387",
     "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1385",
     "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1369",
-    "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1365"
+    "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1365",
+    "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1363",
+    "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1361",
+    "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1359",
+    "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1355",
+    "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1353",
+    "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1341",
+    "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1338",
+    "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1337",
+    "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1335",
+    "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1331",
+    "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1327",
+    "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1323",
+    "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1321"
   ],
   "https://fineandmine.de/immobilien/": [
     "https://fineandmine.de/immobilien/::2|65.7||10437",
@@ -5903,5 +5917,34 @@
     "http://www.mika-immobilien.de/vermietung-wohnung/::http://www.mika-immobilien.de/expose/21687390/173139784/1/1",
     "http://www.mika-immobilien.de/vermietung-wohnung/::http://www.mika-immobilien.de/expose/21687390/78743549/1/1"
   ],
-  "https://heimstaden.com/de/immobiliensuche/wohnung-berlin/": []
+  "https://heimstaden.com/de/immobiliensuche/wohnung-berlin/": [],
+  "https://www.mueller-merkle.de/angebote/": [
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/your-space-to-shine-exklusive-1-zimmer-wohnung-mit-balkon-im-crown-ii",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/central-living-in-berlin-europacity-exklusives-2-zimmer-apartment-mit-balkon-und-einbaukueche",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/modernes-wohnen-mit-grosszuegigem-sued-balkon-2-zimmer-wohnung-im-kuhlio",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/morgens-kanal-abends-kiez-ihr-zuhause-dazwischen",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/berlin-cool-green-calm-perfectly-connected",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/live-work-play-repeat-community-living-in-neukoelln",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/morgens-yoga-abends-movie-night-ihr-neues-3-zimmer-zuhause",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/your-home-your-gym-your-rooftop-3-zimmer-wohnung-im-momento-berlin",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/urban-jungle-3-zimmer-wohnung-am-kanal-mit-community-flair",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/komfortable-2-zimmer-erdgeschosswohnung-mit-terrasse",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/familienfreundliche-4-zimmer-neubauwohnung-mit-grosszuegigem-wohnbereich-und-balkon",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/familienfreundlich-wohnen-grosszuegige-4-zimmer-wohnung-mit-balkon-und-2-baedern",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/den-sonnenaufgang-auf-der-eigenen-dachterrasse-geniessen-moderne-3-zimmer-wohnung-im-erstbezug",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/exklusive-dachterrassenwohnung-mit-suedost-ausrichtung-im-erstbezug",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/viel-platz-viel-licht-viel-zuhause-4-zimmer-wohnung-mit-suedwest-balkon",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/first-occupancy-modern-2-room-apartment-with-balcony-at-casa-verde",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/modernes-1-zimmer-apartment-mit-balkon-und-einbaukueche-in-ruhiger-wohnlage",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/welcome-home-1-5-room-apartment-with-balcony-and-fitted-kitchen",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/perfekt-aufgeteilt-3-zimmer-wohnung-mit-balkon-zwei-baedern-und-hauswirtschaftsraum",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/erstbezug-2-zimmer-wohnung-mit-terrasse-und-eigenem-mietergarten",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/moderne-4-zimmer-wohnung-mit-zwei-baedern-und-aussenbereich",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/moderne-2-zimmer-wohnung-mit-weitblick",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/urban-wohnen-attraktive-3-zimmer-wohnung-im-zentrum",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/stilvolle-2-zimmer-wohnung-mit-besonders-grossem-balkon",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/grosszuegige-4-zimmer-mit-herrlichem-blick-ueber-erfurt",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/inkl-umzugsbonus-moderne-3-zimmer-wohnung-mit-dachterrasse",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/drei-zimmer-ein-echtes-hausgefuehl-townhouse-in-koenigs-wusterhausen"
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:00:50.530053+00:00",
+  "generated_at": "2026-12-24T15:23:30.078668+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 90,
@@ -14,6 +14,24 @@
     ]
   },
   "matches": [
+    {
+      "key": "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::3|100||berlin",
+      "title": "Etagenwohnung",
+      "rooms": 3,
+      "size_qm": 100,
+      "rent": null,
+      "price_per_sqm": 17.0,
+      "district": "Berlin",
+      "plz": null,
+      "street": "Mommsen",
+      "url": "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html",
+      "site_url": "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html",
+      "source_name": "plaza-immobilien.de",
+      "found_at": "2026-12-24T15:15:54.619400+00:00",
+      "rent_warm": 2000,
+      "rent_kalt_geschaetzt": 1700,
+      "still_listed": true
+    },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::https://www.immobilie1.de/10117-berlin-mitte-ortsteil-wohnung-tolle-3-zimmer-wohnung-mit-ca-90m2-ebk-und-sonnigem-sudbalkon-in-berlin-mitte-33046999",
       "title": "Tolle 3 Zimmer Wohnung mit ca. 90m², EBK und sonnigem Südbalkon in Berlin-Mitte!",
@@ -33,7 +51,8 @@
       ],
       "alias_keys": [
         "https://www.flatbee.de/wohnung-mieten-berlin::3|90|2340|10117"
-      ]
+      ],
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::https://www.engelvoelkers.com/de/de/exposes/a79f4499-3de2-52e6-b92a-4918df83b081",
@@ -462,7 +481,7 @@
       "gone_since": "2026-12-23T16:53:33.208233+00:00"
     },
     {
-      "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|114|2069|10405",
+      "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7557975",
       "title": "Wunderschöne große 4 Zimmer Altbauwohnung Prenzlauer Berg",
       "rooms": 4,
       "size_qm": 114,
@@ -471,15 +490,15 @@
       "district": "Prenzlauer Berg",
       "plz": "10405",
       "street": null,
-      "url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
+      "url": "https://www.kip.net/berlin/mieten/Wohnung_W7557975",
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
       "source_name": "kip.net",
       "found_at": "2026-11-20T23:14:45.645932+00:00",
       "alias_keys": [
-        "https://www.kip.net/berlin/mieten/wohnungen/1::4|114|2069|10405"
+        "https://www.kip.net/berlin/mieten/wohnungen/1::4|114|2069|10405",
+        "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|114|2069|10405"
       ],
-      "still_listed": false,
-      "gone_since": "2026-12-22T15:27:46.822595+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.tela-immobilien.de/angebote-mietimmobilien::4|135|1831.0|",
@@ -1257,7 +1276,7 @@
       "gone_since": "2026-11-09T15:55:11.683038+00:00"
     },
     {
-      "key": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::4|147||10435",
+      "key": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1353",
       "title": "Penthouse mit besten Aussichten! Schnittstelle Prenzlauer Berg-Mitte: 2 Terrasse",
       "rooms": 4.0,
       "size_qm": 147.0,
@@ -1266,11 +1285,14 @@
       "district": "Prenzlauer Berg-Mitte",
       "plz": "10435",
       "street": null,
-      "url": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml",
+      "url": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1353",
       "site_url": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml",
       "source_name": "smartsite2.myonoffice.de",
       "found_at": "2026-10-27T15:24:59.084624+00:00",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::4|147||10435"
+      ]
     },
     {
       "key": "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::3|94.3|2260|10407",
@@ -1327,7 +1349,8 @@
       "site_url": "https://www.flatbee.de/wohnung-mieten-berlin",
       "source_name": "flatbee.de",
       "found_at": "2026-12-24T14:59:38.755760+00:00",
-      "miss_reason": "groesse"
+      "miss_reason": "groesse",
+      "still_listed": true
     },
     {
       "key": "https://www.ruedrich-immobilien.de/immobilie-mieten-berlin/::https://www.ruedrich-immobilien.de/immobilien/erstbezug-nach-sanierung-gewerbeflaeche-4-zimmer-im-denkmalgeschuetzten-altbau-in-berlin-blankenfelde",
@@ -1583,10 +1606,11 @@
       "source_name": "ohne-makler.net",
       "found_at": "2026-12-22T15:10:29.681857+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": true,
+      "still_listed": false,
       "alias_keys": [
         "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::6|217||10435"
-      ]
+      ],
+      "gone_since": "2026-12-24T15:23:30.078431+00:00"
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/f9s6fp",
@@ -1760,24 +1784,6 @@
       "gone_since": "2026-12-18T13:20:05.105568+00:00"
     },
     {
-      "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|99|1432|14059",
-      "title": "Dreieinhalb Zimmer Altbauwohnung mit Balkon in Charlottenburg",
-      "rooms": 4,
-      "size_qm": 99,
-      "rent": 1432,
-      "price_per_sqm": 14.5,
-      "district": "Charlottenburg",
-      "plz": "14059",
-      "street": null,
-      "url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
-      "site_url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
-      "source_name": "kip.net",
-      "found_at": "2026-12-16T03:22:42.925659+00:00",
-      "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-19T13:49:17.981151+00:00"
-    },
-    {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7598621",
       "title": "Dreieinhalb Zimmer Altbauwohnung mit Balkon in Charlottenburg",
       "rooms": 4,
@@ -1792,10 +1798,11 @@
       "source_name": "kip.net",
       "found_at": "2026-12-16T03:19:09.326752+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-23T09:05:18.850196+00:00",
+      "still_listed": true,
       "alias_keys": [
-        "https://www.kip.net/berlin/mieten/wohnungen/1::4|99|1432|14059"
+        "https://www.kip.net/berlin/mieten/wohnungen/1::4|99|1432|14059",
+        "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7598621",
+        "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|99|1432|14059"
       ]
     },
     {
@@ -2099,7 +2106,7 @@
       "gone_since": "2026-12-16T03:30:12.560089+00:00"
     },
     {
-      "key": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::4|147||10435",
+      "key": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1353",
       "title": "Penthouse mit besten Aussichten! Schnittstelle Prenzlauer Berg-Mitte: 2 Terrasse ...",
       "rooms": 4,
       "size_qm": 147,
@@ -2108,12 +2115,15 @@
       "district": "Prenzlauer Berg-Mitte",
       "plz": "10435",
       "street": null,
-      "url": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml",
+      "url": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1353",
       "site_url": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml",
       "source_name": "smartsite2.myonoffice.de",
       "found_at": "2026-11-22T18:29:41.377440+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::4|147||10435"
+      ]
     },
     {
       "key": "https://www.tela-immobilien.de/angebote-mietimmobilien::https://www.tela-immobilien.de/immobilienangebote_translate2/?id=fro2612370&l=de&t=rent",
@@ -2181,7 +2191,7 @@
       "still_listed": true
     },
     {
-      "key": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::3|81||10719",
+      "key": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1361",
       "title": "Erstbezug nach Modernisierung: Stuckaltbau nahe Ludwigkirch- und Fasanenplatz",
       "rooms": 3,
       "size_qm": 81,
@@ -2190,12 +2200,15 @@
       "district": null,
       "plz": "10719",
       "street": null,
-      "url": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml",
+      "url": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1361",
       "site_url": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml",
       "source_name": "smartsite2.myonoffice.de",
       "found_at": "2026-11-14T13:48:39.335036+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::3|81||10719"
+      ]
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|76|1892|10439",
@@ -2308,8 +2321,8 @@
       "samples": 4
     },
     "kip.net": {
-      "median_hours": 477.9,
-      "samples": 8
+      "median_hours": 213.6,
+      "samples": 7
     },
     "ohne-makler.net": {
       "median_hours": 152.8,

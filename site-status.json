@@ -1202,21 +1202,6 @@
     "quelle": "ki",
     "playwright_vergeblich": 43
   },
-  "https://findus-hv.de/": {
-    "source_name": "findus-hv.de",
-    "last_checked": "2026-12-24T08:07:52.473934+00:00",
-    "status": "error",
-    "error": "nach 240s abgebrochen",
-    "last_success": "2026-12-01T08:55:14.018644+00:00",
-    "last_listing_count": 0,
-    "last_listing_count_at": "2026-12-01T08:55:14.018644+00:00",
-    "pages_checked": 2,
-    "consecutive_bad_runs": 31,
-    "hopeless": true,
-    "strategie": "direkt",
-    "quelle": "vorfilter",
-    "playwright_vergeblich": 1
-  },
   "https://hws-berlin.de/wohnen/": {
     "source_name": "hws-berlin.de",
     "last_checked": "2026-12-24T08:03:41.646240+00:00",
@@ -1400,21 +1385,6 @@
     "strategie": "direkt",
     "quelle": "cache",
     "playwright_vergeblich": 7
-  },
-  "https://www.mueller-merkle.de/projekte/wasserstadt-berlin-mitte/": {
-    "source_name": "mueller-merkle.de",
-    "last_checked": "2026-12-24T08:08:44.030511+00:00",
-    "status": "error",
-    "error": "404 Client Error: Not Found for url: https://www.mueller-merkle.de/projekte/wasserstadt-berlin-mitte/",
-    "last_success": "2026-11-27T02:19:56.975767+00:00",
-    "last_listing_count": 0,
-    "last_listing_count_at": "2026-11-27T02:19:56.975767+00:00",
-    "pages_checked": 2,
-    "consecutive_bad_runs": 44,
-    "hopeless": true,
-    "playwright_vergeblich": 14,
-    "strategie": "direkt",
-    "quelle": "ki"
   },
   "https://www.allod.de/": {
     "source_name": "allod.de",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T08:09:59.813840+00:00",
+  "generated_at": "2026-12-24T15:00:50.530053+00:00",
   "criteria": {
-    "min_rooms": 4,
+    "min_rooms": 3,
     "min_size_qm": 90,
     "min_rent": 1000,
     "max_rent": 2500,
@@ -14,6 +14,27 @@
     ]
   },
   "matches": [
+    {
+      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::https://www.immobilie1.de/10117-berlin-mitte-ortsteil-wohnung-tolle-3-zimmer-wohnung-mit-ca-90m2-ebk-und-sonnigem-sudbalkon-in-berlin-mitte-33046999",
+      "title": "Tolle 3 Zimmer Wohnung mit ca. 90m², EBK und sonnigem Südbalkon in Berlin-Mitte!",
+      "rooms": 3,
+      "size_qm": 90,
+      "rent": 2340,
+      "price_per_sqm": 26.0,
+      "district": "Mitte",
+      "plz": "10117",
+      "street": null,
+      "url": "https://www.immobilie1.de/10117-berlin-mitte-ortsteil-wohnung-tolle-3-zimmer-wohnung-mit-ca-90m2-ebk-und-sonnigem-sudbalkon-in-berlin-mitte-33046999",
+      "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten",
+      "source_name": "immobilie1.de",
+      "found_at": "2026-12-24T15:00:12.267202+00:00",
+      "also_on": [
+        "flatbee.de"
+      ],
+      "alias_keys": [
+        "https://www.flatbee.de/wohnung-mieten-berlin::3|90|2340|10117"
+      ]
+    },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::https://www.engelvoelkers.com/de/de/exposes/a79f4499-3de2-52e6-b92a-4918df83b081",
       "title": "Sanierte Altbauwohnung mit Loggia im Gleimkiez",
@@ -1293,6 +1314,22 @@
   ],
   "near_misses": [
     {
+      "key": "https://www.flatbee.de/wohnung-mieten-berlin::3|89|2450|10117",
+      "title": "Wohnung Berlin",
+      "rooms": 3,
+      "size_qm": 89,
+      "rent": 2450,
+      "price_per_sqm": 27.5,
+      "district": "Mitte",
+      "plz": "10117",
+      "street": null,
+      "url": "https://www.flatbee.de/wohnung-mieten-berlin",
+      "site_url": "https://www.flatbee.de/wohnung-mieten-berlin",
+      "source_name": "flatbee.de",
+      "found_at": "2026-12-24T14:59:38.755760+00:00",
+      "miss_reason": "groesse"
+    },
+    {
       "key": "https://www.ruedrich-immobilien.de/immobilie-mieten-berlin/::https://www.ruedrich-immobilien.de/immobilien/erstbezug-nach-sanierung-gewerbeflaeche-4-zimmer-im-denkmalgeschuetzten-altbau-in-berlin-blankenfelde",
       "title": "4 Zimmer im denkmalgeschützten Altbau in Berlin-Blankenfelde",
       "rooms": 4,
@@ -1946,26 +1983,6 @@
       "miss_reason": "miete",
       "still_listed": false,
       "gone_since": "2026-12-16T03:30:12.560089+00:00"
-    },
-    {
-      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::https://www.immobilie1.de/10117-berlin-mitte-ortsteil-wohnung-tolle-3-zimmer-wohnung-mit-ca-90m2-ebk-und-sonnigem-sudbalkon-in-berlin-mitte-33046999",
-      "title": "NEU Tolle 3 Zimmer Wohnung mit ca. 90m², EBK und sonnigem Südbalkon in Berlin-Mitte!",
-      "rooms": 3,
-      "size_qm": 90,
-      "rent": 2340,
-      "price_per_sqm": 26.0,
-      "district": "Berlin",
-      "plz": "10117",
-      "street": null,
-      "url": "https://www.immobilie1.de/10117-berlin-mitte-ortsteil-wohnung-tolle-3-zimmer-wohnung-mit-ca-90m2-ebk-und-sonnigem-sudbalkon-in-berlin-mitte-33046999",
-      "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten",
-      "source_name": "immobilie1.de",
-      "found_at": "2026-11-30T20:51:37.709262+00:00",
-      "miss_reason": "miete",
-      "still_listed": true,
-      "alias_keys": [
-        "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::3|90|2340|10117"
-      ]
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::https://www.engelvoelkers.com/de/de/exposes/2fbb1eef-a45f-55cb-b9a4-65821373e0aa",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:52:37.895242+00:00",
+  "generated_at": "2026-12-24T08:09:59.813840+00:00",
   "criteria": {
     "min_rooms": 4,
     "min_size_qm": 90,
@@ -513,7 +513,7 @@
       "gone_since": "2026-11-30T10:08:56.991586+00:00"
     },
     {
-      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::4|135||10707",
+      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::https://www.immobilie1.de/10707-berlin-wohnung-kurfurstendammbalconylift3-bathroomsparking-lot-opt-32521023",
       "title": "Besonderer Altbau - Erstbezug in san. AB -Whg. m. Flügeltüren und Parkett! Nahe Olivaer Platz!",
       "rooms": 4,
       "size_qm": 135,
@@ -522,14 +522,16 @@
       "district": null,
       "plz": "10707",
       "street": "Olivaer Platz",
-      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten",
+      "url": "https://www.immobilie1.de/10707-berlin-wohnung-kurfurstendammbalconylift3-bathroomsparking-lot-opt-32521023",
       "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten",
       "source_name": "immobilie1.de",
       "found_at": "2026-11-15T21:38:41.009628+00:00",
       "rent_warm": 1831,
       "rent_kalt_geschaetzt": 1426,
-      "still_listed": false,
-      "gone_since": "2026-12-21T07:03:27.268487+00:00"
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::4|135||10707"
+      ]
     },
     {
       "key": "https://www.mueller-merkle.de/projekte/europacity-ensembles/::4|125.3|1628|",
@@ -599,8 +601,7 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-10T16:04:41.946818+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-22T15:27:46.822595+00:00",
+      "still_listed": true,
       "alias_keys": [
         "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::12|718||charlottenburg"
       ]
@@ -1292,6 +1293,42 @@
   ],
   "near_misses": [
     {
+      "key": "https://www.schacher-immobilien.de/angebote/wohnungen/?pageIdc99d0251=2#list_c99d0251::https://www.schacher-immobilien.de/objekte/bezugsfreies-einfamilienhaus-im-bungalowstil-in-begehrter-spitzenlage-von-falkensee-finkenkrug_4653.php",
+      "title": "Bezugsfreies Einfamilienhaus im Bungalowstil in begehrter Spitzenlage von Falkensee-Finkenkrug",
+      "rooms": 5,
+      "size_qm": 117,
+      "rent": 1995,
+      "price_per_sqm": 17.1,
+      "district": "Finkenkrug",
+      "plz": null,
+      "street": null,
+      "url": "https://www.schacher-immobilien.de/objekte/bezugsfreies-einfamilienhaus-im-bungalowstil-in-begehrter-spitzenlage-von-falkensee-finkenkrug_4653.php",
+      "site_url": "https://www.schacher-immobilien.de/angebote/wohnungen/?pageIdc99d0251=2#list_c99d0251",
+      "source_name": "schacher-immobilien.de",
+      "found_at": "2026-12-24T07:59:36.842452+00:00",
+      "miss_reason": "lage_unklar",
+      "still_listed": true
+    },
+    {
+      "key": "https://www.ruedrich-immobilien.de/immobilie-mieten-berlin/::https://www.ruedrich-immobilien.de/immobilien/erstbezug-nach-sanierung-gewerbeflaeche-4-zimmer-im-denkmalgeschuetzten-altbau-in-berlin-blankenfelde",
+      "title": "4 Zimmer im denkmalgeschützten Altbau in Berlin-Blankenfelde",
+      "rooms": 4,
+      "size_qm": 112.45,
+      "rent": null,
+      "price_per_sqm": 12.0,
+      "district": "Blankenfelde",
+      "plz": null,
+      "street": null,
+      "url": "https://www.ruedrich-immobilien.de/immobilien/erstbezug-nach-sanierung-gewerbeflaeche-4-zimmer-im-denkmalgeschuetzten-altbau-in-berlin-blankenfelde",
+      "site_url": "https://www.ruedrich-immobilien.de/immobilie-mieten-berlin/",
+      "source_name": "ruedrich-immobilien.de",
+      "found_at": "2026-12-24T07:58:55.651144+00:00",
+      "rent_warm": 1686.75,
+      "rent_kalt_geschaetzt": 1349,
+      "miss_reason": "lage_unklar",
+      "still_listed": true
+    },
+    {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7597233",
       "title": "4-Zimmer Wohnung am Spittelmarkt",
       "rooms": 4,
@@ -1305,7 +1342,9 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-12-23T20:51:40.281854+00:00",
-      "miss_reason": "miete"
+      "miss_reason": "miete",
+      "still_listed": false,
+      "gone_since": "2026-12-24T08:09:59.813603+00:00"
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::https://www.engelvoelkers.com/de/de/exposes/da043af4-6bd8-55cf-8a2d-b0b6b627ec47",
@@ -1886,24 +1925,6 @@
       "gone_since": "2026-12-15T04:26:41.709612+00:00"
     },
     {
-      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::3|87|1830|10555",
-      "title": "Moderne Wohnung mit eigenem Garten - im beliebten Hansaviertel zwischen Spree und Tiergarten",
-      "rooms": 3,
-      "size_qm": 87,
-      "rent": 1830,
-      "price_per_sqm": 21.0,
-      "district": "Hansaviertel",
-      "plz": "10555",
-      "street": null,
-      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten",
-      "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten",
-      "source_name": "immobilie1.de",
-      "found_at": "2026-12-07T18:39:38.711903+00:00",
-      "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-21T07:03:27.268651+00:00"
-    },
-    {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|105.2||10179",
       "title": "Wohnen in Mitte mit eigener Terrasse: Erstbezug 4-Zimmer-Wohnung",
       "rooms": 4,
@@ -1964,30 +1985,6 @@
       ]
     },
     {
-      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::https://www.immobilie1.de/10555-berlin-mitte-wohnung-moderne-wohnung-mit-eigenem-garten-im-beliebten-hansaviertel-zwischen-spree-und-tiergarten-32952653",
-      "title": "Moderne Wohnung mit eigenem Garten - im beliebten Hansaviertel zwischen Spree und Tiergarten",
-      "rooms": 3,
-      "size_qm": 87,
-      "rent": 1830,
-      "price_per_sqm": 21.0,
-      "district": "Hansaviertel",
-      "plz": "10555",
-      "street": null,
-      "url": "https://www.immobilie1.de/10555-berlin-mitte-wohnung-moderne-wohnung-mit-eigenem-garten-im-beliebten-hansaviertel-zwischen-spree-und-tiergarten-32952653",
-      "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten",
-      "source_name": "immobilie1.de",
-      "found_at": "2026-11-26T09:58:30.833309+00:00",
-      "miss_reason": "lage_unklar",
-      "still_listed": true,
-      "alias_keys": [
-        "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::3|87|1830|10555",
-        "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::https://www.immobilie1.de/10555-berlin-mitte-wohnung-moderne-wohnung-mit-eigenem-garten-im-beliebten-hansaviertel-zwischen-spree-und-tiergarten-32952653",
-        "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::3|87||10555"
-      ],
-      "rent_warm": 1830,
-      "rent_kalt_geschaetzt": 1569
-    },
-    {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::https://www.engelvoelkers.com/de/de/exposes/2fbb1eef-a45f-55cb-b9a4-65821373e0aa",
       "title": "Quartier Lehrter Straße – Idyllische Wohnoase in Berliner Toplage!",
       "rooms": 3,
@@ -2024,8 +2021,7 @@
       "source_name": "flatbee.de",
       "found_at": "2026-11-26T09:51:33.768828+00:00",
       "miss_reason": "miete",
-      "still_listed": false,
-      "gone_since": "2026-12-23T09:05:18.850196+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::3|87|1830|10555",
@@ -2060,8 +2056,7 @@
       "source_name": "flatbee.de",
       "found_at": "2026-11-25T11:05:42.577433+00:00",
       "miss_reason": "miete",
-      "still_listed": false,
-      "gone_since": "2026-12-23T09:05:18.850196+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::https://www.engelvoelkers.com/de/de/exposes/125e6c15-1bc6-5ae6-92af-87aa7b621572",
@@ -2078,11 +2073,10 @@
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-23T19:51:38.991470+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": false,
+      "still_listed": true,
       "alias_keys": [
         "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::5|550||friedrichshain"
-      ],
-      "gone_since": "2026-12-23T15:31:01.747950+00:00"
+      ]
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|96.3||10179",
@@ -2122,7 +2116,7 @@
       "still_listed": true
     },
     {
-      "key": "https://www.tela-immobilien.de/angebote-mietimmobilien::4|133|2112|frohnau",
+      "key": "https://www.tela-immobilien.de/angebote-mietimmobilien::https://www.tela-immobilien.de/immobilienangebote_translate2/?id=fro2612370&l=de&t=rent",
       "title": "Wohlfühl-MN f. Zwei od. Kleinfamilie in Grünlage Frohnaus! Terrasse zum Garten!",
       "rooms": 4,
       "size_qm": 133,
@@ -2131,54 +2125,43 @@
       "district": "Frohnau",
       "plz": null,
       "street": "Münchener Str.",
-      "url": "https://www.tela-immobilien.de/angebote-mietimmobilien",
+      "url": "https://www.tela-immobilien.de/immobilienangebote_translate2/?id=FRO2612370&l=de&t=rent",
       "site_url": "https://www.tela-immobilien.de/angebote-mietimmobilien",
       "source_name": "tela-immobilien.de",
       "found_at": "2026-11-18T14:32:43.165434+00:00",
       "frei_ab": "ab sofort",
       "miss_reason": "miete",
-      "still_listed": false,
-      "gone_since": "2026-12-22T10:39:05.795198+00:00"
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.tela-immobilien.de/angebote-mietimmobilien::4|133|2112|frohnau"
+      ]
     },
     {
-      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::4|135||10707",
-      "title": "Besonderer Altbau - Erstbezug in san. AB -Whg. m. Flügeltüren und Parkett! Nahe Olivaer Platz!",
-      "rooms": 4,
-      "size_qm": 135,
-      "rent": null,
-      "price_per_sqm": 10.6,
-      "district": null,
-      "plz": "10707",
-      "street": null,
-      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten",
-      "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten",
-      "source_name": "immobilie1.de",
-      "found_at": "2026-11-14T13:51:42.373198+00:00",
-      "rent_warm": 1831,
-      "rent_kalt_geschaetzt": 1426,
-      "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-21T07:03:27.268651+00:00"
-    },
-    {
-      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::3|87||10555",
+      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::https://www.immobilie1.de/10555-berlin-mitte-wohnung-moderne-wohnung-mit-eigenem-garten-im-beliebten-hansaviertel-zwischen-spree-und-tiergarten-32952653",
       "title": "Tolle Wohnung in modernem Ensemble direkt an der Spree",
       "rooms": 3,
       "size_qm": 87,
-      "rent": null,
+      "rent": 1830,
       "price_per_sqm": 20.0,
-      "district": null,
+      "district": "Hansaviertel",
       "plz": "10555",
       "street": null,
-      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten",
+      "url": "https://www.immobilie1.de/10555-berlin-mitte-wohnung-moderne-wohnung-mit-eigenem-garten-im-beliebten-hansaviertel-zwischen-spree-und-tiergarten-32952653",
       "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten",
       "source_name": "immobilie1.de",
       "found_at": "2026-11-14T13:51:42.373081+00:00",
       "rent_warm": 2000,
       "rent_kalt_geschaetzt": 1739,
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-19T13:49:17.981151+00:00"
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::3|87||10555",
+        "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::https://www.immobilie1.de/10555-berlin-mitte-wohnung-moderne-wohnung-mit-eigenem-garten-im-beliebten-hansaviertel-zwischen-spree-und-tiergarten-32952653",
+        "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::3|87|1830|10555",
+        "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::https://www.immobilie1.de/10555-berlin-mitte-wohnung-moderne-wohnung-mit-eigenem-garten-im-beliebten-hansaviertel-zwischen-spree-und-tiergarten-32952653",
+        "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::3|87||10555",
+        "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::3|87|1830|10555"
+      ]
     },
     {
       "key": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::4|124||10719",
@@ -2231,28 +2214,6 @@
       "miss_reason": "groesse",
       "still_listed": false,
       "gone_since": "2026-12-12T13:24:34.615953+00:00"
-    },
-    {
-      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::https://www.immobilie1.de/10707-berlin-wohnung-kurfurstendammbalconylift3-bathroomsparking-lot-opt-32521023",
-      "title": "Besonderer Altbau - Erstbezug in san. AB -Whg. m. Flügeltüren und Parkett! Nahe Olivaer Platz!",
-      "rooms": 4,
-      "size_qm": 135,
-      "rent": null,
-      "price_per_sqm": 10.6,
-      "district": null,
-      "plz": "10707",
-      "street": null,
-      "url": "https://www.immobilie1.de/10707-berlin-wohnung-kurfurstendammbalconylift3-bathroomsparking-lot-opt-32521023",
-      "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten",
-      "source_name": "immobilie1.de",
-      "found_at": "2026-11-11T11:13:02.434281+00:00",
-      "rent_warm": 1831,
-      "rent_kalt_geschaetzt": 1426,
-      "miss_reason": "lage_unklar",
-      "still_listed": true,
-      "alias_keys": [
-        "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::4|135||10707"
-      ]
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::https://www.immobilie1.de/10117-berlin-mitte-ortsteil-wohnung-grosszugige-4-zimmer-wohnung-mit-ca-87m2-ebk-und-balkon-in-berlin-mitte-30860385",
@@ -2339,8 +2300,8 @@
   ],
   "time_online": {
     "immobilie1.de": {
-      "median_hours": 108.8,
-      "samples": 4
+      "median_hours": 48.0,
+      "samples": 3
     },
     "inberlinwohnen.de": {
       "median_hours": 16.2,
@@ -2375,8 +2336,8 @@
       "samples": 3
     },
     "engelvoelkers.com": {
-      "median_hours": 566.2,
-      "samples": 13
+      "median_hours": 560.1,
+      "samples": 12
     },
     "caseaberlino.com": {
       "median_hours": 45.3,

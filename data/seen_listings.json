@@ -1,6 +1,5 @@
 {
   "https://www.kip.net/berlin/mieten/wohnungen/1": [
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|29||12279",
     "https://www.kip.net/berlin/mieten/wohnungen/1::1|63|945|13359",
     "https://www.kip.net/berlin/mieten/wohnungen/1::3|74|1921|10439",
     "https://www.kip.net/berlin/mieten/wohnungen/1::3|87|1740|12459",
@@ -399,20 +398,10 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7598621",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7600801",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7605963",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7541465"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7541465",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7598665"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|88|1100|10249",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|125|1899|12683",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|92|1650|13407",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|50|1250|14052",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|24|620|12489",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|52||10245",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|69||13595",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|63|1230|12489",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|48||10787",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|20|450|12489",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|88||12347",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|45|1300|10623",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|60|1180|12357",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|51|745|12526",
@@ -801,7 +790,18 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7569957",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7585519",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7434871",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7541465"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7541465",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7603433",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7605963",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7147679",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7573067",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7437281",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7439773",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7606283",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7591993",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7563757",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7539691",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7563761"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -867,7 +867,6 @@
     "https://www.core-berlin.de/vermietung::https://www.core-berlin.de/candidates/public/expose/c06f0044-dbd2-4a0a-81c9-cc32231ec2f8"
   ],
   "https://inberlinwohnen.de/wohnungsfinder/": [
-    "https://inberlinwohnen.de/wohnungsfinder/::2|68.3|562.3|13593",
     "https://inberlinwohnen.de/wohnungsfinder/::2|67.3|493.1|13435",
     "https://inberlinwohnen.de/wohnungsfinder/::2|57.7|952.5|13587",
     "https://inberlinwohnen.de/wohnungsfinder/::2|46.6|370.7|12557",
@@ -1266,7 +1265,8 @@
     "https://inberlinwohnen.de/wohnungsfinder/::2|50.5|498.2|13055",
     "https://inberlinwohnen.de/wohnungsfinder/::2|54.0|533.2|13055",
     "https://inberlinwohnen.de/wohnungsfinder/::2|56|840|13055",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|49|735|13055"
+    "https://inberlinwohnen.de/wohnungsfinder/::1|49|735|13055",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|57|855|13055"
   ],
   "https://www.wbm.de/wohnungen-berlin/angebote/": [
     "https://www.wbm.de/wohnungen-berlin/angebote/::4|99.0||10179",
@@ -2032,7 +2032,12 @@
     "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/schoene-praktische-25-zimmer-wohnung-in-gruener-lage-82-1016430005",
     "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/klein-aber-fein-15-zimmer-appartment-82-1165970011",
     "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/hier-laesst-es-sich-aushalten-praktisches-1-zi-appartment-82-1306200038",
-    "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/ansprechende-zentrale-2-zimmer-wohnung-82-0480080002"
+    "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/ansprechende-zentrale-2-zimmer-wohnung-82-0480080002",
+    "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/schoen-hier-zu-wohnen-82-1186100009",
+    "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/mitten-drin-statt-nur-dabei-interessante-35-zi-dg-82-0803710005",
+    "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/schoen-hier-zu-wohnen-82-1179200010",
+    "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/schoen-hier-zu-wohnen-82-0421990019",
+    "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/schoene-wohnung-individuelles-1-zimmer-single-appartment-82-1016280002"
   ],
   "https://progenea-berlin.de/immobilien-mieten/": [],
   "https://www.livinginberlin.de/angebote/mieten": [
@@ -4193,7 +4198,22 @@
     "https://www.wohnungssuche-berlin.net/provisionsfrei.html::3|90|900|12555"
   ],
   "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung": [
-    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote?renttype=miete&city=berlin&immotype=wohnung"
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote?renttype=miete&city=berlin&immotype=wohnung",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/exklusive-neubau-penthousewohnung-mit-drei-dachterrassen-und-hochwertiger-ausstattung-89-1787280016",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/exklusive-neubau-penthousewohnung-mit-dachterrassen-und-hochwertiger-ausstattung-89-1787290011",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/familienwohnung-in-der-obersten-etage-89-1687970009",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/helle-singlewohnung-zum-wohlfuehlen-89-1688060007",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/schoen-hier-zu-wohnen-89-1462100004",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/3-zimmerwohnung-direkt-am-ring-89-1492600002",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/2-zimmerwohnung-direkt-am-ring-89-1492730009",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/schoen-hier-zu-wohnen-89-1610680003",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/grosszuegige-wohnung-im-herzen-von-neukoelln-89-1643640007",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/2-zimmer-im-herzen-vom-neukoelln-89-1443400002",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/2-zimmerwohnung-im-herzen-von-neukoelln-89-1643550002",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/1-zimmerwohnung-am-weigandufer-89-1443280007",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/frisch-saniert-89-1678920002",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/ab-sofort-verfuegbar-89-1678820008",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/ab-sofort-verfuegbar-89-1703340001"
   ],
   "https://heimstaden.de/": [],
   "https://www.covivio.immo/wohnen/immobilie-finden/": [
@@ -5586,7 +5606,21 @@
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::1|37||10555",
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::2|72|878|10555",
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::1|37|509|10555",
-    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::2|72||10555"
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::2|72||10555",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::https://www.immobilie1.de/10589-berlin-wohnung-dachgeschosswohnung-in-charlottenburg-6-zimmer-dachterrasse-3-balkone-32854409",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::https://www.immobilie1.de/10585-berlin-wohnung-voll-moblierte-2-zimmer-altbauwohnung-mit-balkon-und-wirtschaftsraum-32834927",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::https://www.immobilie1.de/10585-berlin-wohnung-voll-moblierte-2-zimmer-altbauwohnung-mit-balkon-in-attraktiver-lage-32834921",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::https://www.immobilie1.de/10623-berlin-wohnung-architektur-trifft-weitblick-188-m2-dachgeschossneubau-in-charlottenburg-33024689",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::https://www.immobilie1.de/10623-berlin-wohnung-uber-den-dachern-charlottenburgs-aussergewohnlicher-dachgeschossneubau-mit-dachterrasse-33024701",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::https://www.immobilie1.de/10629-berlin-wohnung-uber-den-dachern-von-charlottenburg-moderne-2-zimmer-wohnung-mit-privater-dachterrasse-32995727",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::https://www.immobilie1.de/10707-berlin-wohnung-kurfurstendammbalconylift3-bathroomsparking-lot-opt-32521023",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::https://www.immobilie1.de/10707-berlin-wohnung-furnished-studiohouse-cumberlandlift-balconyconcierge-33022649",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::https://www.immobilie1.de/10707-berlin-wohnung-mobliertes-studio-im-haus-cumberlandaufzug-balkonconcierge-32887795",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::https://www.immobilie1.de/10555-berlin-mitte-wohnung-moderne-wohnung-mit-eigenem-garten-im-beliebten-hansaviertel-zwischen-spree-und-tiergarten-32952653",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::https://www.immobilie1.de/10719-berlin-wilmersdorf-wohnung-city-apartment-am-ludwigkirchplatz-33001495",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::5|211|5050|10711",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::https://www.immobilie1.de/10719-berlin-wilmersdorf-wohnung-lichtdurchflutetes-dachgeschoss-in-bestlage-33092889",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::https://www.immobilie1.de/10559-berlin-wohnung-frisch-saniertes-studio-im-eg-zentral-in-moabit-inkl-einbaukuche-32773427"
   ],
   "https://www.immobilie1.de/immobilien/berlin/berlin-schoeneberg/wohnung/mieten": [
     "https://www.immobilie1.de/immobilien/berlin/berlin-schoeneberg/wohnung/mieten::1|43|950|10717",

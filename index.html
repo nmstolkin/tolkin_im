@@ -96,6 +96,16 @@ main{padding:10px 16px}
 .card-actions a{flex:1;background:var(--accent-soft);color:var(--accent)}
 .card-actions .fav-btn.active{background:var(--ink);color:var(--bg)}
 
+.review-start{width:100%;margin:0 0 12px}
+.review-head{display:flex;justify-content:space-between;align-items:center;margin:0 4px 8px;font-size:13px;color:var(--muted)}
+.review .card{margin-bottom:8px}
+.review .card-actions button{display:none}
+.review-why{font-size:14px;background:var(--warn-soft);color:var(--warn);border-radius:12px;padding:10px 13px;margin-bottom:8px;font-weight:600}
+.review-actions{display:flex;gap:8px}
+.review-actions button{flex:1;border:0;border-radius:12px;padding:15px 6px;font-weight:700;background:var(--card)}
+.review-actions .yes{background:var(--accent);color:var(--accent-ink)}
+.review-actions .no{color:var(--alert)}
+
 .empty{text-align:center;padding:44px 24px;color:var(--muted)}
 .empty h3{color:var(--ink);font-size:16px;margin-bottom:6px}
 .empty p{margin:0;font-size:14px}
@@ -827,11 +837,73 @@ function renderStatus(){
   }).join('');
 }
 
+// Durchsicht: ein knapp verfehltes Inserat nach dem anderen.
+let review = null;   // {keys, pos, verlauf}
+
+function reviewOffen(){
+  return sortMatches(allNearMisses.filter(passesFilter))
+    .filter(m => !has(hidden, m) && !has(favorites, m) && m.still_listed !== false);
+}
+
+function reviewWarum(m){
+  const c = criteria;
+  return {
+    groesse: `Kleiner als deine ${euro(c.min_size_qm)} m².`,
+    zimmer: `Weniger als deine ${c.min_rooms} Zimmer.`,
+    miete: `Miete außerhalb von ${euro(c.min_rent)} bis ${euro(c.max_rent)} €.`,
+    lage_unklar: 'Lage nicht sicher bestimmbar. Liegt es in deinem Gebiet?',
+    miete_unklar: 'Keine Miete erkannt. Steht sie im Inserat?',
+  }[m.miss_reason] || 'Scheitert an einem Kriterium.';
+}
+
+function renderReview(){
+  const box = document.getElementById('nearList');
+  let m = null;
+  while(review.pos < review.keys.length && !(m = allNearMisses.find(x => x.key === review.keys[review.pos]))) review.pos++;
+  const zurueck = review.verlauf.length ? '<button class="reset-btn" data-review="undo">Rückgängig</button>' : '';
+  const kopf = `<div class="review-head"><button class="reset-btn" data-review="stop">Beenden</button>
+    <span>${m ? `${review.pos + 1} von ${review.keys.length}` : ''}</span><span>${zurueck}</span></div>`;
+  box.innerHTML = m
+    ? `<div class="review">${kopf}<div class="review-why">${esc(reviewWarum(m))}</div>${cardHTML(m)}
+        <div class="review-actions">
+          <button class="no" data-review="hide">Weg</button>
+          <button data-review="skip">Später</button>
+          <button class="yes" data-review="fav">Merken</button>
+        </div></div>`
+    : kopf + emptyHTML('Alles durchgesehen', `${review.keys.length} Inserate geprüft.`);
+}
+
+function reviewAktion(art){
+  if(art === 'start') review = {keys: reviewOffen().map(m => m.key), pos: 0, verlauf: []};
+  else if(art === 'stop') review = null;
+  else if(art === 'undo'){
+    const letzter = review.verlauf.pop();
+    review.pos = letzter.pos;
+    if(letzter.art === 'fav') toggleFav(letzter.key);
+    if(letzter.art === 'hide') unhideListing(letzter.key);
+  } else {
+    const key = review.keys[review.pos];
+    review.verlauf.push({art, key, pos: review.pos});
+    review.pos++;
+    if(art === 'fav') toggleFav(key);
+    if(art === 'hide') hideListing(key);
+  }
+  renderNearMisses();
+}
+
+document.addEventListener('click', e => {
+  const btn = e.target.closest('[data-review]');
+  if(btn) reviewAktion(btn.dataset.review);
+});
+
 function renderNearMisses(){
   const rows = sortMatches(allNearMisses.filter(passesFilter));
   document.getElementById('nearSegCount').textContent = rows.length;
+  if(review) return renderReview();
+  const n = reviewOffen().length;
   document.getElementById('nearList').innerHTML = rows.length
-    ? '<p class="hint">Diese Inserate scheitern nur an einem Punkt. Ob er zählt, entscheidest du.</p>' + rows.map(cardHTML).join('')
+    ? (n ? `<button class="save-btn review-start" data-review="start">${n} Inserate durchsehen</button>` : '')
+      + '<p class="hint">Diese Inserate scheitern nur an einem Punkt. Ob er zählt, entscheidest du.</p>' + rows.map(cardHTML).join('')
     : emptyHTML('Nichts knapp daneben', 'Hier landen Inserate, die nur an einem Kriterium scheitern.');
 }
 

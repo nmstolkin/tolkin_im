@@ -1,11 +1,5 @@
 {
   "https://www.kip.net/berlin/mieten/wohnungen/1": [
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|104||10247",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|26|680|10625",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|50|1250|14052",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|87|1695|12459",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|60|1190|12555",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::4|125|1899|12683",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|52||10245",
     "https://www.kip.net/berlin/mieten/wohnungen/1::3|93|1268|10245",
     "https://www.kip.net/berlin/mieten/wohnungen/1::3|91||14197",
@@ -399,17 +393,15 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7606291",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7437953",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7595585",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7147679"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7147679",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7600923",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7563759",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7435083",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7598243",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7435049",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7593241"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|87|1695|12459",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|35|1225|12163",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|50|1300|10707",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|102|1879|12557",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|57|750|12557",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|85|1600|10779",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|25|700|12681",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|37||12279",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|60|1190|12555",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|50|1350|14052",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|64|1072|10437",
@@ -801,7 +793,15 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7602563",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7597933",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7600923",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7606681"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7606681",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7602429",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7601055",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7602771",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7606731",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7586049",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7596055",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7602461",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7601347"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -1431,7 +1431,8 @@
     "https://www.habitare-immobilien.de/angebote::motorradstellplätze in der neltestraße - provisionsfrei!",
     "https://www.habitare-immobilien.de/angebote::kfz-stellplätze in der neltestraße - provisionsfrei!",
     "https://www.habitare-immobilien.de/angebote::nie wieder parkplatzsuche! kfz-stellplatz in der buhrowstraße zu vermieten",
-    "https://www.habitare-immobilien.de/angebote::u:klingsorstraße: nie wieder parkplatzsuche! tiefgaragenstellplatz"
+    "https://www.habitare-immobilien.de/angebote::u:klingsorstraße: nie wieder parkplatzsuche! tiefgaragenstellplatz",
+    "https://www.habitare-immobilien.de/angebote::u:klingsorstraße: nie wieder parkplatzsuche! tiefgaragenstellplatz ab sofort zu vermieten!"
   ],
   "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00": [
     "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::2|52.6|1400|10407",
@@ -1599,7 +1600,9 @@
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/2-zimmer-wohnung-in-berlin-mitte-wohnkomfort-pur-2-2",
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/spring-tower-vibes-helles-2-zimmer-apartment-mit-loggia-mitten-in-der-europacity-2",
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/spring-tower-exklusives-3-zimmer-penthouse-mit-zwei-loggien-und-luxus-feeling",
-    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/own-your-style-stylisches-1-zimmer-apartment-mit-loggia-im-herzen-berlins"
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/own-your-style-stylisches-1-zimmer-apartment-mit-loggia-im-herzen-berlins",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/3-zimmer-wohnung-in-mitte-zwei-baeder-loggia-und-ein-hauch-luxus-im-herzen-berlins-2",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/exklusives-3-zimmer-apartment-ueber-den-daechern-von-berlin"
   ],
   "https://www.mueller-merkle.de/projekte/wasserstadt-berlin-mitte/": [],
   "https://carat24-immobilien.de/zur-miete/": [],
@@ -1733,7 +1736,8 @@
     "https://www.woelki-pm.de/#nean::4|180||charlottenburg",
     "https://www.woelki-pm.de/#nean::2|||grunewald",
     "https://www.woelki-pm.de/#nean::2|78|630|spandau",
-    "https://www.woelki-pm.de/#nean::https://www.woelki-pm.de/property/rent-spandau"
+    "https://www.woelki-pm.de/#nean::https://www.woelki-pm.de/property/rent-spandau",
+    "https://www.woelki-pm.de/#nean::https://www.woelki-pm.de/property/willkommen in der landshuter str. 4"
   ],
   "https://www.grandcityproperty.de/wohnung-berlin": [
     "https://www.grandcityproperty.de/wohnung-berlin::3|59|595|rüdersdorf bei berlin",
@@ -2370,7 +2374,9 @@
     "https://www.degewo.de/immosuche::https://www.degewo.de/immosuche/details/ab-sofort-nachmietende-gesucht-1-zimmer-wohnung-im-quartier-der-vielfalt",
     "https://www.degewo.de/immosuche::https://www.degewo.de/immosuche/details/seniorenresidenz-alt-britz-barrierefreie-1-zimmer-wohnung-erst-ab-60-jahren",
     "https://www.degewo.de/immosuche::https://www.degewo.de/immosuche/details/nachmietende-gesucht-kompaktes-neubauwohnen-mit-terrasse",
-    "https://www.degewo.de/immosuche::https://www.degewo.de/immosuche/details/komfortables-wohnen-mit-service-fuer-senioren"
+    "https://www.degewo.de/immosuche::https://www.degewo.de/immosuche/details/komfortables-wohnen-mit-service-fuer-senioren",
+    "https://www.degewo.de/immosuche::https://www.degewo.de/immosuche/details/neubau-in-altglienicke-modernes-wohnen-im-gruenen-mit-wbs-180-3",
+    "https://www.degewo.de/immosuche::https://www.degewo.de/immosuche/details/neubau-in-altglienicke-modernes-wohnen-im-gruenen-mit-wbs-140-mit-besonderem-wohnbedarf"
   ],
   "https://www.buwog-immobilientreuhand.de/immobilien?&property_search%5Bresult_count_only%5D=true&property_search%5Bmarketing_type%5D=rent&property_search%5Bproperty_type%5D=flat&property_search%5Bminimum_total_size%5D=0&property_search%5Bmaximum_total_size%5D=241&property_search%5Bminimum_rent_price%5D=0&property_search%5Bmaximum_rent_price%5D=4165&property_search%5Bzip_code%5D=12527,12555": [],
   "https://stadtundland.de/mieten/": [
@@ -2859,7 +2865,9 @@
     "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::https://www.plaza-immobilien.de/index.php4?cmd=searchdetails&objq[cursor]=0&ortnamegenau=berlin&kaufartids=2&objq[order_down]=preis&vkall=1&rqs=578b26l21pzxrlbi1czxjsaw4uahrtba%3d%3d",
     "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::https://www.plaza-immobilien.de/index.php4?cmd=searchdetails&objq[cursor]=3&ortnamegenau=berlin&kaufartids=2&objq[order_down]=preis&vkall=1&rqs=578b26l21pzxrlbi1czxjsaw4uahrtba%3d%3d",
     "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::https://www.plaza-immobilien.de/index.php4?cmd=searchdetails&objq[cursor]=6&ortnamegenau=berlin&kaufartids=2&objq[order_down]=preis&vkall=1&skop=1&rqs=578b26l21pzxrlbi1czxjsaw4uahrtba%3d%3d",
-    "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::https://www.plaza-immobilien.de/index.php4?cmd=searchdetails&objq[cursor]=7&ortnamegenau=berlin&kaufartids=2&objq[order_down]=preis&vkall=1&skop=1&rqs=578b26l21pzxrlbi1czxjsaw4uahrtba%3d%3d"
+    "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::https://www.plaza-immobilien.de/index.php4?cmd=searchdetails&objq[cursor]=7&ortnamegenau=berlin&kaufartids=2&objq[order_down]=preis&vkall=1&skop=1&rqs=578b26l21pzxrlbi1czxjsaw4uahrtba%3d%3d",
+    "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::https://www.plaza-immobilien.de/index.php4?cmd=searchdetails&objq[cursor]=8&ortnamegenau=berlin&kaufartids=2&objq[order_down]=preis&vkall=1&skop=1&rqs=578b26l21pzxrlbi1czxjsaw4uahrtba%3d%3d",
+    "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html::https://www.plaza-immobilien.de/index.php4?cmd=searchdetails&objq[cursor]=9&ortnamegenau=berlin&kaufartids=2&objq[order_down]=preis&vkall=1&skop=1&rqs=578b26l21pzxrlbi1czxjsaw4uahrtba%3d%3d"
   ],
   "https://www.mj-immobilien.de/mietangebote-in-berlin.html": [],
   "https://www.gottschau-immobilien.de/miete.xhtml": [],
@@ -3567,8 +3575,6 @@
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/25476741": [],
   "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/": [
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|46.4||10627",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|43.0||10318",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2.5|58||12689",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1|40||10115",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|64||10555",
@@ -3966,7 +3972,9 @@
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/r9qq2s",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/hq85rh",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/5yv9vk",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/q65e5q"
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/q65e5q",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/qw4z4g",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/427qj7"
   ],
   "https://www.flatbee.de/wohnung-mieten-berlin": [
     "https://www.flatbee.de/wohnung-mieten-berlin::2||552|10967",
@@ -4179,7 +4187,25 @@
     "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/a18fdb34-b-xensteinallee-berlin-12527",
     "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/34c86217-borussiastra-e-berlin-12099",
     "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/8a2c5de2-dolziger-stra-e-berlin-10247",
-    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/f4b2788e-am-kutscherhaus-1-berlin-12555"
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/f4b2788e-am-kutscherhaus-1-berlin-12555",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/2228fb73-zimmerstra-e-96-berlin-10117",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/6ed4470a-speerweg-berlin-13465",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/a9a066fe-zimmerstra-e-96-berlin-10117",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/406f7dc1-ullsteinstra-e-berlin-12103",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/1b654edf-ebertykiez-berlin-10249",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/4be3caf0-sonntagstra-e-berlin-10245",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/e8067bd3-zimmerstra-e-93-berlin-10117",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/e234c3bd-zimmerstra-e-94-berlin-10117",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/ae48e98b-gartenstadt-frohnau-berlin-13465",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/893a426c-bergmannstra-e-berlin-10997",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/4ac0d038-wittekindstra-e-berlin-12103",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/56fa1cd9-grunewaldstra-e-38-berlin-10823",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/a32ad705-marienfelder-allee-85-berlin-marienfelde-12277",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/48a85930-zimmerstra-e-96-berlin-10117",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/bc22b33e-zimmerstra-e-92-berlin-10117",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/71a86925-zimmerstra-e-94-berlin-10117",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/9ddd0de7-zimmerstra-e-96-berlin-10117",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/c622aa47-zimmerstra-e-92-berlin-10117"
   ],
   "https://www.wohnungssuche-berlin.net/provisionsfrei.html": [
     "https://www.wohnungssuche-berlin.net/provisionsfrei.html::3|70||12555",
@@ -5946,5 +5972,29 @@
     "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/grosszuegige-4-zimmer-mit-herrlichem-blick-ueber-erfurt",
     "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/inkl-umzugsbonus-moderne-3-zimmer-wohnung-mit-dachterrasse",
     "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/drei-zimmer-ein-echtes-hausgefuehl-townhouse-in-koenigs-wusterhausen"
+  ],
+  "https://www.allod.de/angebote": [
+    "https://www.allod.de/angebote::u:2|59.6|14480",
+    "https://www.allod.de/angebote::u:5|118.3|königs wusterhausen, königs wusterhausen",
+    "https://www.allod.de/angebote::u:3|81.5|14473",
+    "https://www.allod.de/angebote::u:2|43.7|12557",
+    "https://www.allod.de/angebote::u:2|49.0|13125",
+    "https://www.allod.de/angebote::u:2|64.3|12555",
+    "https://www.allod.de/angebote::u:2|57.8|12555",
+    "https://www.allod.de/angebote::u:2|59.5|10179",
+    "https://www.allod.de/angebote::u:2|55.4|13125",
+    "https://www.allod.de/angebote::u:|54.9|königs wusterhausen, königs wusterhausen",
+    "https://www.allod.de/angebote::u:1|54.5|10179",
+    "https://www.allod.de/angebote::u:7|162.8|,",
+    "https://www.allod.de/angebote::u:2|79.8|10179",
+    "https://www.allod.de/angebote::u:2|52.6|14473",
+    "https://www.allod.de/angebote::u:3|79.1|14473",
+    "https://www.allod.de/angebote::u:2|54.9|14473",
+    "https://www.allod.de/angebote::u:3|74.9|14473",
+    "https://www.allod.de/angebote::u:3|136.2|10963",
+    "https://www.allod.de/angebote::u:2|89.4|12047",
+    "https://www.allod.de/angebote::u:2.5|86.6|12161",
+    "https://www.allod.de/angebote::u:3|78.0|14473",
+    "https://www.allod.de/angebote::u:3|77.6|14473"
   ]
 }

@@ -662,14 +662,21 @@ def links_nachtragen(r):
     for _ in range(MAX_LINK_SEITEN):
         next_url = abruf.find_next_page_url(html, url, mit_pfeil=True)
         if not next_url or next_url in gesehen or not offen() or budget_exceeded():
+            grund = ("kein Weiter-Link" if not next_url else "Seite schon gesehen" if next_url in gesehen
+                     else "alle Links da" if not offen() else "Zeitbudget")
+            print(f"     Blättern endet: {grund} ({next_url})")
             break
         gesehen.add(next_url)
         time.sleep(SLEEP_BETWEEN_PAGES)
-        html, _ = abruf.fetch(next_url)
+        html, info = abruf.fetch(next_url)
         if not html:
+            print(f"     Blättern endet: Abruf leer für {next_url} ({str(info)[:80]})")
             break
         url = next_url
+        vorher = len(offen())
         extraktion.ergaenze_links(listings, html, r["site"], url)
+        print(f"     {url}: {vorher - len(offen())} Links, {len(html)} Zeichen, "
+              f"{html.count('/immobilien/')}x /immobilien/")
     if len(gesehen) == len({r["site"], r["page_url"]}):
         return False
     print(f"  -> Links nachgetragen: {len(listings) - len(offen())} von {len(listings)} mit Direktlink")

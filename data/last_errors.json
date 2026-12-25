@@ -1,5 +1,5 @@
 {
-  "https://artvivendi-immobilien.de/aktuele-angebote.html": "500 Server Error: Internal Server Error for url: https://artvivendi-immobilien.de/aktuele-angebote.html",
-  "https://2106276.hpm.immosolve.eu/#!/result-list-2": "HTTPSConnectionPool(host='2106276.hpm.immosolve.eu', port=443): Max retries exceeded with url: / (Caused by ResponseError('too many 502 error responses'))",
-  "https://www.wohnungssuche-berlin.net/provisionsfrei.html": "522 Server Error: <none> for url: https://www.wohnungssuche-berlin.net/provisionsfrei.html"
+  "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte": "403 Client Error: Forbidden for url: https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte",
+  "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg": "403 Client Error: Forbidden for url: https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg",
+  "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg": "403 Client Error: Forbidden for url: https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg"
 }

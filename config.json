@@ -7,7 +7,7 @@
     "min_rooms": 3,
     "min_size_qm": 90,
     "min_rent": 1000,
-    "max_rent": 3000,
+    "max_rent": 2500,
     "areas": {
       "mitte": true,
       "prenzlauer_berg": true,

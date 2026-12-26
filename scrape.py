@@ -62,6 +62,10 @@ HOPELESS_THRESHOLD = 5
 HOPELESS_RECHECK_HOURS = 24 * 21
 MAX_EXTRA_PAGES = 2
 MAX_LINK_SEITEN = 25
+# Seiten, deren Kacheln mit Links unter einer anderen Adresse liegen als die Quelle.
+LINK_SEITEN = {
+    "https://www.berlinhaus.com/mietangebote/": "https://www.berlinhaus.com/immobilien?page={}",
+}
 SLEEP_BETWEEN_PAGES = 1.0
 # Wie lange ein Ergebnis bei unveraendertem Seitentext wiederverwendet wird.
 # Leere Ergebnisse kuerzer, weil JS-Seiten ihre Huelle nicht aendern, auch
@@ -659,8 +663,10 @@ def links_nachtragen(r):
     if len(listings) < 30 or len(offen()) * 3 < len(listings) * 2:
         return False
     html, url, gesehen = r["html"], r["page_url"], {r["site"], r["page_url"]}
-    for _ in range(MAX_LINK_SEITEN):
-        next_url = abruf.find_next_page_url(html, url, mit_pfeil=True)
+    vorlage, bekannt = LINK_SEITEN.get(r["site"]), set()
+    for nr in range(1, MAX_LINK_SEITEN + 1):
+        next_url = vorlage.format(nr) if vorlage else \
+            abruf.find_next_page_url(html, url, mit_pfeil=True)
         if not next_url or next_url in gesehen or not offen() or budget_exceeded():
             grund = ("kein Weiter-Link" if not next_url else "Seite schon gesehen" if next_url in gesehen
                      else "alle Links da" if not offen() else "Zeitbudget")
@@ -673,6 +679,13 @@ def links_nachtragen(r):
             print(f"     Blättern endet: Abruf leer für {next_url} ({str(info)[:80]})")
             break
         url = next_url
+        if vorlage:
+            # hinter der letzten Seite kommt nichts Neues mehr
+            neu = set(re.findall(r'href="([^"]*/immobilien/[^"]+)"', html)) - bekannt
+            if not neu:
+                print(f"     Blättern endet: keine neuen Inserate ({url})")
+                break
+            bekannt |= neu
         vorher = len(offen())
         extraktion.ergaenze_links(listings, html, r["site"], url)
         print(f"     {url}: {vorher - len(offen())} Links, {len(html)} Zeichen, "

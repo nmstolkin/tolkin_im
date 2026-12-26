@@ -404,7 +404,7 @@ REFERENCE_KEYWORDS = [
 
 _COMMERCIAL = re.compile(
     r"\b(gewerbe|gewerbeeinheit|gewerbefl(ä|ae)che|b(ü|ue)ro|b(ü|ue)rofl(ä|ae)che|"
-    r"praxis|praxisfl(ä|ae)che|ladenfl(ä|ae)che|ladengesch(ä|ae)ft|laden|halle|"
+    r"teilgewerbe|praxis|praxis(fl(ä|ae)che|adresse|r(äu|aeu|au)me?|einheit)|ladenfl(ä|ae)che|ladengesch(ä|ae)ft|laden|halle|"
     r"lagerfl(ä|ae)che|atelierfl(ä|ae)che|stellplatz|tiefgarage|garage|"
     r"duplex[- ]?stellplatz|tiefgaragenstellplatz|garagenstellplatz|"
     r"pkw[- ]?stellplatz)\b"

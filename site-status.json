@@ -839,21 +839,6 @@
     "strategie": "feed",
     "quelle": "feed"
   },
-  "https://artvivendi-immobilien.de/aktuele-angebote.html": {
-    "source_name": "artvivendi-immobilien.de",
-    "last_checked": "2026-12-25T15:20:35.790019+00:00",
-    "status": "error",
-    "error": "500 Server Error: Internal Server Error for url: https://artvivendi-immobilien.de/aktuele-angebote.html",
-    "last_success": "2026-12-05T09:47:42.767657+00:00",
-    "last_listing_count": 0,
-    "last_listing_count_at": "2026-12-05T09:47:42.767657+00:00",
-    "pages_checked": 2,
-    "consecutive_bad_runs": 27,
-    "hopeless": true,
-    "strategie": "direkt",
-    "quelle": "vorfilter",
-    "playwright_vergeblich": 17
-  },
   "https://www.werz-werz.de/werzimmobilien/": {
     "source_name": "werz-werz.de",
     "last_checked": "2026-12-25T15:20:45.811999+00:00",
@@ -1278,21 +1263,6 @@
     "quelle": "cache",
     "playwright_vergeblich": 13,
     "suggested_url": "https://www.flatbee.de/wohnung-mieten"
-  },
-  "https://www.wohnungssuche-berlin.net/provisionsfrei.html": {
-    "source_name": "wohnungssuche-berlin.net",
-    "last_checked": "2026-12-25T15:23:22.668935+00:00",
-    "status": "error",
-    "error": "522 Server Error: <none> for url: https://www.wohnungssuche-berlin.net/provisionsfrei.html",
-    "last_success": "2026-12-12T23:36:28.552535+00:00",
-    "last_listing_count": 6,
-    "last_listing_count_at": "2026-12-12T23:36:28.552535+00:00",
-    "pages_checked": 2,
-    "consecutive_bad_runs": 14,
-    "hopeless": true,
-    "strategie": "browser",
-    "quelle": "cache",
-    "playwright_vergeblich": 0
   },
   "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung": {
     "source_name": "deutsche-wohnen.com",

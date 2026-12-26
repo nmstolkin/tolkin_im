@@ -259,3 +259,12 @@ def test_gleicher_link_wird_zusammengefasst():
     ergebnis = scrape.fasse_gleiche_links_zusammen([b, a, c])
     assert [m["key"] for m in ergebnis] == ["a", "c"]
     assert ergebnis[0]["alias_keys"] == ["b"] and ergebnis[0]["rent"] == 2000
+
+
+@pytest.mark.parametrize("titel", [
+    "Exklusives Teilgewerbe am Schöneberger Ufer",
+    "Ihre neue Praxisadresse im Ärztehaus DANZIGER TOR",
+    "Helle Praxisräume in Mitte",
+])
+def test_teilgewerbe_und_praxis_sind_gewerbe(titel):
+    assert k.looks_commercial({"title": titel})

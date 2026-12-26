@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:44:49.699440+00:00",
+  "generated_at": "2026-12-26T10:03:28.767877+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 90,
@@ -89,11 +89,10 @@
       "found_at": "2026-12-23T09:02:50.509805+00:00",
       "rent_warm": 2450,
       "rent_kalt_geschaetzt": 2192,
-      "still_listed": false,
+      "still_listed": true,
       "alias_keys": [
         "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::4|86||prenzlauer berg"
-      ],
-      "gone_since": "2026-12-25T15:23:22.736672+00:00"
+      ]
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::3|83||10117",
@@ -1163,11 +1162,10 @@
       "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg",
       "source_name": "engelvoelkers.com",
       "found_at": "2026-10-27T15:28:06.297703+00:00",
-      "still_listed": false,
+      "still_listed": true,
       "alias_keys": [
         "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::6|563||prenzlauer berg"
-      ],
-      "gone_since": "2026-12-25T15:23:22.736672+00:00"
+      ]
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::5.5|268||prenzlauer berg",
@@ -1234,16 +1232,32 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-10-26T22:36:26.521291+00:00",
-      "still_listed": false,
+      "still_listed": true,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::5|198||10117",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7593751",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::5|198||10117"
-      ],
-      "gone_since": "2026-12-23T16:53:33.208233+00:00"
+      ]
     }
   ],
   "near_misses": [
+    {
+      "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/ec0883d0-9b3a-5402-b1e9-8640b3c5e4eb",
+      "title": "Exklusive Stadtresidenz am Olivaer Platz mit historischem Charme und modernen Highlights",
+      "rooms": 12,
+      "size_qm": 718,
+      "rent": null,
+      "price_per_sqm": null,
+      "district": "Charlottenburg",
+      "plz": null,
+      "street": "Olivaer Platz",
+      "url": "https://www.engelvoelkers.com/de/de/exposes/ec0883d0-9b3a-5402-b1e9-8640b3c5e4eb",
+      "site_url": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg",
+      "source_name": "engelvoelkers.com",
+      "found_at": "2026-12-26T10:00:42.075300+00:00",
+      "miss_reason": "miete_unklar",
+      "still_listed": true
+    },
     {
       "key": "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/e8067bd3-zimmerstra-e-93-berlin-10117",
       "title": "Wohnung Berlin",
@@ -1345,7 +1359,7 @@
       ]
     },
     {
-      "key": "https://www.berlinhaus.com/mietangebote/::u:|110.7|10439",
+      "key": "https://www.berlinhaus.com/mietangebote/::https://www.berlinhaus.com/immobilien/altbau-charme-trifft-kiezgefuehl-e0c61e5c",
       "title": "ALTBAU-CHARME TRIFFT KIEZGEFÜHL",
       "rooms": null,
       "size_qm": 110.66,
@@ -1354,15 +1368,18 @@
       "district": "Prenzl.Berg",
       "plz": "10439",
       "street": "Wichertstraße 51 A",
-      "url": "https://www.berlinhaus.com/mietangebote/",
+      "url": "https://www.berlinhaus.com/immobilien/altbau-charme-trifft-kiezgefuehl-e0c61e5c",
       "site_url": "https://www.berlinhaus.com/mietangebote/",
       "source_name": "berlinhaus.com",
       "found_at": "2026-12-23T09:02:50.975087+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.berlinhaus.com/mietangebote/::u:|110.7|10439"
+      ]
     },
     {
-      "key": "https://www.berlinhaus.com/mietangebote/::u:|188|10785",
+      "key": "https://www.berlinhaus.com/mietangebote/::https://www.berlinhaus.com/immobilien/beeindruckende-loftflaeche-188-m2-nahe-potsdamer-platz-72a0ad6b",
       "title": "Beeindruckende Loftfläche 188 m² nahe Potsdamer Platz",
       "rooms": null,
       "size_qm": 188,
@@ -1371,12 +1388,15 @@
       "district": "Tiergarten",
       "plz": "10785",
       "street": "Potsdamer Str. 68",
-      "url": "https://www.berlinhaus.com/mietangebote/",
+      "url": "https://www.berlinhaus.com/immobilien/beeindruckende-loftflaeche-188-m2-nahe-potsdamer-platz-72a0ad6b",
       "site_url": "https://www.berlinhaus.com/mietangebote/",
       "source_name": "berlinhaus.com",
       "found_at": "2026-12-23T09:02:50.973664+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": true
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.berlinhaus.com/mietangebote/::u:|188|10785"
+      ]
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::https://www.engelvoelkers.com/de/de/exposes/54ad0cdf-d402-5a0b-ab49-1e708d5d736c",
@@ -1471,10 +1491,11 @@
       "source_name": "ohne-makler.net",
       "found_at": "2026-12-22T15:10:29.680897+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": true,
+      "still_listed": false,
       "alias_keys": [
         "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::4|145||10179"
-      ]
+      ],
+      "gone_since": "2026-12-26T10:03:28.763830+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7601267",
@@ -1588,7 +1609,7 @@
       "gone_since": "2026-12-19T13:49:17.981151+00:00"
     },
     {
-      "key": "https://www.berlinhaus.com/mietangebote/::u:|700|10707",
+      "key": "https://www.berlinhaus.com/mietangebote/::https://www.berlinhaus.com/immobilien/erstbezug-in-eines-der-exklusivsten-dachgeschosse-am-kurfuerstendamm-5e005f55",
       "title": "Erstbezug in eines der exklusivsten Dachgeschosse am Kurfürstendamm",
       "rooms": null,
       "size_qm": 700,
@@ -1597,14 +1618,15 @@
       "district": "Charlottenburg",
       "plz": "10707",
       "street": "Kurfürstendamm 185",
-      "url": "https://www.berlinhaus.com/mietangebote/",
+      "url": "https://www.berlinhaus.com/immobilien/erstbezug-in-eines-der-exklusivsten-dachgeschosse-am-kurfuerstendamm-5e005f55",
       "site_url": "https://www.berlinhaus.com/mietangebote/",
       "source_name": "berlinhaus.com",
       "found_at": "2026-12-16T18:12:00.370593+00:00",
       "miss_reason": "miete_unklar",
       "still_listed": true,
       "alias_keys": [
-        "https://www.berlinhaus.com/mietangebote/::https://www.berlinhaus.com/mietangebote/"
+        "https://www.berlinhaus.com/mietangebote/::https://www.berlinhaus.com/mietangebote/",
+        "https://www.berlinhaus.com/mietangebote/::u:|700|10707"
       ]
     },
     {
@@ -1642,13 +1664,12 @@
       "source_name": "kip.net",
       "found_at": "2026-12-16T03:19:09.326752+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
+      "still_listed": true,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::4|99|1432|14059",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7598621",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|99|1432|14059"
-      ],
-      "gone_since": "2026-12-25T10:35:15.730959+00:00"
+      ]
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|80||10439",
@@ -2149,10 +2170,6 @@
       "median_hours": 515.7,
       "samples": 3
     },
-    "engelvoelkers.com": {
-      "median_hours": 554.0,
-      "samples": 13
-    },
     "immobilie1.de": {
       "median_hours": 48.0,
       "samples": 3
@@ -2162,8 +2179,8 @@
       "samples": 4
     },
     "kip.net": {
-      "median_hours": 477.9,
-      "samples": 8
+      "median_hours": 213.6,
+      "samples": 7
     },
     "ohne-makler.net": {
       "median_hours": 152.8,
@@ -2184,6 +2201,10 @@
     "habitare-immobilien.de": {
       "median_hours": 499.8,
       "samples": 3
+    },
+    "engelvoelkers.com": {
+      "median_hours": 554.0,
+      "samples": 11
     },
     "caseaberlino.com": {
       "median_hours": 45.3,

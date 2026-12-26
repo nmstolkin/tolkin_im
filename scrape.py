@@ -31,6 +31,7 @@ import requests
 import abruf
 import extraktion
 import kriterien
+import quellen
 import util
 from util import load_json, save_json, now_iso, hours_since, budget_exceeded
 
@@ -360,6 +361,8 @@ def update_app_data(new_matches, seen_keys_this_run=None, near_misses=None):
     # Was schon Treffer ist, braucht nicht zusaetzlich unter "knapp" zu stehen
     treffer_sigs = {link_signatur(m) for m in deduped} - {None}
     near = [m for m in near if link_signatur(m) not in treffer_sigs]
+
+    quellen.speichern(deduped + near)
 
     save_json(APP_DATA_FILE, {
         "generated_at": now_iso(),

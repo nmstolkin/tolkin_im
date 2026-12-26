@@ -259,6 +259,7 @@ main{padding:10px 16px}
   </div>
 
   <div id="panel-status" style="display:none;">
+    <div id="rankingBox"></div>
     <div id="runLogBox"></div>
     <div id="runStatsBox"></div>
     <div class="status-summary">
@@ -429,6 +430,7 @@ let siteStatus = [];
 let runStats = null;
 let runStatsFast = null;
 let allNearMisses = [];
+let quellenBilanz = null;
 let criteria = {min_rent:1200, max_rent:2100};
 let timeOnline = {};
 let currentTab = 'feed';
@@ -476,6 +478,83 @@ async function loadAll(){
   }
   renderStatus();
   renderRunLog();
+
+  try{
+    const res4 = await fetch('data/quellen_bilanz.json?t=' + Date.now());
+    quellenBilanz = await res4.json();
+  }catch(e){
+    quellenBilanz = null;
+  }
+  renderRanking();
+}
+
+// Rangliste: welche Quellen kommen der Wunschwohnung am nächsten?
+// Toleranzen wie im Bot (kriterien.py).
+const PORTALE = ['immobilie1.de', 'kip.net', 'ohne-makler.net', 'flatbee.de', 'inberlinwohnen.de',
+  'immowelt.de', 'immobilienscout24.de', 'kleinanzeigen.de', 'wohnungsboerse.net', 'immonet.de'];
+let ohnePortale = false;
+
+function bewerte([zimmer, groesse, miete]){
+  const c = criteria;
+  if(zimmer == null || groesse == null) return null;
+  const fehlt = [];
+  if(zimmer < c.min_rooms){ if(zimmer < c.min_rooms - 0.5) return null; fehlt.push('zimmer'); }
+  if(groesse < c.min_size_qm){ if(groesse < c.min_size_qm * 0.88) return null; fehlt.push('groesse'); }
+  if(miete == null) fehlt.push('miete');
+  else if(miete < c.min_rent || miete > c.max_rent * 1.12) return null;
+  else if(miete > c.max_rent) fehlt.push('miete');
+  return fehlt.length === 0 ? 'passt' : fehlt.length === 1 ? 'knapp' : null;
+}
+
+function rangliste(){
+  const aktiv = new Set(siteStatus.map(s => s.source_name));
+  return Object.entries(quellenBilanz || {}).map(([name, q]) => {
+    const treffer = Object.values(q.wohnungen || {})
+      .map(w => ({w, art: bewerte(w)})).filter(t => t.art)
+      .sort((a,b) => (a.art === b.art ? 0 : a.art === 'passt' ? -1 : 1) || b.w[3].localeCompare(a.w[3]));
+    const passt = treffer.filter(t => t.art === 'passt').length;
+    return {name, url: q.url, treffer, passt, knapp: treffer.length - passt,
+      punkte: passt * 3 + treffer.length - passt,
+      zuletzt: treffer.reduce((d,t) => t.w[3] > d ? t.w[3] : d, ''),
+      portal: PORTALE.includes(name), weg: aktiv.size > 0 && !aktiv.has(name)};
+  }).filter(q => q.treffer.length && !q.weg && !(ohnePortale && q.portal))
+    .sort((a,b) => b.punkte - a.punkte || b.zuletzt.localeCompare(a.zuletzt));
+}
+
+const kurzTag = iso => iso ? iso.slice(8,10) + '.' + iso.slice(5,7) + '.' : '';
+const zahlDe = n => n == null ? '?' : n.toLocaleString('de-DE', {maximumFractionDigits: 0});
+
+function rangZeile(q, i){
+  const beispiele = q.treffer.slice(0,5).map(t => `<div style="padding:4px 0;color:var(--muted);">
+      ${esc(t.w[4] || 'Inserat')}<br>${String(t.w[0]).replace('.', ',')} Zimmer, ${zahlDe(t.w[1])} m²,
+      ${t.w[2] == null ? 'Miete unbekannt' : zahlDe(t.w[2]) + ' € kalt'}, ${t.art === 'passt' ? 'passend' : 'knapp'}, ${kurzTag(t.w[3])}
+    </div>`).join('');
+  return `<div style="padding:8px 0;border-top:1px solid var(--line);font-size:12.5px;overflow-wrap:anywhere;">
+      <div style="display:flex;justify-content:space-between;gap:8px;">
+        <span>${i+1}. <a href="${safeUrl(q.url)}" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600;">${esc(q.name)}</a>
+          ${q.portal ? '<span style="color:var(--muted);">(Portal)</span>' : ''}</span>
+        <strong style="white-space:nowrap;">${q.passt} passend, ${q.knapp} knapp</strong>
+      </div>
+      <details><summary style="color:var(--muted);">zuletzt ${kurzTag(q.zuletzt)}, Beispiele ansehen</summary>${beispiele}</details>
+    </div>`;
+}
+
+function renderRanking(){
+  const box = document.getElementById('rankingBox');
+  if(!quellenBilanz){ box.innerHTML = ''; return; }
+  const liste = rangliste();
+  const rest = liste.slice(10).map((q,i) => rangZeile(q, i+10)).join('');
+  box.innerHTML = `<div class="settings-card" style="margin-bottom:14px;">
+      <h3>Aussichtsreichste Quellen</h3>
+      <p class="help" style="margin-bottom:8px;">Verschiedene Wohnungen je Quelle seit August, gemessen an deinen
+        jetzigen Kriterien. „Knapp“ heißt: ein Kriterium leicht verfehlt oder Miete unbekannt.
+        Passende zählen dreifach.</p>
+      <label style="display:flex;gap:8px;align-items:center;font-size:13px;margin-bottom:8px;">
+        <input type="checkbox" id="ohnePortale" ${ohnePortale ? 'checked' : ''}> Nur Verwaltungen und Makler, ohne Portale</label>
+      ${liste.slice(0,10).map(rangZeile).join('') || '<p class="help" style="margin:0;">Noch keine Treffer.</p>'}
+      ${rest ? `<details><summary style="font-size:13px;padding-top:8px;">Weitere ${liste.length-10} Quellen</summary>${rest}</details>` : ''}
+    </div>`;
+  document.getElementById('ohnePortale').onchange = e => { ohnePortale = e.target.checked; renderRanking(); };
 }
 
 function fmtDate(iso){

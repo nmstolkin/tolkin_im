@@ -1278,6 +1278,13 @@
         2429,
         "2026-12-25",
         "Exklusives Wohnen nahe Kurfürstendamm"
+      ],
+      "luxus dachgeschoss mit deckenkühlung luf|133|3": [
+        3,
+        133,
+        2901,
+        "2026-12-26",
+        "Luxus Dachgeschoss mit Deckenkühlung, Luft-Wärmepumpe und 360° Aufdachterrasse"
       ]
     }
   },
@@ -1459,8 +1466,8 @@
       "luxuriöse exklusive 3 zimmer wohnung im |149|3": [
         3,
         149,
-        2533,
-        "2026-12-23",
+        2980,
+        "2026-12-26",
         "Luxuriöse & exklusive 3-Zimmer-Wohnung im Regierungsviertel von Berlin"
       ]
     }
@@ -1559,6 +1566,13 @@
         2450,
         "2026-12-24",
         "Wohnung Berlin"
+      ],
+      "wohnung berlin 10117|138|5": [
+        5,
+        138,
+        3310,
+        "2026-12-26",
+        "Wohnung Berlin 10117"
       ]
     }
   },
@@ -1597,6 +1611,13 @@
         null,
         "2026-12-23",
         "Beeindruckende Loftfläche 188 m² nahe Potsdamer Platz"
+      ],
+      "perfekter grundriss perfekte lage|102|4": [
+        4,
+        102.36,
+        3238,
+        "2026-12-26",
+        "Perfekter Grundriss, perfekte Lage!"
       ]
     }
   }

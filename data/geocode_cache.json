@@ -1292,5 +1292,8 @@
   "Europacity, Berlin, Germany": [
     52.5288986,
     13.3691898
-  ]
+  ],
+  "Yorkstraße 38a, Mittenwalde, Berlin, Germany": {
+    "miss_at": "2026-12-26T11:46:18.545387+00:00"
+  }
 }

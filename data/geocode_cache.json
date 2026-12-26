@@ -1295,5 +1295,12 @@
   ],
   "Yorkstraße 38a, Mittenwalde, Berlin, Germany": {
     "miss_at": "2026-12-26T11:46:18.545387+00:00"
+  },
+  "Ostkreuz, 10245, Berlin, Germany": [
+    52.5029812,
+    13.4691195
+  ],
+  "Villa Sorella, 12557, Berlin, Germany": {
+    "miss_at": "2026-12-26T14:22:06.403169+00:00"
   }
 }

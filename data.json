@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T11:50:50.848311+00:00",
+  "generated_at": "2026-12-26T14:22:52.276353+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 90,
     "min_rent": 1000,
-    "max_rent": 3000,
+    "max_rent": 2500,
     "areas": [
       "mitte",
       "prenzlauer_berg",

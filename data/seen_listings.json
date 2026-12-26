@@ -1,7 +1,5 @@
 {
   "https://www.kip.net/berlin/mieten/wohnungen/1": [
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|16|789|10713",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|58|1299|13127",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|55|938|12555",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|86||12623",
     "https://www.kip.net/berlin/mieten/wohnungen/1::5|151|2490|10119",
@@ -399,12 +397,11 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7552859",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7606967",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7606107",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7439023"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7439023",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7602311",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7606765"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|103||10823",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|40|900|10315",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|11|500|13585",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|105|1200|13469",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|124|3599|14199",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|50|1350|13187",
@@ -801,7 +798,10 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7606967",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7088533",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7597931",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7552859"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7552859",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7592829",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7602363",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7541589"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -4404,7 +4404,6 @@
     "https://www.adler-group.com/suche/wohnung::https://www.adler-group.com/expose?tx_adlereverreal_show%5baction%5d=show&tx_adlereverreal_show%5bcontroller%5d=listing&tx_adlereverreal_show%5blisting%5d=1034&chash=8500eec5884e4dccda70e93fe366c2bc#single-object-map"
   ],
   "https://www.berlinhaus.com/mietangebote/": [
-    "https://www.berlinhaus.com/mietangebote/::u:4|86.2|bärenkämpen",
     "https://www.berlinhaus.com/mietangebote/::u:3|66.3|bärenkämpen",
     "https://www.berlinhaus.com/mietangebote/::u:3|47.3|mi-innenstadt",
     "https://www.berlinhaus.com/mietangebote/::u:2|42.8|mi-innenstadt",
@@ -4803,7 +4802,8 @@
     "https://www.berlinhaus.com/mietangebote/::u:4|89.3|bärenkämpen",
     "https://www.berlinhaus.com/mietangebote/::u:2|54.7|bärenkämpen",
     "https://www.berlinhaus.com/mietangebote/::u:3|68|bärenkämpen",
-    "https://www.berlinhaus.com/mietangebote/::u:3|60.1|mi-innenstadt"
+    "https://www.berlinhaus.com/mietangebote/::u:3|60.1|mi-innenstadt",
+    "https://www.berlinhaus.com/mietangebote/::u:3|58.3|königstor"
   ],
   "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml": [
     "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::4|141|3600|",

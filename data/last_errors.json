@@ -1,1 +1,3 @@
-{}
+{
+  "https://2106276.hpm.immosolve.eu/#!/result-list-2": "HTTPSConnectionPool(host='2106276.hpm.immosolve.eu', port=443): Max retries exceeded with url: / (Caused by ResponseError('too many 502 error responses'))"
+}

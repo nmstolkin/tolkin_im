@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:33:45.354100+00:00",
+  "generated_at": "2026-12-27T13:58:12.885760+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 90,
@@ -337,8 +337,7 @@
       "site_url": "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html",
       "source_name": "plaza-immobilien.de",
       "found_at": "2026-12-02T05:10:25.904917+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-23T16:53:33.208233+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.adler-group.com/suche/wohnung::3|92.5|1276|10559",
@@ -593,7 +592,8 @@
       "site_url": "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html",
       "source_name": "plaza-immobilien.de",
       "found_at": "2026-11-18T13:36:39.322375+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-27T13:58:12.881241+00:00"
     },
     {
       "key": "https://www.habitare-immobilien.de/angebote::3|88.5|1699|10178",
@@ -1272,13 +1272,12 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-10-26T22:36:26.521291+00:00",
-      "still_listed": false,
+      "still_listed": true,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::5|198||10117",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7593751",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::5|198||10117"
-      ],
-      "gone_since": "2026-12-26T14:35:04.794958+00:00"
+      ]
     }
   ],
   "near_misses": [
@@ -1571,10 +1570,11 @@
       "source_name": "kip.net",
       "found_at": "2026-12-23T09:00:22.949760+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true,
+      "still_listed": false,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3.5|99|1432|14059"
-      ]
+      ],
+      "gone_since": "2026-12-27T13:58:12.881492+00:00"
     },
     {
       "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::u:3|91|10623",
@@ -1786,12 +1786,13 @@
       "source_name": "kip.net",
       "found_at": "2026-12-16T03:19:09.326752+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true,
+      "still_listed": false,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::4|99|1432|14059",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7598621",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|99|1432|14059"
-      ]
+      ],
+      "gone_since": "2026-12-27T13:58:12.881492+00:00"
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|80||10439",
@@ -2271,7 +2272,7 @@
   ],
   "time_online": {
     "plaza-immobilien.de": {
-      "median_hours": 515.7,
+      "median_hours": 647.7,
       "samples": 3
     },
     "immobilie1.de": {
@@ -2283,8 +2284,8 @@
       "samples": 4
     },
     "kip.net": {
-      "median_hours": 213.6,
-      "samples": 7
+      "median_hours": 199.7,
+      "samples": 6
     },
     "ohne-makler.net": {
       "median_hours": 152.8,

@@ -82,6 +82,13 @@ main{padding:10px 16px}
 .rent-figure{font-size:30px;font-weight:800;letter-spacing:-.03em;line-height:1.1}
 .rent-figure small{font-size:14px;font-weight:600;color:var(--muted);letter-spacing:0;margin-left:5px}
 .rent-sub{font-size:13px;color:var(--muted);text-align:right}
+.mieten{width:100%;border-collapse:collapse;margin:8px 0;font-size:13px;font-variant-numeric:tabular-nums}
+.mieten th{font-weight:500;color:var(--muted);text-align:left;padding:2px 0}
+.mieten td,.mieten thead th{text-align:right;padding:2px 0}
+.ms{font-size:13px;margin:6px 0 2px}
+.ms select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px;margin:6px 6px 0 0;max-width:100%}
+.ms p{margin:6px 0 0;color:var(--muted)}
+.ms a{color:var(--accent)}
 .scale{position:relative;height:5px;border-radius:3px;background:var(--line);margin:10px 0 4px}
 .scale i{position:absolute;top:-3px;width:11px;height:11px;margin-left:-5.5px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 2px var(--card)}
 .scale.over i{background:var(--warn)}
@@ -370,6 +377,7 @@ main{padding:10px 16px}
   </div>
 </main>
 
+<script src="mietspiegel.js"></script>
 <script>
 const FAV_KEY = 'immo-watcher-favorites';
 const HIDDEN_KEY = 'immo-watcher-hidden';
@@ -645,6 +653,55 @@ function rentScale(rent){
 const NEAR_LABELS = {groesse:'Etwas zu klein', miete:'Etwas zu teuer', zimmer:'Ein Zimmer zu wenig',
   lage_unklar:'Lage prüfen', miete_unklar:'Miete prüfen'};
 
+function mietTabelle(m){
+  const r = mieten(m);
+  if(!r.kalt && !r.warm) return '';
+  const betrag = (v, ca) => v ? (ca ? 'ca. ' : '') + euro(v) + ' €' : '–';
+  const jeQm = (v, ca) => v && r.qm ? (ca ? 'ca. ' : '') + (v / r.qm).toLocaleString('de-DE', {minimumFractionDigits:2, maximumFractionDigits:2}) + ' €' : '–';
+  return `<table class="mieten"><thead><tr><td></td><th scope="col">kalt</th><th scope="col">warm</th></tr></thead>
+    <tbody><tr><th scope="row">Miete</th><td>${betrag(r.kalt, r.kaltCa)}</td><td>${betrag(r.warm, r.warmCa)}</td></tr>
+    <tr><th scope="row">je m²</th><td>${jeQm(r.kalt, r.kaltCa)}</td><td>${jeQm(r.warm, r.warmCa)}</td></tr></tbody></table>`;
+}
+
+const MS_KEY = 'immo-watcher-mietspiegel';
+function msWahl(){ try{ return JSON.parse(localStorage.getItem(MS_KEY)) || {}; }catch(e){ return {}; } }
+let msSitzung = msWahl();
+const zweiStellen = v => v.toLocaleString('de-DE', {minimumFractionDigits:2, maximumFractionDigits:2});
+
+function mietspiegelHTML(m, offen){
+  const r = mieten(m);
+  if(!r.kalt || !(r.qm >= 80)) return '';
+  const wahl = msSitzung[m.key] || {};
+  const auto = baujahrAusTitel(m.title);
+  const klasse = wahl.klasse || auto.klasse || '';
+  const lage = wahl.lage || 'mittel';
+  const v = mietvergleich(r.kalt / r.qm, r.qm, klasse, lage);
+  const kurz = v ? `Mietspiegel: ${v.urteil}` : 'Mietspiegel: Baujahr wählen';
+  const annahmen = [wahl.klasse ? '' : auto.klasse ? `Baujahr ${auto.grund}.` : '',
+    wahl.lage ? '' : 'Wohnlage „mittel“ angenommen.', r.kaltCa ? 'Kaltmiete geschätzt.' : ''].join(' ');
+  const text = v ? `${zweiStellen(r.kalt / r.qm)} € je m² kalt, Mittelwert ${zweiStellen(v.mitte)} €
+    (${v.prozent >= 0 ? '+' : ''}${v.prozent} %), Spanne ${zweiStellen(v.unten)} bis ${zweiStellen(v.oben)} €.` : '';
+  const optionen = (liste, aktiv) => liste.map(o => `<option${o === aktiv ? ' selected' : ''}>${o}</option>`).join('');
+  return `<details class="ms"${offen ? ' open' : ''}><summary>${kurz}</summary>
+    <select data-ms="klasse" aria-label="Baujahr"><option value="">Baujahr wählen</option>${optionen(Object.keys(MS_BAUJAHRE), klasse)}</select>
+    <select data-ms="lage" aria-label="Wohnlage">${optionen(MS_LAGEN, lage)}</select>
+    ${text ? `<p>${text}</p>` : ''}
+    <p>${annahmen} Ohne Ausstattung, nur zur Orientierung.
+      <a href="https://mietspiegel.berlin.de/" target="_blank" rel="noopener">Wohnlage zur Adresse nachsehen</a></p>
+  </details>`;
+}
+
+document.addEventListener('change', e => {
+  const feld = e.target.closest('[data-ms]');
+  if(!feld) return;
+  const card = feld.closest('.card'), key = card.dataset.key, art = feld.dataset.ms;
+  msSitzung[key] = {...msSitzung[key], [art]: feld.value};
+  try{ localStorage.setItem(MS_KEY, JSON.stringify(msSitzung)); }catch(err){}
+  const block = feld.closest('.ms');
+  block.outerHTML = mietspiegelHTML(itemFor(key), true);
+  card.querySelector(`[data-ms="${art}"]`).focus();
+});
+
 function cardHTML(m){
   const isFav = has(favorites, m);
   const isHidden = has(hidden, m);
@@ -662,8 +719,6 @@ function cardHTML(m){
     : m.rent_warm
     ? `<div class="rent-figure">${euro(m.rent_warm)} €<small>warm</small></div>`
     : `<div class="rent-figure">–<small>Miete auf Anfrage</small></div>`;
-  const sub = m.rent && m.price_per_sqm ? `${esc(String(m.price_per_sqm).replace('.', ','))} €/m²`
-    : (!m.rent && m.rent_kalt_geschaetzt ? `kalt ca. ${euro(m.rent_kalt_geschaetzt)} €` : '');
 
   const place = [m.district, m.plz].filter(Boolean).join(' ');
   const facts = [
@@ -677,8 +732,10 @@ function cardHTML(m){
   return `
     <article class="card${gone ? ' card-gone' : ''}" data-key="${esc(m.key)}">
       ${flags ? `<div class="flags">${flags}</div>` : ''}
-      <div class="price-row">${price}<div class="rent-sub">${sub}</div></div>
+      <div class="price-row">${price}</div>
       ${rentScale(cold)}
+      ${mietTabelle(m)}
+      ${mietspiegelHTML(m)}
       <div class="facts">${facts}</div>
       <h2>${esc(m.title || 'Wohnungsinserat')}</h2>
       <div class="site">${esc((m.source_name || '') + also)}${m.found_at ? ', ' + relTime(m.found_at) + ' gefunden' : ''}</div>

@@ -1302,5 +1302,25 @@
   },
   "nahe Friedrich-Wilhelm-Platz 1, 12161, Berlin, Germany": {
     "miss_at": "2026-12-27T15:20:58.977767+00:00"
-  }
+  },
+  "Goeckestraße 34B, 13055, Berlin, Germany": [
+    52.5394078,
+    13.4943731
+  ],
+  "Goeckestraße 33A, 13055, Berlin, Germany": [
+    52.5390744,
+    13.4939554
+  ],
+  "David-Friedländer-Weg 104, 13057, Berlin, Germany": [
+    52.5731235,
+    13.5620324
+  ],
+  "Hildegardstr. 5A, 10715, Berlin, Germany": [
+    52.4818051,
+    13.3227891
+  ],
+  "Hildegardstr. 5B, 10715, Berlin, Germany": [
+    52.4818194,
+    13.3206763
+  ]
 }

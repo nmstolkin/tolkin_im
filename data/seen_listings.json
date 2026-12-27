@@ -1,6 +1,5 @@
 {
   "https://www.kip.net/berlin/mieten/wohnungen/1": [
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|60|920|10367",
     "https://www.kip.net/berlin/mieten/wohnungen/1::4|102|2750|10625",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|55|1250|12209",
     "https://www.kip.net/berlin/mieten/wohnungen/1::1|29|1050|10715",
@@ -399,13 +398,10 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7606765",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7607069",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7607187",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7589535"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7589535",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7606731"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|69|1350|12557",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|61|1500|13187",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::5|116||13581",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|37|780|10627",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|78|1490|12305",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|97|2200|10245",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|50|819|13591",
@@ -801,7 +797,11 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7590705",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w6533753",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7606785",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7439023"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7439023",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7606107",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7606955",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7435083",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7605437"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -2206,7 +2206,10 @@
     "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/begehrte-lage-begehrter-grundriss-sie-sollten-schnell-sein/2589",
     "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/renovierte-3-zimmer-wohnung-in-oranienburg/2621",
     "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/erstbezug-nach-sanierung-am-stienitzsee/2502",
-    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/ihr-neues-buero-in-oranienburg/2622"
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/ihr-neues-buero-in-oranienburg/2622",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/frisch-renovierte-1-zimmer-wohnung-in-neukoelln/2715",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/attraktive-2-zimmer-wohnung-in-gesundbrunnen-mit-wbs/2714",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/frisch-renovierte-2-zimmer-wohnung-in-charlottenburg-–-wbs-erforderlich/2713"
   ],
   "https://www.degewo.de/immosuche": [
     "https://www.degewo.de/immosuche::1|45.5||köpenick",

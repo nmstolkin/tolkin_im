@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:58:12.885760+00:00",
+  "generated_at": "2026-12-27T15:22:41.483925+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 90,
@@ -998,7 +998,8 @@
       "found_at": "2026-11-06T16:08:11.487455+00:00",
       "still_listed": true,
       "alias_keys": [
-        "https://www.kip.net/berlin/mieten/wohnungen/1::5|151|2490|10119"
+        "https://www.kip.net/berlin/mieten/wohnungen/1::5|151|2490|10119",
+        "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7568931"
       ]
     },
     {
@@ -1272,12 +1273,13 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-10-26T22:36:26.521291+00:00",
-      "still_listed": true,
+      "still_listed": false,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::5|198||10117",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7593751",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::5|198||10117"
-      ]
+      ],
+      "gone_since": "2026-12-27T15:22:41.481360+00:00"
     }
   ],
   "near_misses": [
@@ -1650,13 +1652,12 @@
       "source_name": "kip.net",
       "found_at": "2026-12-19T13:42:22.222868+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
+      "still_listed": true,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::3|82|1310|14059",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7601267",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|82|1310|14059"
-      ],
-      "gone_since": "2026-12-26T14:35:04.795201+00:00"
+      ]
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|82.4|1310|14059",
@@ -2284,8 +2285,8 @@
       "samples": 4
     },
     "kip.net": {
-      "median_hours": 199.7,
-      "samples": 6
+      "median_hours": 213.6,
+      "samples": 7
     },
     "ohne-makler.net": {
       "median_hours": 152.8,

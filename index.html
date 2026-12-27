@@ -78,26 +78,25 @@ main{padding:10px 16px}
 .flag{font-size:12px;font-weight:700;border-radius:6px;padding:2px 8px;background:var(--line);color:var(--muted)}
 .flag.new{background:var(--accent);color:var(--accent-ink)}
 .flag.near{background:var(--warn-soft);color:var(--warn)}
-.price-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-.rent-figure{font-size:30px;font-weight:800;letter-spacing:-.03em;line-height:1.1}
-.rent-figure small{font-size:14px;font-weight:600;color:var(--muted);letter-spacing:0;margin-left:5px}
-.rent-sub{font-size:13px;color:var(--muted);text-align:right}
-.mieten{width:100%;border-collapse:collapse;margin:8px 0;font-size:13px;font-variant-numeric:tabular-nums}
-.mieten th{font-weight:500;color:var(--muted);text-align:left;padding:2px 0}
-.mieten td,.mieten thead th{text-align:right;padding:2px 0}
-.ms{font-size:13px;margin:6px 0 2px}
+.ort{margin:0;font-size:22px;font-weight:800;line-height:1.2;overflow-wrap:anywhere}
+.strasse{font-size:16px;margin-top:2px;overflow-wrap:anywhere}
+.eckdaten{display:flex;flex-wrap:wrap;gap:4px 22px;margin:10px 0 12px;font-size:16px}
+.eckdaten b{font-size:24px;font-weight:800;margin-right:5px;font-variant-numeric:tabular-nums}
+.ohne-miete{border-top:1px solid var(--line);padding-top:12px;font-size:18px;font-weight:700}
+.abstand{font-size:14px;font-weight:600;color:var(--warn);margin:2px 0 6px}
+.mieten{width:100%;border-collapse:collapse;margin:0 0 6px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.mieten th{font-weight:600;font-size:14px;color:var(--muted);text-align:left;padding:5px 0}
+.mieten thead th{text-align:right;padding-top:9px}
+.mieten td{text-align:right;padding:4px 0;white-space:nowrap;font-size:17px}
+.mieten tbody th{font-size:16px;color:var(--ink)}
+.mieten td.monat{font-size:24px;font-weight:800;padding-left:10px}
+.mieten td small{font-size:13px;font-weight:500;color:var(--muted);margin-right:3px}
+.ms{font-size:14px;margin:8px 0 12px}
 .ms select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px;margin:6px 6px 0 0;max-width:100%}
 .ms p{margin:6px 0 0;color:var(--muted)}
 .ms a{color:var(--accent)}
-.scale{position:relative;height:5px;border-radius:3px;background:var(--line);margin:10px 0 4px}
-.scale i{position:absolute;top:-3px;width:11px;height:11px;margin-left:-5.5px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 2px var(--card)}
-.scale.over i{background:var(--warn)}
-.scale-labels{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
-.facts{display:flex;gap:18px;margin:13px 0 9px;flex-wrap:wrap}
-.facts div{font-size:12px;color:var(--muted)}
-.facts b{display:block;font-size:16px;color:var(--ink);font-weight:700}
-.card h2{font-size:15px;font-weight:600;line-height:1.35;overflow-wrap:anywhere}
-.site{font-size:12.5px;color:var(--muted);margin-top:4px}
+.titel{margin:0;font-size:15px;font-weight:500;line-height:1.4;overflow-wrap:anywhere}
+.site{font-size:13px;color:var(--muted);margin-top:4px}
 .card-actions{display:flex;gap:8px;margin-top:14px}
 .card-actions a,.card-actions button{border:0;border-radius:11px;padding:11px 14px;font-size:14px;font-weight:600;text-align:center;text-decoration:none;background:var(--bg);color:var(--ink)}
 .card-actions a{flex:1;background:var(--accent-soft);color:var(--accent)}
@@ -641,13 +640,12 @@ function sortMatches(list){
 
 function euro(v){ return Number(v).toLocaleString('de-DE', {maximumFractionDigits:0}); }
 
-// Wo liegt die Kaltmiete in der eigenen Spanne?
-function rentScale(rent){
+// Wie weit liegt die Kaltmiete außerhalb der eigenen Spanne?
+function abstandHTML(r){
   const lo = criteria.min_rent, hi = criteria.max_rent;
-  if(!rent || !(hi > lo)) return '';
-  const pos = Math.max(0, Math.min(100, (rent - lo) / (hi - lo) * 100));
-  return `<div class="scale${rent > hi ? ' over' : ''}" aria-hidden="true"><i style="left:${pos}%"></i></div>
-    <div class="scale-labels"><span>${euro(lo)} €</span><span>${euro(hi)} €</span></div>`;
+  if(!r.kalt || !(hi > lo) || (r.kalt >= lo && r.kalt <= hi)) return '';
+  const [diff, wort] = r.kalt > hi ? [r.kalt - hi, 'über deiner Obergrenze'] : [lo - r.kalt, 'unter deiner Untergrenze'];
+  return `<div class="abstand">${r.kaltCa ? 'ca. ' : ''}${euro(Math.round(diff))} € ${wort}</div>`;
 }
 
 const NEAR_LABELS = {groesse:'Etwas zu klein', miete:'Etwas zu teuer', zimmer:'Ein Zimmer zu wenig',
@@ -655,12 +653,13 @@ const NEAR_LABELS = {groesse:'Etwas zu klein', miete:'Etwas zu teuer', zimmer:'E
 
 function mietTabelle(m){
   const r = mieten(m);
-  if(!r.kalt && !r.warm) return '';
-  const betrag = (v, ca) => v ? (ca ? 'ca. ' : '') + euro(v) + ' €' : '–';
-  const jeQm = (v, ca) => v && r.qm ? (ca ? 'ca. ' : '') + (v / r.qm).toLocaleString('de-DE', {minimumFractionDigits:2, maximumFractionDigits:2}) + ' €' : '–';
-  return `<table class="mieten"><thead><tr><td></td><th scope="col">kalt</th><th scope="col">warm</th></tr></thead>
-    <tbody><tr><th scope="row">Miete</th><td>${betrag(r.kalt, r.kaltCa)}</td><td>${betrag(r.warm, r.warmCa)}</td></tr>
-    <tr><th scope="row">je m²</th><td>${jeQm(r.kalt, r.kaltCa)}</td><td>${jeQm(r.warm, r.warmCa)}</td></tr></tbody></table>`;
+  if(!r.kalt && !r.warm) return '<div class="ohne-miete">Miete auf Anfrage</div>';
+  const ca = geschaetzt => geschaetzt ? '<small>ca.</small>' : '';
+  const zeile = (name, v, geschaetzt) => `<tr><th scope="row">${name}</th>
+    <td class="monat">${v ? ca(geschaetzt) + euro(v) + ' €' : '–'}</td>
+    <td>${v && r.qm ? ca(geschaetzt) + zweiStellen(v / r.qm) + ' €' : '–'}</td></tr>`;
+  return `<table class="mieten"><thead><tr><td></td><th scope="col">pro Monat</th><th scope="col">je m²</th></tr></thead>
+    <tbody>${zeile('Kalt', r.kalt, r.kaltCa)}${zeile('Warm', r.warm, r.warmCa)}</tbody></table>`;
 }
 
 const MS_KEY = 'immo-watcher-mietspiegel';
@@ -713,31 +712,24 @@ function cardHTML(m){
     m.miss_reason ? `<span class="flag near">${esc(NEAR_LABELS[m.miss_reason] || m.miss_reason)}</span>` : '',
   ].join('');
 
-  const cold = m.rent || m.rent_kalt_geschaetzt;
-  const price = m.rent
-    ? `<div class="rent-figure">${euro(m.rent)} €<small>kalt</small></div>`
-    : m.rent_warm
-    ? `<div class="rent-figure">${euro(m.rent_warm)} €<small>warm</small></div>`
-    : `<div class="rent-figure">–<small>Miete auf Anfrage</small></div>`;
-
-  const place = [m.district, m.plz].filter(Boolean).join(' ');
-  const facts = [
+  const bezirk = [m.district, m.plz].filter(Boolean).join(' ');
+  const eckdaten = [
+    m.size_qm ? `<div><b>${esc(Math.round(m.size_qm))}</b>m²</div>` : '',
     m.rooms ? `<div><b>${esc(String(m.rooms).replace('.', ','))}</b>Zimmer</div>` : '',
-    m.size_qm ? `<div><b>${esc(Math.round(m.size_qm))} m²</b>Fläche</div>` : '',
-    place ? `<div><b>${esc(place)}</b>${m.street ? esc(m.street) : 'Lage'}</div>` : '',
-    m.frei_ab ? `<div><b>${esc(m.frei_ab)}</b>frei ab</div>` : '',
+    m.frei_ab ? `<div>frei ab ${esc(m.frei_ab)}</div>` : '',
   ].join('');
   const also = (m.also_on && m.also_on.length) ? `, auch bei ${m.also_on.join(', ')}` : '';
 
   return `
     <article class="card${gone ? ' card-gone' : ''}" data-key="${esc(m.key)}">
       ${flags ? `<div class="flags">${flags}</div>` : ''}
-      <div class="price-row">${price}</div>
-      ${rentScale(cold)}
+      <h2 class="ort">${esc(bezirk || m.street || 'Lage nicht angegeben')}</h2>
+      ${bezirk && m.street ? `<div class="strasse">${esc(m.street)}</div>` : ''}
+      <div class="eckdaten">${eckdaten}</div>
       ${mietTabelle(m)}
+      ${abstandHTML(mieten(m))}
       ${mietspiegelHTML(m)}
-      <div class="facts">${facts}</div>
-      <h2>${esc(m.title || 'Wohnungsinserat')}</h2>
+      <p class="titel">${esc(m.title || 'Wohnungsinserat')}</p>
       <div class="site">${esc((m.source_name || '') + also)}${m.found_at ? ', ' + relTime(m.found_at) + ' gefunden' : ''}</div>
       <div class="card-actions">
         <a href="${link}" target="_blank" rel="noopener">Inserat öffnen</a>

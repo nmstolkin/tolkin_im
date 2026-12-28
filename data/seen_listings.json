@@ -1,7 +1,5 @@
 {
   "https://www.kip.net/berlin/mieten/wohnungen/1": [
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|29|1050|10715",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|74|1924|13187",
     "https://www.kip.net/berlin/mieten/wohnungen/1::3|80|2100|14197",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|38|850|12157",
     "https://www.kip.net/berlin/mieten/wohnungen/1::5|172|3230|13156",
@@ -399,13 +397,11 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7589535",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7606731",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7607211",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7151087"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7151087",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7607423",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::4|102|2750|10625"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|55|938|12555",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|52|1250|10119",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|35|1208|12163",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|58|1200|13055",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|95|1442|12555",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|62|2170|12163",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|87|1740|12459",
@@ -801,7 +797,11 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7605437",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7606673",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7602275",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7432367"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7432367",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7609505",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7606765",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7602707",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7541689"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -867,13 +867,6 @@
     "https://www.core-berlin.de/vermietung::https://www.core-berlin.de/candidates/public/expose/c06f0044-dbd2-4a0a-81c9-cc32231ec2f8"
   ],
   "https://inberlinwohnen.de/wohnungsfinder/": [
-    "https://inberlinwohnen.de/wohnungsfinder/::2|46.6|370.7|12557",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|47.3|388.4|13059",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|41|287|10315",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|41|602.7|10315",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|55|907.5|10315",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|49|343|10315",
-    "https://inberlinwohnen.de/wohnungsfinder/::3|84|1201.2|10315",
     "https://inberlinwohnen.de/wohnungsfinder/::1|42.0|325.0|13059",
     "https://inberlinwohnen.de/wohnungsfinder/::2|65.4|657.2|12249",
     "https://inberlinwohnen.de/wohnungsfinder/::3|65.5|655.5|12587",
@@ -1266,7 +1259,14 @@
     "https://inberlinwohnen.de/wohnungsfinder/::1|49|735|13055",
     "https://inberlinwohnen.de/wohnungsfinder/::2|57|855|13055",
     "https://inberlinwohnen.de/wohnungsfinder/::2|62.1|581.7|13469",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|58.8|550.4|13469"
+    "https://inberlinwohnen.de/wohnungsfinder/::2|58.8|550.4|13469",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|82|1230|13055",
+    "https://inberlinwohnen.de/wohnungsfinder/::1|23.2|380|13437",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|75.9|1109.6|10437",
+    "https://inberlinwohnen.de/wohnungsfinder/::1|22.1|322.3|10178",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|71.5|475.1|12681",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|60.6|557.5|13055",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|60.8|561.3|13597"
   ],
   "https://www.wbm.de/wohnungen-berlin/angebote/": [
     "https://www.wbm.de/wohnungen-berlin/angebote/::4|99.0||10179",
@@ -1828,7 +1828,10 @@
     "https://www.grandcityproperty.de/wohnung-berlin::https://www.grandcityproperty.de/mieten/wohnungssuche/potsdam/benzstrasse-9/6020_01273_002_0021",
     "https://www.grandcityproperty.de/wohnung-berlin::https://www.grandcityproperty.de/mieten/wohnungssuche/berlin/marzahner-chaussee-5/6002_00231_001_0006",
     "https://www.grandcityproperty.de/wohnung-berlin::https://www.grandcityproperty.de/mieten/wohnungssuche/berlin/kurfurstendamm-69/8888_20707_069_0002",
-    "https://www.grandcityproperty.de/wohnung-berlin::https://www.grandcityproperty.de/mieten/wohnungssuche/berlin/prinzenallee-21/5005_00013_001_0028"
+    "https://www.grandcityproperty.de/wohnung-berlin::https://www.grandcityproperty.de/mieten/wohnungssuche/berlin/prinzenallee-21/5005_00013_001_0028",
+    "https://www.grandcityproperty.de/wohnung-berlin::https://www.grandcityproperty.de/mieten/wohnungssuche/rudersdorf-bei-berlin/neue-vogelsdorfer-strasse-7/5052_00702_034_0389",
+    "https://www.grandcityproperty.de/wohnung-berlin::https://www.grandcityproperty.de/mieten/wohnungssuche/rudersdorf-bei-berlin/neue-vogelsdorfer-strasse-40/5052_00702_031_0368",
+    "https://www.grandcityproperty.de/wohnung-berlin::https://www.grandcityproperty.de/mieten/wohnungssuche/rangsdorf/wolgaster-strasse-4/5040_00322_002_0022"
   ],
   "https://www.hausverwaltung-bauriedel.de/de/wohungen-mieten.php": [
     "https://www.hausverwaltung-bauriedel.de/de/wohungen-mieten.php::1.5|||mahlsdorf",
@@ -1984,7 +1987,9 @@
     "https://www.kfh-hv.de/mieten/wohnen/::https://www.kfh-hv.de/candidates/public/expose/c883851a-b133-4e24-b2ed-4891affe7ab1",
     "https://www.kfh-hv.de/mieten/wohnen/::https://www.kfh-hv.de/candidates/public/expose/5b20801e-6d58-4b31-a45d-aea27e6ac42e",
     "https://www.kfh-hv.de/mieten/wohnen/::https://www.kfh-hv.de/candidates/public/expose/f7d88bc3-69fc-4238-b62a-02bc22d54be9",
-    "https://www.kfh-hv.de/mieten/wohnen/::https://www.kfh-hv.de/candidates/public/expose/46f6a959-2cba-40be-becf-e924fc4088f9"
+    "https://www.kfh-hv.de/mieten/wohnen/::https://www.kfh-hv.de/candidates/public/expose/46f6a959-2cba-40be-becf-e924fc4088f9",
+    "https://www.kfh-hv.de/mieten/wohnen/::1|18.2||zentrum",
+    "https://www.kfh-hv.de/mieten/wohnen/::1|31.8||zentrum"
   ],
   "https://www.goodlifeimmobilien.de/wohnungsangebote": [],
   "https://www.ivd24immobilien.de/search-photon/?osm_id=62422&osm_key=place&osm_value=city&osm_postcode=&osm_lat=52.5170365&osm_long=13.3888599&nutzungsart_id=&vermarktungsart_id=10000000010&64c7e73484b8c=Berlin&search_term=Berlin&objektart_id=2&anzahl_zimmer=&preis_bis=&groesse_ab=&radius=0": [],
@@ -2044,7 +2049,8 @@
     "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/mitten-drin-statt-nur-dabei-interessante-35-zi-dg-82-0803710005",
     "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/schoen-hier-zu-wohnen-82-1179200010",
     "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/schoen-hier-zu-wohnen-82-0421990019",
-    "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/schoene-wohnung-individuelles-1-zimmer-single-appartment-82-1016280002"
+    "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/schoene-wohnung-individuelles-1-zimmer-single-appartment-82-1016280002",
+    "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/moderne-grosszuegige-3-zi-wohnung-82-1016430007"
   ],
   "https://progenea-berlin.de/immobilien-mieten/": [],
   "https://www.livinginberlin.de/angebote/mieten": [
@@ -2491,7 +2497,8 @@
     "https://www.beckerundkries.de/mietende/angebote-wohnen/::https://www.beckerundkries.de/expose/268340",
     "https://www.beckerundkries.de/mietende/angebote-wohnen/::https://www.beckerundkries.de/expose/268365",
     "https://www.beckerundkries.de/mietende/angebote-wohnen/::https://www.beckerundkries.de/expose/268382",
-    "https://www.beckerundkries.de/mietende/angebote-wohnen/::https://www.beckerundkries.de/expose/269090"
+    "https://www.beckerundkries.de/mietende/angebote-wohnen/::https://www.beckerundkries.de/expose/269090",
+    "https://www.beckerundkries.de/mietende/angebote-wohnen/::https://www.beckerundkries.de/expose/269117"
   ],
   "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6": [
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|||13589",
@@ -2542,7 +2549,8 @@
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::2.1|54|396|12619",
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|61|396|12619",
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::https://www.berlinovo.de/de/wohnung-id/3038-2013-59",
-    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::https://www.berlinovo.de/de/wohnung-id/3015-2062-37"
+    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::https://www.berlinovo.de/de/wohnung-id/3015-2062-37",
+    "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::https://www.berlinovo.de/de/wohnung-id/3011-2203-52"
   ],
   "https://imw-wus.de/": [
     "https://imw-wus.de/::4|121|2900|10707",
@@ -2827,7 +2835,8 @@
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6020-32563-0103-0102",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6020-32563-0104-0202",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-73710-0203-0100",
-    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-77905-0104-0020"
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-77905-0104-0020",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00324-0101-0017"
   ],
   "https://www.wegner-immoconsult.de/vermietung": [],
   "https://ar-immobilien.de/immobilienangebote.html": [],
@@ -3573,7 +3582,22 @@
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-24035-55.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-27695-109.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20704-150.html",
-    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-31120-16.html"
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-31120-16.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-26138-5.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-26138-6.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20778-11.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20778-136.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20778-169.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20778-179.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20778-181.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-14578-118.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-14578-225.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10236-47.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-14001-15.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10560-135.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10238-109.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20600-127.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-12739-27.html"
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/58427637": [
     "https://portal.immobilienscout24.de/ergebnisliste/58427637::2|106|1500|hermsdorf",
@@ -3583,7 +3607,6 @@
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/25476741": [],
   "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/": [
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|68.7||10317",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|47.4||13403",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1.5|39.6||10318",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::4|111||10249",
@@ -3982,7 +4005,8 @@
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/312843",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/283761",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/284726",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/405471"
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/405471",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/448580"
   ],
   "https://www.flatbee.de/wohnung-mieten-berlin": [
     "https://www.flatbee.de/wohnung-mieten-berlin::2||552|10967",
@@ -4249,7 +4273,8 @@
     "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/1-zimmerwohnung-am-weigandufer-89-1443280007",
     "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/frisch-saniert-89-1678920002",
     "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/ab-sofort-verfuegbar-89-1678820008",
-    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/ab-sofort-verfuegbar-89-1703340001"
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/ab-sofort-verfuegbar-89-1703340001",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/nachmieter-zu-ende-januar-gesucht-89-1500240008"
   ],
   "https://heimstaden.de/": [],
   "https://www.covivio.immo/wohnen/immobilie-finden/": [
@@ -5984,7 +6009,8 @@
     "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/stilvolle-2-zimmer-wohnung-mit-besonders-grossem-balkon",
     "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/grosszuegige-4-zimmer-mit-herrlichem-blick-ueber-erfurt",
     "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/inkl-umzugsbonus-moderne-3-zimmer-wohnung-mit-dachterrasse",
-    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/drei-zimmer-ein-echtes-hausgefuehl-townhouse-in-koenigs-wusterhausen"
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/drei-zimmer-ein-echtes-hausgefuehl-townhouse-in-koenigs-wusterhausen",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/ihr-neues-zuhause-im-prinzenviertel-stilvolle-2-zimmer-wohnung-mit-balkon-in-karlshorst"
   ],
   "https://www.allod.de/angebote": [
     "https://www.allod.de/angebote::u:2|59.6|14480",

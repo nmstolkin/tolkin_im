@@ -1322,5 +1322,24 @@
   "Hildegardstr. 5B, 10715, Berlin, Germany": [
     52.4818194,
     13.3206763
+  ],
+  "Weißenstadter Ring 4a, 13581, Berlin, Germany": [
+    52.5317201,
+    13.1601888
+  ],
+  "Gärtnerstraße 11, 13055, Berlin, Germany": [
+    52.5463949,
+    13.5014655
+  ],
+  "Oldenburger Allee, Berlin, Germany": {
+    "miss_at": "2026-12-28T15:35:18.849968+00:00"
+  },
+  "Goeckestraße 33 A, 13055, Berlin, Germany": [
+    52.5390744,
+    13.4939554
+  ],
+  "Goeckestraße 34 B, 13055, Berlin, Germany": [
+    52.5394078,
+    13.4943731
   ]
 }

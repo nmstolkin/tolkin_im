@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-27T17:50:39.273184+00:00",
+  "generated_at": "2026-12-28T15:43:36.462714+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
     "min_rent": 1000,
-    "max_rent": 3299,
+    "max_rent": 2500,
     "areas": [
       "mitte",
       "prenzlauer_berg",
@@ -254,10 +254,11 @@
       "rent_warm": 2028.8,
       "rent_kalt_geschaetzt": 1761,
       "frei_ab": "01.12.2026",
-      "still_listed": true,
+      "still_listed": false,
       "alias_keys": [
         "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|89.1||10439"
-      ]
+      ],
+      "gone_since": "2026-12-28T15:43:36.458192+00:00"
     },
     {
       "key": "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::3||2011|10115",
@@ -401,7 +402,8 @@
       "site_url": "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html",
       "source_name": "plaza-immobilien.de",
       "found_at": "2026-12-02T05:10:25.904917+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-28T15:43:36.458192+00:00"
     },
     {
       "key": "https://www.adler-group.com/suche/wohnung::3|92.5|1276|10559",
@@ -656,8 +658,7 @@
       "site_url": "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html",
       "source_name": "plaza-immobilien.de",
       "found_at": "2026-11-18T13:36:39.322375+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-27T13:58:12.881241+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.habitare-immobilien.de/angebote::3|88.5|1699|10178",
@@ -1060,12 +1061,11 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-11-06T16:08:11.487455+00:00",
-      "still_listed": false,
+      "still_listed": true,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::5|151|2490|10119",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7568931"
-      ],
-      "gone_since": "2026-12-27T17:50:39.270261+00:00"
+      ]
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|120.7||10179",
@@ -1338,16 +1338,54 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-10-26T22:36:26.521291+00:00",
-      "still_listed": false,
+      "still_listed": true,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::5|198||10117",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7593751",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::5|198||10117"
-      ],
-      "gone_since": "2026-12-27T15:22:41.481360+00:00"
+      ]
     }
   ],
   "near_misses": [
+    {
+      "key": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00324-0101-0017",
+      "title": "3 Zimmer in zentraler Lage",
+      "rooms": 3,
+      "size_qm": 75.9,
+      "rent": null,
+      "price_per_sqm": 16.4,
+      "district": "Prenzlauer Berg",
+      "plz": "10437",
+      "street": "Pappelallee 86",
+      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00324-0101-0017",
+      "site_url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung",
+      "source_name": "gewobag.de",
+      "found_at": "2026-12-28T15:29:19.187789+00:00",
+      "rent_warm": 1469.58,
+      "rent_kalt_geschaetzt": 1242,
+      "frei_ab": "01.12.2026",
+      "miss_reason": "groesse",
+      "still_listed": true
+    },
+    {
+      "key": "https://inberlinwohnen.de/wohnungsfinder/::3|75.9|1109.6|10437",
+      "title": "Pappelallee 86, 10437 Pankow",
+      "rooms": 3,
+      "size_qm": 75.9,
+      "rent": 1109.58,
+      "price_per_sqm": 14.6,
+      "district": "Pankow",
+      "plz": "10437",
+      "street": "Pappelallee 86",
+      "url": "https://inberlinwohnen.de/wohnungsfinder/",
+      "site_url": "https://inberlinwohnen.de/wohnungsfinder/",
+      "source_name": "inberlinwohnen.de",
+      "found_at": "2026-12-28T15:23:53.239749+00:00",
+      "rent_warm": 1469.58,
+      "frei_ab": "01.12.2026",
+      "miss_reason": "groesse",
+      "still_listed": true
+    },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::https://www.immobilie1.de/10117-berlin-mitte-ortsteil-wohnung-besondere-4-zimmer-wohnung-mit-ca-141m2-ebk-und-tollem-balkon-mit-weitblick-in-berlin-mitte-33112095",
       "title": "Besondere 4 Zimmer Wohnung mit ca. 141m², EBK und tollem Balkon mit Weitblick in Berlin-Mitte!",
@@ -2178,10 +2216,11 @@
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-23T19:51:38.991470+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": true,
+      "still_listed": false,
       "alias_keys": [
         "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::5|550||friedrichshain"
-      ]
+      ],
+      "gone_since": "2026-12-28T15:43:36.458438+00:00"
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|96.3||10179",
@@ -2370,7 +2409,7 @@
   ],
   "time_online": {
     "plaza-immobilien.de": {
-      "median_hours": 647.7,
+      "median_hours": 634.6,
       "samples": 3
     },
     "immobilie1.de": {
@@ -2381,9 +2420,13 @@
       "median_hours": 16.2,
       "samples": 4
     },
+    "gewobag.de": {
+      "median_hours": 130.7,
+      "samples": 2
+    },
     "kip.net": {
-      "median_hours": 477.9,
-      "samples": 8
+      "median_hours": 199.7,
+      "samples": 6
     },
     "ohne-makler.net": {
       "median_hours": 152.8,

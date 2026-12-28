@@ -1,8 +1,5 @@
 {
   "https://www.kip.net/berlin/mieten/wohnungen/1": [
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|80|2100|14197",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|38|850|12157",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::5|172|3230|13156",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|52||12279",
     "https://www.kip.net/berlin/mieten/wohnungen/1::1|20|450|12489",
     "https://www.kip.net/berlin/mieten/wohnungen/1::1|31|600|10789",
@@ -399,7 +396,10 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7607211",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7151087",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7607423",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::4|102|2750|10625"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::4|102|2750|10625",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7573067",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7609505",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7432367"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|95|1442|12555",
@@ -867,12 +867,6 @@
     "https://www.core-berlin.de/vermietung::https://www.core-berlin.de/candidates/public/expose/c06f0044-dbd2-4a0a-81c9-cc32231ec2f8"
   ],
   "https://inberlinwohnen.de/wohnungsfinder/": [
-    "https://inberlinwohnen.de/wohnungsfinder/::1|42.0|325.0|13059",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|65.4|657.2|12249",
-    "https://inberlinwohnen.de/wohnungsfinder/::3|65.5|655.5|12587",
-    "https://inberlinwohnen.de/wohnungsfinder/::4|88.4|1031.6|13507",
-    "https://inberlinwohnen.de/wohnungsfinder/::3|68.6|526.3|10409",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|65.5|702.9|12249",
     "https://inberlinwohnen.de/wohnungsfinder/::4|75.2|490.7|10319",
     "https://inberlinwohnen.de/wohnungsfinder/::2|55.9|455.6|12689",
     "https://inberlinwohnen.de/wohnungsfinder/::2|69.5|1209.3|10829",
@@ -1266,7 +1260,13 @@
     "https://inberlinwohnen.de/wohnungsfinder/::1|22.1|322.3|10178",
     "https://inberlinwohnen.de/wohnungsfinder/::3|71.5|475.1|12681",
     "https://inberlinwohnen.de/wohnungsfinder/::3|60.6|557.5|13055",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|60.8|561.3|13597"
+    "https://inberlinwohnen.de/wohnungsfinder/::2|60.8|561.3|13597",
+    "https://inberlinwohnen.de/wohnungsfinder/::4|78.4|550.5|13055",
+    "https://inberlinwohnen.de/wohnungsfinder/::4|75.9|556.9|13055",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|58.6|466.1|13055",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|62.9|549.1|13593",
+    "https://inberlinwohnen.de/wohnungsfinder/::2.5|75.9|645.0|13593",
+    "https://inberlinwohnen.de/wohnungsfinder/::4|86.7|781.9|10409"
   ],
   "https://www.wbm.de/wohnungen-berlin/angebote/": [
     "https://www.wbm.de/wohnungen-berlin/angebote/::4|99.0||10179",
@@ -2836,7 +2836,10 @@
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/6020-32563-0104-0202",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-73710-0203-0100",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-77905-0104-0020",
-    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00324-0101-0017"
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00324-0101-0017",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|62.9||13593",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|75.9||13593",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::4|86.7||10409"
   ],
   "https://www.wegner-immoconsult.de/vermietung": [],
   "https://ar-immobilien.de/immobilienangebote.html": [],
@@ -3607,7 +3610,6 @@
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/25476741": [],
   "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/": [
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|47.4||13403",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1.5|39.6||10318",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::4|111||10249",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1|40||10717",
@@ -4006,7 +4008,8 @@
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/283761",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/284726",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/405471",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/448580"
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/448580",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/501709"
   ],
   "https://www.flatbee.de/wohnung-mieten-berlin": [
     "https://www.flatbee.de/wohnung-mieten-berlin::2||552|10967",
@@ -4238,7 +4241,8 @@
     "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/71a86925-zimmerstra-e-94-berlin-10117",
     "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/9ddd0de7-zimmerstra-e-96-berlin-10117",
     "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/c622aa47-zimmerstra-e-92-berlin-10117",
-    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/1b01e23f-zimmerstra-e-94-berlin-10117"
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/1b01e23f-zimmerstra-e-94-berlin-10117",
+    "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/320397f7-elsenstra-e-berlin-12059"
   ],
   "https://www.wohnungssuche-berlin.net/provisionsfrei.html": [
     "https://www.wohnungssuche-berlin.net/provisionsfrei.html::3|70||12555",

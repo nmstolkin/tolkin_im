@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:11:16.102191+00:00",
+  "generated_at": "2026-12-28T18:21:13.097073+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -117,7 +117,8 @@
       "found_at": "2026-12-26T11:48:17.867623+00:00",
       "rent_warm": 3300,
       "rent_kalt_geschaetzt": 2901,
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-28T18:21:13.093302+00:00"
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/3fed4ef5-0b10-5eea-9da7-7b170e9ee2a5",
@@ -1061,11 +1062,12 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-11-06T16:08:11.487455+00:00",
-      "still_listed": true,
+      "still_listed": false,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::5|151|2490|10119",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7568931"
-      ]
+      ],
+      "gone_since": "2026-12-28T18:21:13.093302+00:00"
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|120.7||10179",
@@ -1384,7 +1386,8 @@
       "rent_warm": 1469.58,
       "frei_ab": "01.12.2026",
       "miss_reason": "groesse",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2026-12-28T18:21:13.093548+00:00"
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::https://www.immobilie1.de/10117-berlin-mitte-ortsteil-wohnung-besondere-4-zimmer-wohnung-mit-ca-141m2-ebk-und-tollem-balkon-mit-weitblick-in-berlin-mitte-33112095",
@@ -1945,13 +1948,12 @@
       "source_name": "kip.net",
       "found_at": "2026-12-16T03:19:09.326752+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
+      "still_listed": true,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::4|99|1432|14059",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7598621",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|99|1432|14059"
-      ],
-      "gone_since": "2026-12-27T13:58:12.881492+00:00"
+      ]
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|80||10439",
@@ -2408,6 +2410,10 @@
     }
   ],
   "time_online": {
+    "engelvoelkers.com": {
+      "median_hours": 513.7,
+      "samples": 12
+    },
     "plaza-immobilien.de": {
       "median_hours": 634.6,
       "samples": 3
@@ -2425,8 +2431,8 @@
       "samples": 2
     },
     "kip.net": {
-      "median_hours": 199.7,
-      "samples": 6
+      "median_hours": 213.6,
+      "samples": 7
     },
     "ohne-makler.net": {
       "median_hours": 152.8,
@@ -2447,10 +2453,6 @@
     "habitare-immobilien.de": {
       "median_hours": 499.8,
       "samples": 3
-    },
-    "engelvoelkers.com": {
-      "median_hours": 554.0,
-      "samples": 11
     },
     "caseaberlino.com": {
       "median_hours": 45.3,

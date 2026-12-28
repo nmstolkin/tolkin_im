@@ -1,7 +1,5 @@
 {
   "https://www.kip.net/berlin/mieten/wohnungen/1": [
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|52||12279",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|20|450|12489",
     "https://www.kip.net/berlin/mieten/wohnungen/1::1|31|600|10789",
     "https://www.kip.net/berlin/mieten/wohnungen/1::1|48|840|10318",
     "https://www.kip.net/berlin/mieten/wohnungen/1::3|82|1990|10707",
@@ -399,11 +397,11 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::4|102|2750|10625",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7573067",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7609505",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7432367"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7432367",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7592851",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7609481"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|95|1442|12555",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|62|2170|12163",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|87|1740|12459",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|16|600|10589",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|106|1950|12587",
@@ -801,7 +799,9 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7609505",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7606765",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7602707",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7541689"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7541689",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7605271",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7592967"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -1989,7 +1989,8 @@
     "https://www.kfh-hv.de/mieten/wohnen/::https://www.kfh-hv.de/candidates/public/expose/f7d88bc3-69fc-4238-b62a-02bc22d54be9",
     "https://www.kfh-hv.de/mieten/wohnen/::https://www.kfh-hv.de/candidates/public/expose/46f6a959-2cba-40be-becf-e924fc4088f9",
     "https://www.kfh-hv.de/mieten/wohnen/::1|18.2||zentrum",
-    "https://www.kfh-hv.de/mieten/wohnen/::1|31.8||zentrum"
+    "https://www.kfh-hv.de/mieten/wohnen/::1|31.8||zentrum",
+    "https://www.kfh-hv.de/mieten/wohnen/::https://www.kfh-hv.de/candidates/public/expose/caa00da9-a392-487c-9b79-b06aa242d7be"
   ],
   "https://www.goodlifeimmobilien.de/wohnungsangebote": [],
   "https://www.ivd24immobilien.de/search-photon/?osm_id=62422&osm_key=place&osm_value=city&osm_postcode=&osm_lat=52.5170365&osm_long=13.3888599&nutzungsart_id=&vermarktungsart_id=10000000010&64c7e73484b8c=Berlin&search_term=Berlin&objektart_id=2&anzahl_zimmer=&preis_bis=&groesse_ab=&radius=0": [],
@@ -2498,7 +2499,15 @@
     "https://www.beckerundkries.de/mietende/angebote-wohnen/::https://www.beckerundkries.de/expose/268365",
     "https://www.beckerundkries.de/mietende/angebote-wohnen/::https://www.beckerundkries.de/expose/268382",
     "https://www.beckerundkries.de/mietende/angebote-wohnen/::https://www.beckerundkries.de/expose/269090",
-    "https://www.beckerundkries.de/mietende/angebote-wohnen/::https://www.beckerundkries.de/expose/269117"
+    "https://www.beckerundkries.de/mietende/angebote-wohnen/::https://www.beckerundkries.de/expose/269117",
+    "https://www.beckerundkries.de/mietende/angebote-wohnen/::https://www.beckerundkries.de/expose/270040",
+    "https://www.beckerundkries.de/mietende/angebote-wohnen/::https://www.beckerundkries.de/expose/270080",
+    "https://www.beckerundkries.de/mietende/angebote-wohnen/::https://www.beckerundkries.de/expose/270123",
+    "https://www.beckerundkries.de/mietende/angebote-wohnen/::https://www.beckerundkries.de/expose/270159",
+    "https://www.beckerundkries.de/mietende/angebote-wohnen/::https://www.beckerundkries.de/expose/270190",
+    "https://www.beckerundkries.de/mietende/angebote-wohnen/::https://www.beckerundkries.de/expose/270215",
+    "https://www.beckerundkries.de/mietende/angebote-wohnen/::https://www.beckerundkries.de/expose/270249",
+    "https://www.beckerundkries.de/mietende/angebote-wohnen/::https://www.beckerundkries.de/expose/270280"
   ],
   "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6": [
     "https://www.berlinovo.de/de/wohnungen/suche?w%5B0%5D=wohungen_region%3A6::3|||13589",
@@ -3600,7 +3609,10 @@
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10560-135.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10238-109.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20600-127.html",
-    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-12739-27.html"
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-12739-27.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10236-51.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10238-47.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10560-47.html"
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/58427637": [
     "https://portal.immobilienscout24.de/ergebnisliste/58427637::2|106|1500|hermsdorf",
@@ -6014,7 +6026,8 @@
     "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/grosszuegige-4-zimmer-mit-herrlichem-blick-ueber-erfurt",
     "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/inkl-umzugsbonus-moderne-3-zimmer-wohnung-mit-dachterrasse",
     "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/drei-zimmer-ein-echtes-hausgefuehl-townhouse-in-koenigs-wusterhausen",
-    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/ihr-neues-zuhause-im-prinzenviertel-stilvolle-2-zimmer-wohnung-mit-balkon-in-karlshorst"
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/ihr-neues-zuhause-im-prinzenviertel-stilvolle-2-zimmer-wohnung-mit-balkon-in-karlshorst",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/perfekt-fuer-familien-oder-homeoffice-3-zimmer-wohnung-mit-wintergarten-und-balkon"
   ],
   "https://www.allod.de/angebote": [
     "https://www.allod.de/angebote::u:2|59.6|14480",

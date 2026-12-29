@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:20:20.686285+00:00",
+  "generated_at": "2026-12-29T22:48:09.327288+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -14,6 +14,25 @@
     ]
   },
   "matches": [
+    {
+      "key": "https://www.flatbee.de/wohnung-mieten-berlin::3|89|2450|10117",
+      "title": "Premium 3 Zimmer Wohnung... - Charlie Living",
+      "rooms": 3,
+      "size_qm": 89,
+      "rent": 2450,
+      "price_per_sqm": 27.5,
+      "district": null,
+      "plz": "10117",
+      "street": null,
+      "url": "https://www.flatbee.de/wohnung-mieten-berlin",
+      "site_url": "https://www.flatbee.de/wohnung-mieten-berlin",
+      "source_name": "flatbee.de",
+      "found_at": "2026-12-29T22:46:46.847553+00:00",
+      "alias_keys": [
+        "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/e8067bd3-zimmerstra-e-93-berlin-10117"
+      ],
+      "still_listed": true
+    },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::https://www.immobilie1.de/10117-berlin-mitte-ortsteil-wohnung-grosszugige-4-zimmer-wohnung-mit-ca-87m2-ebk-und-balkon-in-berlin-mitte-30860385",
       "title": "Großzügige 4 Zimmer Wohnung mit ca. 87m², EBK und Balkon in Berlin-Mitte!",
@@ -60,22 +79,6 @@
       "site_url": "https://www.flatbee.de/wohnung-mieten-berlin",
       "source_name": "flatbee.de",
       "found_at": "2026-12-27T17:49:09.537588+00:00",
-      "still_listed": true
-    },
-    {
-      "key": "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/e8067bd3-zimmerstra-e-93-berlin-10117",
-      "title": "Premium 3 Zimmer Wohnung",
-      "rooms": 3,
-      "size_qm": 89,
-      "rent": 2450,
-      "price_per_sqm": 27.5,
-      "district": "Berlin",
-      "plz": "10117",
-      "street": null,
-      "url": "https://www.flatbee.de/properties/property_detail/e8067bd3-Zimmerstra-e-93-Berlin-10117",
-      "site_url": "https://www.flatbee.de/wohnung-mieten-berlin",
-      "source_name": "flatbee.de",
-      "found_at": "2026-12-27T17:49:09.536782+00:00",
       "still_listed": true
     },
     {
@@ -1348,6 +1351,22 @@
     }
   ],
   "near_misses": [
+    {
+      "key": "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7439023",
+      "title": "Sanierter Altbau-Traum mit Hofzugang am Savignyplatz • 2 Bäder • unbefristet",
+      "rooms": 4,
+      "size_qm": 102,
+      "rent": 2750,
+      "price_per_sqm": 27.0,
+      "district": null,
+      "plz": "10625",
+      "street": "Savignyplatz",
+      "url": "https://www.kip.net/berlin/mieten/Wohnung_W7439023",
+      "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
+      "source_name": "kip.net",
+      "found_at": "2026-12-29T22:48:08.951948+00:00",
+      "miss_reason": "miete"
+    },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::https://www.immobilie1.de/10587-berlin-wohnung-neubauwohnung-mit-wasserblickaufzugbalkonbarrierefreitg-stellplatz-33124009",
       "title": "Neubauwohnung mit Wasserblick*Aufzug*Balkon*barrierefrei*TG-Stellplatz",

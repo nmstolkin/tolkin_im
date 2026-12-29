@@ -1363,5 +1363,9 @@
   ],
   "OLDENBURGALLE, Berlin, Germany": {
     "miss_at": "2026-12-29T16:12:30.291112+00:00"
-  }
+  },
+  "Savignyplatz, 10625, Berlin, Germany": [
+    52.5051746,
+    13.3190659
+  ]
 }

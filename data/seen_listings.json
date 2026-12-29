@@ -402,12 +402,6 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7607383"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|106|1950|12587",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|51|935|10319",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|60||10243",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|47|770|12439",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|70||12279",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|76||10245",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|126|2300|13127",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|77|1599|13125",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|29|1050|10715",
@@ -801,7 +795,13 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7605271",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7592967",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7607383",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7603051"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7603051",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7590731",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7600801",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7546851",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7598665",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7563759",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7553111"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -2390,7 +2390,10 @@
     "https://www.degewo.de/immosuche::https://www.degewo.de/immosuche/details/nachmietende-gesucht-kompaktes-neubauwohnen-mit-terrasse",
     "https://www.degewo.de/immosuche::https://www.degewo.de/immosuche/details/komfortables-wohnen-mit-service-fuer-senioren",
     "https://www.degewo.de/immosuche::https://www.degewo.de/immosuche/details/neubau-in-altglienicke-modernes-wohnen-im-gruenen-mit-wbs-180-3",
-    "https://www.degewo.de/immosuche::https://www.degewo.de/immosuche/details/neubau-in-altglienicke-modernes-wohnen-im-gruenen-mit-wbs-140-mit-besonderem-wohnbedarf"
+    "https://www.degewo.de/immosuche::https://www.degewo.de/immosuche/details/neubau-in-altglienicke-modernes-wohnen-im-gruenen-mit-wbs-140-mit-besonderem-wohnbedarf",
+    "https://www.degewo.de/immosuche::neubau in altglienicke – modernes wohnen im grünen– mit wbs 180",
+    "https://www.degewo.de/immosuche::neubau in altglienicke – modernes wohnen im grünen mit wbs 140 mit besonderem wohnbedarf",
+    "https://www.degewo.de/immosuche::https://www.degewo.de/immosuche/details/seniorenwohnen-ab-60-jahren-zu-vermieten"
   ],
   "https://www.buwog-immobilientreuhand.de/immobilien?&property_search%5Bresult_count_only%5D=true&property_search%5Bmarketing_type%5D=rent&property_search%5Bproperty_type%5D=flat&property_search%5Bminimum_total_size%5D=0&property_search%5Bmaximum_total_size%5D=241&property_search%5Bminimum_rent_price%5D=0&property_search%5Bmaximum_rent_price%5D=4165&property_search%5Bzip_code%5D=12527,12555": [],
   "https://stadtundland.de/mieten/": [
@@ -3317,7 +3320,8 @@
     "https://www.caseaberlino.com/immobilien-vermarktungsart/miete/::https://www.caseaberlino.com/immobilien/wohnung-etagenwohnung-in-berlin-mieten-cab-911/?utm_source=rss&utm_medium=rss&utm_campaign=wohnung-etagenwohnung-in-berlin-mieten-cab-911",
     "https://www.caseaberlino.com/immobilien-vermarktungsart/miete/::https://www.caseaberlino.com/immobilien/wohnen-auf-zeit-apartment-wohnen-auf-zeit-in-berlin-mieten-42-3/?utm_source=rss&utm_medium=rss&utm_campaign=wohnen-auf-zeit-apartment-wohnen-auf-zeit-in-berlin-mieten-42-3",
     "https://www.caseaberlino.com/immobilien-vermarktungsart/miete/::https://www.caseaberlino.com/immobilien/wohnen-auf-zeit-apartment-wohnen-auf-zeit-in-berlin-mieten-42-2/?utm_source=rss&utm_medium=rss&utm_campaign=wohnen-auf-zeit-apartment-wohnen-auf-zeit-in-berlin-mieten-42-2",
-    "https://www.caseaberlino.com/immobilien-vermarktungsart/miete/::https://www.caseaberlino.com/immobilien/wohnen-auf-zeit-apartment-wohnen-auf-zeit-in-berlin-mieten-42/?utm_source=rss&utm_medium=rss&utm_campaign=wohnen-auf-zeit-apartment-wohnen-auf-zeit-in-berlin-mieten-42"
+    "https://www.caseaberlino.com/immobilien-vermarktungsart/miete/::https://www.caseaberlino.com/immobilien/wohnen-auf-zeit-apartment-wohnen-auf-zeit-in-berlin-mieten-42/?utm_source=rss&utm_medium=rss&utm_campaign=wohnen-auf-zeit-apartment-wohnen-auf-zeit-in-berlin-mieten-42",
+    "https://www.caseaberlino.com/immobilien-vermarktungsart/miete/::https://www.caseaberlino.com/immobilien/wohnung-etagenwohnung-in-berlin-mieten-cab-v58/?utm_source=rss&utm_medium=rss&utm_campaign=wohnung-etagenwohnung-in-berlin-mieten-cab-v58"
   ],
   "https://schick-24.everreal.co/candidates/public/listings": [
     "https://schick-24.everreal.co/candidates/public/listings::1|40||10589",
@@ -4970,7 +4974,8 @@
     "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1331",
     "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1327",
     "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1323",
-    "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1321"
+    "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1321",
+    "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?p[obj0]=2"
   ],
   "https://fineandmine.de/immobilien/": [
     "https://fineandmine.de/immobilien/::2|65.7||10437",
@@ -5498,7 +5503,10 @@
     "https://www.neues-berlin.de/wohnen/wohnungsangebote::1|32.6||13053",
     "https://www.neues-berlin.de/wohnen/wohnungsangebote::1|32.6||13055",
     "https://www.neues-berlin.de/wohnen/wohnungsangebote::1|32.4||13053",
-    "https://www.neues-berlin.de/wohnen/wohnungsangebote::1|32.5||13053"
+    "https://www.neues-berlin.de/wohnen/wohnungsangebote::1|32.5||13053",
+    "https://www.neues-berlin.de/wohnen/wohnungsangebote::u:1||13086",
+    "https://www.neues-berlin.de/wohnen/wohnungsangebote::u:1||13053",
+    "https://www.neues-berlin.de/wohnen/wohnungsangebote::u:2||13053"
   ],
   "https://wg-solidaritaet.de/wohnen/mietangebote/": [],
   "https://www.wbv-neukoelln.de/aktuelles/wohnungsangebote.html": [],
@@ -6041,7 +6049,10 @@
     "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/inkl-umzugsbonus-moderne-3-zimmer-wohnung-mit-dachterrasse",
     "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/drei-zimmer-ein-echtes-hausgefuehl-townhouse-in-koenigs-wusterhausen",
     "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/ihr-neues-zuhause-im-prinzenviertel-stilvolle-2-zimmer-wohnung-mit-balkon-in-karlshorst",
-    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/perfekt-fuer-familien-oder-homeoffice-3-zimmer-wohnung-mit-wintergarten-und-balkon"
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/perfekt-fuer-familien-oder-homeoffice-3-zimmer-wohnung-mit-wintergarten-und-balkon",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/exklusive-4-zimmer-wohnung-mit-ebk-und-balkon",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/3-zimmer-wohnung-mit-ebk-und-balkon",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/kompakte-2-zimmer-wohnung-im-kruegelpark"
   ],
   "https://www.allod.de/angebote": [
     "https://www.allod.de/angebote::u:2|59.6|14480",

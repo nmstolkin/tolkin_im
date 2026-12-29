@@ -1,6 +1,5 @@
 {
   "https://www.kip.net/berlin/mieten/wohnungen/1": [
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|82|1990|10707",
     "https://www.kip.net/berlin/mieten/wohnungen/1::3|72|2000|10115",
     "https://www.kip.net/berlin/mieten/wohnungen/1::1|10||12209",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|56|1310|10179",
@@ -399,11 +398,10 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7592851",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7609481",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7601859",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7544639"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7544639",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7606785"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|87|1740|12459",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|16|600|10589",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|106|1950|12587",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|51|935|10319",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|60||10243",
@@ -801,7 +799,9 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7602707",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7541689",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7605271",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7592967"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7592967",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7607383",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7603051"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -867,13 +867,6 @@
     "https://www.core-berlin.de/vermietung::https://www.core-berlin.de/candidates/public/expose/c06f0044-dbd2-4a0a-81c9-cc32231ec2f8"
   ],
   "https://inberlinwohnen.de/wohnungsfinder/": [
-    "https://inberlinwohnen.de/wohnungsfinder/::2|69.5|1209.3|10829",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|40.2|345.7|10969",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|56.1|869.2|12589",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|33.7|347.8|12207",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|44.1|441.4|12207",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|57.9|1158.2|10829",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|35.2|364.4|10315",
     "https://inberlinwohnen.de/wohnungsfinder/::2|79.2|556.7|12279",
     "https://inberlinwohnen.de/wohnungsfinder/::2|33.0|363.6|13125",
     "https://inberlinwohnen.de/wohnungsfinder/::3|61.2|404.3|12627",
@@ -1266,7 +1259,14 @@
     "https://inberlinwohnen.de/wohnungsfinder/::2.5|75.9|645.0|13593",
     "https://inberlinwohnen.de/wohnungsfinder/::4|86.7|781.9|10409",
     "https://inberlinwohnen.de/wohnungsfinder/::2|58.6|410.4|10825",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|58.6|674.2|10825"
+    "https://inberlinwohnen.de/wohnungsfinder/::2|58.6|674.2|10825",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|34.1|681.5|12353",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|53.0|639.1|12555",
+    "https://inberlinwohnen.de/wohnungsfinder/::4|83.6|530.9|12439",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|50.5|498.8|10315",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|48.5|478.4|10315",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|49.4|420.3|13189",
+    "https://inberlinwohnen.de/wohnungsfinder/::1|30.4|284.5|10319"
   ],
   "https://www.wbm.de/wohnungen-berlin/angebote/": [
     "https://www.wbm.de/wohnungen-berlin/angebote/::4|99.0||10179",
@@ -2848,7 +2848,9 @@
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00324-0101-0017",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|62.9||13593",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|75.9||13593",
-    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::4|86.7||10409"
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::4|86.7||10409",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-77702-0107-1008",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01929-0501-0171"
   ],
   "https://www.wegner-immoconsult.de/vermietung": [],
   "https://ar-immobilien.de/immobilienangebote.html": [],
@@ -3438,7 +3440,8 @@
     "https://www.rbb-immo.de/Mietangebote-in-und-um-berlin.html::2|49.1||drewitz",
     "https://www.rbb-immo.de/Mietangebote-in-und-um-berlin.html::https://www.rbb-immo.de/portfolio-details/jaczostr-69-71-we-07-grosszuegige-3-zimmer-dg-maisonette-whg-in-stadtvilla.html",
     "https://www.rbb-immo.de/Mietangebote-in-und-um-berlin.html::https://www.rbb-immo.de/portfolio-details/drewitz-willy-a-kleinau-weg-4-2-zi-mit-491-m-mit-balkon.html",
-    "https://www.rbb-immo.de/Mietangebote-in-und-um-berlin.html::https://www.rbb-immo.de/portfolio-details/emserstr-43-ge-02-buero-ladenflaeche-im-eg-in-neukoelln-nahe-flugfeld-tempelhof.html"
+    "https://www.rbb-immo.de/Mietangebote-in-und-um-berlin.html::https://www.rbb-immo.de/portfolio-details/emserstr-43-ge-02-buero-ladenflaeche-im-eg-in-neukoelln-nahe-flugfeld-tempelhof.html",
+    "https://www.rbb-immo.de/Mietangebote-in-und-um-berlin.html::https://www.rbb-immo.de/portfolio-details/willy-a-kleinau-weg-4-we-22-1-zimmer-eg-wohnung-mit-ebk.html"
   ],
   "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList": [
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-11447-9.html",
@@ -3612,7 +3615,8 @@
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-12739-27.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10236-51.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10238-47.html",
-    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10560-47.html"
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10560-47.html",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20543-207.html"
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/58427637": [
     "https://portal.immobilienscout24.de/ergebnisliste/58427637::2|106|1500|hermsdorf",
@@ -3622,8 +3626,6 @@
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/25476741": [],
   "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/": [
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1.5|39.6||10318",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::4|111||10249",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1|40||10717",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|60||12555",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|54||10585",
@@ -4021,7 +4023,9 @@
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/284726",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/405471",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/448580",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/501709"
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/501709",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/g3x595",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/hf447m"
   ],
   "https://www.flatbee.de/wohnung-mieten-berlin": [
     "https://www.flatbee.de/wohnung-mieten-berlin::2||552|10967",
@@ -4290,7 +4294,11 @@
     "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/frisch-saniert-89-1678920002",
     "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/ab-sofort-verfuegbar-89-1678820008",
     "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/ab-sofort-verfuegbar-89-1703340001",
-    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/nachmieter-zu-ende-januar-gesucht-89-1500240008"
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/nachmieter-zu-ende-januar-gesucht-89-1500240008",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/wohnen-naehe-schlachtensee-89-1442250005",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/balkon-neues-bad-grosszuegiger-schnitt-nachmieter-gesucht-89-1686200002",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/1-zimmerwohnung-im-herzen-von-neukoelln-89-1658080023",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/schoen-hier-zu-wohnen-89-1695960014"
   ],
   "https://heimstaden.de/": [],
   "https://www.covivio.immo/wohnen/immobilie-finden/": [
@@ -4451,7 +4459,6 @@
     "https://www.adler-group.com/suche/wohnung::https://www.adler-group.com/expose?tx_adlereverreal_show%5baction%5d=show&tx_adlereverreal_show%5bcontroller%5d=listing&tx_adlereverreal_show%5blisting%5d=1034&chash=8500eec5884e4dccda70e93fe366c2bc#single-object-map"
   ],
   "https://www.berlinhaus.com/mietangebote/": [
-    "https://www.berlinhaus.com/mietangebote/::u:2|42.8|mi-innenstadt",
     "https://www.berlinhaus.com/mietangebote/::u:2|49.1|königstor",
     "https://www.berlinhaus.com/mietangebote/::u:1|39|bärenkämpen",
     "https://www.berlinhaus.com/mietangebote/::u:3|64.5|königstor",
@@ -4850,7 +4857,8 @@
     "https://www.berlinhaus.com/mietangebote/::u:3|60.1|mi-innenstadt",
     "https://www.berlinhaus.com/mietangebote/::u:3|58.3|königstor",
     "https://www.berlinhaus.com/mietangebote/::u:4|86.2|bärenkämpen",
-    "https://www.berlinhaus.com/mietangebote/::https://www.berlinhaus.com/immobilien/citywohnung-wird-frisch-saniert-18835c31"
+    "https://www.berlinhaus.com/mietangebote/::https://www.berlinhaus.com/immobilien/citywohnung-wird-frisch-saniert-18835c31",
+    "https://www.berlinhaus.com/mietangebote/::u:2|54.2|minden"
   ],
   "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml": [
     "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::4|141|3600|",
@@ -5133,7 +5141,8 @@
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/54ad0cdf-d402-5a0b-ab49-1e708d5d736c",
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/c323b069-f07a-5ecd-8c32-1355a247293f",
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/4a9d53a7-acde-5795-92ef-13afdeb8233e",
-    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/139d7909-a72f-5282-a518-776eb6c2458d"
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/139d7909-a72f-5282-a518-776eb6c2458d",
+    "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/a579f6b6-301b-5fc7-b0b8-a892b8765c09"
   ],
   "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg": [
     "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::6|563||prenzlauer berg",
@@ -5249,7 +5258,8 @@
     "https://www.auen-immobilien.de/objekte::https://www.auen-immobilien.de/objekte/flexible-gewerbeflaeche-mit-ca-670-m2-und-vielseitigen-nutzungsmoeglichkeiten-provisionsfrei"
   ],
   "https://moellerherm-immobilien.de/aktuelle-angebote-wohnen/": [
-    "https://moellerherm-immobilien.de/aktuelle-angebote-wohnen/::büro-, laden- or lagerfläche"
+    "https://moellerherm-immobilien.de/aktuelle-angebote-wohnen/::büro-, laden- or lagerfläche",
+    "https://moellerherm-immobilien.de/aktuelle-angebote-wohnen/::https://moellerherm-immobilien.de/immobilien/40509"
   ],
   "https://www.poeppel-immobilien.de/aktuelle-immobilien/": [],
   "https://www.saxowert.de/berlin/vermietung/wohnungen": [],
@@ -5713,7 +5723,8 @@
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::https://www.immobilie1.de/10719-berlin-wilmersdorf-wohnung-city-apartment-am-ludwigkirchplatz-33001495",
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::5|211|5050|10711",
     "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::https://www.immobilie1.de/10719-berlin-wilmersdorf-wohnung-lichtdurchflutetes-dachgeschoss-in-bestlage-33092889",
-    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::https://www.immobilie1.de/10559-berlin-wohnung-frisch-saniertes-studio-im-eg-zentral-in-moabit-inkl-einbaukuche-32773427"
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::https://www.immobilie1.de/10559-berlin-wohnung-frisch-saniertes-studio-im-eg-zentral-in-moabit-inkl-einbaukuche-32773427",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::https://www.immobilie1.de/10587-berlin-wohnung-neubauwohnung-mit-wasserblickaufzugbalkonbarrierefreitg-stellplatz-33124009"
   ],
   "https://www.immobilie1.de/immobilien/berlin/berlin-schoeneberg/wohnung/mieten": [
     "https://www.immobilie1.de/immobilien/berlin/berlin-schoeneberg/wohnung/mieten::1|43|950|10717",
@@ -5840,7 +5851,8 @@
     "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::https://www.immobilie1.de/10585-berlin-wohnung-voll-moblierte-2-zimmer-altbauwohnung-mit-balkon-und-wirtschaftsraum-32834927",
     "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::https://www.immobilie1.de/10585-berlin-wohnung-voll-moblierte-2-zimmer-altbauwohnung-mit-balkon-in-attraktiver-lage-32834921",
     "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::https://www.immobilie1.de/10707-berlin-wohnung-kurfurstendammbalconylift3-bathroomsparking-lot-opt-32521023",
-    "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::https://www.immobilie1.de/10707-berlin-wohnung-furnished-studiohouse-cumberlandlift-balconyconcierge-33022649"
+    "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::https://www.immobilie1.de/10707-berlin-wohnung-furnished-studiohouse-cumberlandlift-balconyconcierge-33022649",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::https://www.immobilie1.de/10587-berlin-wohnung-neubauwohnung-mit-wasserblickaufzugbalkonbarrierefreitg-stellplatz-33124009"
   ],
   "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten": [
     "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::5|198|4950|10117",

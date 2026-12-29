@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:44:12.599208+00:00",
+  "generated_at": "2026-12-29T10:05:54.912683+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -1340,15 +1340,35 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-10-26T22:36:26.521291+00:00",
-      "still_listed": true,
+      "still_listed": false,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::5|198||10117",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7593751",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::5|198||10117"
-      ]
+      ],
+      "gone_since": "2026-12-29T10:05:54.909608+00:00"
     }
   ],
   "near_misses": [
+    {
+      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten::https://www.immobilie1.de/10587-berlin-wohnung-neubauwohnung-mit-wasserblickaufzugbalkonbarrierefreitg-stellplatz-33124009",
+      "title": "Neubauwohnung mit Wasserblick*Aufzug*Balkon*barrierefrei*TG-Stellplatz",
+      "rooms": 3,
+      "size_qm": 98,
+      "rent": null,
+      "price_per_sqm": 23.5,
+      "district": null,
+      "plz": "10587",
+      "street": null,
+      "url": "https://www.immobilie1.de/10587-berlin-wohnung-neubauwohnung-mit-wasserblickaufzugbalkonbarrierefreitg-stellplatz-33124009",
+      "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-moabit/wohnung/mieten",
+      "source_name": "immobilie1.de",
+      "found_at": "2026-12-29T10:05:47.653565+00:00",
+      "rent_warm": 2600,
+      "rent_kalt_geschaetzt": 2306,
+      "miss_reason": "lage_unklar",
+      "still_listed": true
+    },
     {
       "key": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/1000-00324-0101-0017",
       "title": "3 Zimmer in zentraler Lage",
@@ -1812,13 +1832,12 @@
       "source_name": "kip.net",
       "found_at": "2026-12-19T13:42:22.222868+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
+      "still_listed": true,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::3|82|1310|14059",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7601267",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|82|1310|14059"
-      ],
-      "gone_since": "2026-12-27T17:50:39.270433+00:00"
+      ]
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|82.4|1310|14059",
@@ -1948,30 +1967,13 @@
       "source_name": "kip.net",
       "found_at": "2026-12-16T03:19:09.326752+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true,
+      "still_listed": false,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::4|99|1432|14059",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7598621",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|99|1432|14059"
-      ]
-    },
-    {
-      "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|80||10439",
-      "title": "Erstbezug: 3-Zimmer-Wohnung in Prenzlauer Berg",
-      "rooms": 3,
-      "size_qm": 80,
-      "rent": null,
-      "price_per_sqm": null,
-      "district": "Prenzlauer Berg",
-      "plz": "10439",
-      "street": null,
-      "url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
-      "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
-      "source_name": "ohne-makler.net",
-      "found_at": "2026-12-10T20:18:02.558500+00:00",
-      "miss_reason": "miete_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-15T04:26:41.709612+00:00"
+      ],
+      "gone_since": "2026-12-29T10:05:54.909793+00:00"
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::4|114.6||10117",
@@ -2044,44 +2046,6 @@
       "miss_reason": "groesse",
       "still_listed": false,
       "gone_since": "2026-12-16T11:04:13.909477+00:00"
-    },
-    {
-      "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|92||10557",
-      "title": "Gegenüber Innenministerium - 3-Zi. /92 m² mit großem Balkon im 4. OG",
-      "rooms": 3,
-      "size_qm": 92,
-      "rent": null,
-      "price_per_sqm": 14.9,
-      "district": "Moabit",
-      "plz": "10557",
-      "street": null,
-      "url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
-      "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
-      "source_name": "ohne-makler.net",
-      "found_at": "2026-12-08T19:41:28.141661+00:00",
-      "rent_warm": 1650,
-      "rent_kalt_geschaetzt": 1374,
-      "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-15T04:26:41.709612+00:00"
-    },
-    {
-      "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|92|1650|10557",
-      "title": "Gegenüber Innenministerium - 3-Zi. /92 m² mit großem Balkon im 4. OG",
-      "rooms": 3,
-      "size_qm": 92,
-      "rent": 1650,
-      "price_per_sqm": 17.9,
-      "district": "Berlin",
-      "plz": "10557",
-      "street": null,
-      "url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
-      "site_url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
-      "source_name": "kip.net",
-      "found_at": "2026-12-07T21:09:11.630285+00:00",
-      "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-15T04:26:41.709612+00:00"
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|105.2||10179",
@@ -2218,11 +2182,10 @@
       "source_name": "engelvoelkers.com",
       "found_at": "2026-11-23T19:51:38.991470+00:00",
       "miss_reason": "miete_unklar",
-      "still_listed": false,
+      "still_listed": true,
       "alias_keys": [
         "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::5|550||friedrichshain"
-      ],
-      "gone_since": "2026-12-28T15:43:36.458438+00:00"
+      ]
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|96.3||10179",
@@ -2431,8 +2394,8 @@
       "samples": 2
     },
     "kip.net": {
-      "median_hours": 213.6,
-      "samples": 7
+      "median_hours": 477.9,
+      "samples": 8
     },
     "ohne-makler.net": {
       "median_hours": 152.8,

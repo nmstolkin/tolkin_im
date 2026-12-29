@@ -1349,5 +1349,12 @@
   "Wandlitzstraße 24, 10318, Berlin, Germany": [
     52.4825804,
     13.5203107
+  ],
+  "Charlottenbogen, Berlin, Germany": {
+    "miss_at": "2026-12-29T10:03:25.522636+00:00"
+  },
+  "Spree / Tiergarten, Berlin, Germany": [
+    52.5170495,
+    13.3548967
   ]
 }

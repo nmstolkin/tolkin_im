@@ -1,8 +1,5 @@
 {
   "https://www.kip.net/berlin/mieten/wohnungen/1": [
-    "https://www.kip.net/berlin/mieten/wohnungen/1::3|72|2000|10115",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|10||12209",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|56|1310|10179",
     "https://www.kip.net/berlin/mieten/wohnungen/1::1|35|845|14193",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|50|1350|14052",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|46|1200|13125",
@@ -399,7 +396,10 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7609481",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7601859",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7544639",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7606785"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7606785",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7609899",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7602461",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7607383"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|106|1950|12587",
@@ -867,10 +867,6 @@
     "https://www.core-berlin.de/vermietung::https://www.core-berlin.de/candidates/public/expose/c06f0044-dbd2-4a0a-81c9-cc32231ec2f8"
   ],
   "https://inberlinwohnen.de/wohnungsfinder/": [
-    "https://inberlinwohnen.de/wohnungsfinder/::2|79.2|556.7|12279",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|33.0|363.6|13125",
-    "https://inberlinwohnen.de/wohnungsfinder/::3|61.2|404.3|12627",
-    "https://inberlinwohnen.de/wohnungsfinder/::3|88.1|1057.9|13055",
     "https://inberlinwohnen.de/wohnungsfinder/::2|54.1|533.5|13055",
     "https://inberlinwohnen.de/wohnungsfinder/::3|69.2|468.9|13055",
     "https://inberlinwohnen.de/wohnungsfinder/::2|52|832|13055",
@@ -1266,7 +1262,11 @@
     "https://inberlinwohnen.de/wohnungsfinder/::2|50.5|498.8|10315",
     "https://inberlinwohnen.de/wohnungsfinder/::2|48.5|478.4|10315",
     "https://inberlinwohnen.de/wohnungsfinder/::2|49.4|420.3|13189",
-    "https://inberlinwohnen.de/wohnungsfinder/::1|30.4|284.5|10319"
+    "https://inberlinwohnen.de/wohnungsfinder/::1|30.4|284.5|10319",
+    "https://inberlinwohnen.de/wohnungsfinder/::1|35.2|330.1|12557",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|58.7|510.0|12459",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|84.0|1214.2|12557",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|75.8|871.2|10825"
   ],
   "https://www.wbm.de/wohnungen-berlin/angebote/": [
     "https://www.wbm.de/wohnungen-berlin/angebote/::4|99.0||10179",
@@ -2850,7 +2850,8 @@
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|75.9||13593",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::4|86.7||10409",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/7100-77702-0107-1008",
-    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01929-0501-0171"
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01929-0501-0171",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|59.6||13599"
   ],
   "https://www.wegner-immoconsult.de/vermietung": [],
   "https://ar-immobilien.de/immobilienangebote.html": [],
@@ -3626,9 +3627,6 @@
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/25476741": [],
   "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/": [
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1|40||10717",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|60||12555",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|54||10585",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|56||13187",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|56||12527",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|56|1500|13187",
@@ -4025,7 +4023,10 @@
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/448580",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/501709",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/g3x595",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/hf447m"
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/hf447m",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/471716",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/2d55bv",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/285nv4"
   ],
   "https://www.flatbee.de/wohnung-mieten-berlin": [
     "https://www.flatbee.de/wohnung-mieten-berlin::2||552|10967",
@@ -5975,7 +5976,8 @@
     "https://www.caseaberlino.com/immobilien-vermarktungsart/miete/feed/::https://www.caseaberlino.com/immobilien/wohnung-etagenwohnung-in-berlin-mieten-cab-911/",
     "https://www.caseaberlino.com/immobilien-vermarktungsart/miete/feed/::https://www.caseaberlino.com/immobilien/wohnen-auf-zeit-apartment-wohnen-auf-zeit-in-berlin-mieten-42-3/",
     "https://www.caseaberlino.com/immobilien-vermarktungsart/miete/feed/::https://www.caseaberlino.com/immobilien/wohnen-auf-zeit-apartment-wohnen-auf-zeit-in-berlin-mieten-42-2/",
-    "https://www.caseaberlino.com/immobilien-vermarktungsart/miete/feed/::https://www.caseaberlino.com/immobilien/wohnen-auf-zeit-apartment-wohnen-auf-zeit-in-berlin-mieten-42/"
+    "https://www.caseaberlino.com/immobilien-vermarktungsart/miete/feed/::https://www.caseaberlino.com/immobilien/wohnen-auf-zeit-apartment-wohnen-auf-zeit-in-berlin-mieten-42/",
+    "https://www.caseaberlino.com/immobilien-vermarktungsart/miete/feed/::https://www.caseaberlino.com/immobilien/wohnung-etagenwohnung-in-berlin-mieten-cab-v58/"
   ],
   "https://www.kurtzke-immobilien.de/objektstatus/miete/feed/": [],
   "https://www.werz-werz.de/werzimmobilien/feed/": [],

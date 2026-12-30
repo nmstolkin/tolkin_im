@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:45:30.703007+00:00",
+  "generated_at": "2026-12-30T21:33:47.524387+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -14,6 +14,21 @@
     ]
   },
   "matches": [
+    {
+      "key": "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/platz-fuer-die-ganze-familie/2716",
+      "title": "Platz für die ganze Familie!",
+      "rooms": 4,
+      "size_qm": 114.02,
+      "rent": 1881,
+      "price_per_sqm": 16.5,
+      "district": "Mitte",
+      "plz": null,
+      "street": null,
+      "url": "https://www.livinginberlin.de/angebote/angebot/mieten/platz-fuer-die-ganze-familie/2716",
+      "site_url": "https://www.livinginberlin.de/angebote/mieten",
+      "source_name": "livinginberlin.de",
+      "found_at": "2026-12-30T21:31:08.041066+00:00"
+    },
     {
       "key": "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/e8067bd3-zimmerstra-e-93-berlin-10117",
       "title": "Premium 3 Zimmer Wohnung... - Charlie Living",

@@ -1,6 +1,5 @@
 {
   "https://www.kip.net/berlin/mieten/wohnungen/1": [
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|45|1300|10623",
     "https://www.kip.net/berlin/mieten/wohnungen/1::1|30|655|13591",
     "https://www.kip.net/berlin/mieten/wohnungen/1::4|173|3000|10365",
     "https://www.kip.net/berlin/mieten/wohnungen/1::5|123|1850|12683",
@@ -399,7 +398,8 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7609827",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7610337",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7610097",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7606955"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7606955",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7610401"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|75|1800|10115",
@@ -2216,7 +2216,8 @@
     "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/ihr-neues-buero-in-oranienburg/2622",
     "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/frisch-renovierte-1-zimmer-wohnung-in-neukoelln/2715",
     "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/attraktive-2-zimmer-wohnung-in-gesundbrunnen-mit-wbs/2714",
-    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/frisch-renovierte-2-zimmer-wohnung-in-charlottenburg-–-wbs-erforderlich/2713"
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/frisch-renovierte-2-zimmer-wohnung-in-charlottenburg-–-wbs-erforderlich/2713",
+    "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/platz-fuer-die-ganze-familie/2716"
   ],
   "https://www.degewo.de/immosuche": [
     "https://www.degewo.de/immosuche::1|45.5||köpenick",

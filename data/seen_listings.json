@@ -867,7 +867,6 @@
     "https://www.core-berlin.de/vermietung::https://www.core-berlin.de/candidates/public/expose/c06f0044-dbd2-4a0a-81c9-cc32231ec2f8"
   ],
   "https://inberlinwohnen.de/wohnungsfinder/": [
-    "https://inberlinwohnen.de/wohnungsfinder/::2|52|832|13055",
     "https://inberlinwohnen.de/wohnungsfinder/::4|82.3|570.0|13053",
     "https://inberlinwohnen.de/wohnungsfinder/::1|43|645|13055",
     "https://inberlinwohnen.de/wohnungsfinder/::3|69.0|480.2|10315",
@@ -1266,7 +1265,8 @@
     "https://inberlinwohnen.de/wohnungsfinder/::3|84.0|1214.2|12557",
     "https://inberlinwohnen.de/wohnungsfinder/::3|75.8|871.2|10825",
     "https://inberlinwohnen.de/wohnungsfinder/::2|51.5|476.4|12051",
-    "https://inberlinwohnen.de/wohnungsfinder/::3|71.5|1324.2|12587"
+    "https://inberlinwohnen.de/wohnungsfinder/::3|71.5|1324.2|12587",
+    "https://inberlinwohnen.de/wohnungsfinder/::2|51.7|424.5|13055"
   ],
   "https://www.wbm.de/wohnungen-berlin/angebote/": [
     "https://www.wbm.de/wohnungen-berlin/angebote/::4|99.0||10179",
@@ -3636,8 +3636,6 @@
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/25476741": [],
   "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/": [
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|56||12527",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|56|1500|13187",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1.5|40.8||13088",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|50|1500|12105",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|60|1533|10407",
@@ -4035,7 +4033,9 @@
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/471716",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/2d55bv",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/285nv4",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/495422"
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/495422",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/361338",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/299112"
   ],
   "https://www.flatbee.de/wohnung-mieten-berlin": [
     "https://www.flatbee.de/wohnung-mieten-berlin::2||552|10967",

@@ -1,7 +1,5 @@
 {
   "https://www.kip.net/berlin/mieten/wohnungen/1": [
-    "https://www.kip.net/berlin/mieten/wohnungen/1::1|30|655|13591",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::4|173|3000|10365",
     "https://www.kip.net/berlin/mieten/wohnungen/1::5|123|1850|12683",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|51|1836|12163",
     "https://www.kip.net/berlin/mieten/wohnungen/1::3|71|550|12557",
@@ -399,12 +397,11 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7610337",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7610097",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7606955",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7610401"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7610401",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7609953",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7610509"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|75|1800|10115",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|114|2069|10405",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|35|975|10439",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|82|1990|10707",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|56|1375|13187",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::6|204|2690|10318",
@@ -801,7 +798,10 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7432919",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7435711",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7439603",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7609481"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7609481",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7610337",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7609673",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7609883"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -4315,7 +4315,8 @@
     "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/15-zimmer-wohnung-im-architektenhaus-der-koepenicker-strasse-191-89-1651220065",
     "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/miet-mich-89-1697260001",
     "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/nachmieter-gesucht-89-1697560009",
-    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/saniert-und-renoviert-89-1697410023"
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/saniert-und-renoviert-89-1697410023",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/schoen-hier-zu-wohnen-89-1469800014"
   ],
   "https://heimstaden.de/": [],
   "https://www.covivio.immo/wohnen/immobilie-finden/": [
@@ -5430,7 +5431,8 @@
     "https://kensington-international.com/de/de/kaufen-mieten/immobilie-mieten::u:|165|",
     "https://kensington-international.com/de/de/kaufen-mieten/immobilie-mieten::u:|140|",
     "https://kensington-international.com/de/de/kaufen-mieten/immobilie-mieten::u:|90|",
-    "https://kensington-international.com/de/de/kaufen-mieten/immobilie-mieten::u:|20|"
+    "https://kensington-international.com/de/de/kaufen-mieten/immobilie-mieten::u:|20|",
+    "https://kensington-international.com/de/de/kaufen-mieten/immobilie-mieten::u:|109|"
   ],
   "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote": [
     "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2|58.0||14197",
@@ -6003,7 +6005,12 @@
     "https://www.caseaberlino.com/immobilien-vermarktungsart/miete/feed/::https://www.caseaberlino.com/immobilien/wohnen-auf-zeit-apartment-wohnen-auf-zeit-in-berlin-mieten-42/",
     "https://www.caseaberlino.com/immobilien-vermarktungsart/miete/feed/::https://www.caseaberlino.com/immobilien/wohnung-etagenwohnung-in-berlin-mieten-cab-v58/"
   ],
-  "https://www.kurtzke-immobilien.de/objektstatus/miete/feed/": [],
+  "https://www.kurtzke-immobilien.de/objektstatus/miete/feed/": [
+    "https://www.kurtzke-immobilien.de/objektstatus/miete/feed/::https://www.kurtzke-immobilien.de/immobilien/helles-ladenlokal-mit-bodentiefen-fenstern-ca-69-m%c2%b2-nahe-ostkreuz-in-friedrichshain/",
+    "https://www.kurtzke-immobilien.de/objektstatus/miete/feed/::https://www.kurtzke-immobilien.de/immobilien/helle-modernisierte-bueroflaeche-sehr-zentral-am-spittelmarkt-gelegen-erdgeschoss/",
+    "https://www.kurtzke-immobilien.de/objektstatus/miete/feed/::https://www.kurtzke-immobilien.de/immobilien/buero-praxisflaeche-nahe-hamburger-platz-provisionsfrei/",
+    "https://www.kurtzke-immobilien.de/objektstatus/miete/feed/::https://www.kurtzke-immobilien.de/immobilien/buero-praxisflaeche-nahe-hamburger-platz-frisch-renoviert-provisionsfrei-2/"
+  ],
   "https://www.werz-werz.de/werzimmobilien/feed/": [],
   "https://fineandmine.de/immobilien/feed/": [
     "https://fineandmine.de/immobilien/feed/::https://fineandmine.de/immobilien/wohnung-etagenwohnung-in-berlin-mieten-fam-105466/",
@@ -6070,7 +6077,17 @@
     "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/3-zimmer-wohnung-mit-ebk-und-balkon",
     "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/kompakte-2-zimmer-wohnung-im-kruegelpark",
     "https://www.mueller-merkle.de/angebote/::3|98.2|1695|10318",
-    "https://www.mueller-merkle.de/angebote/::3|98.0|1680|10318"
+    "https://www.mueller-merkle.de/angebote/::3|98.0|1680|10318",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/grosszuegige-3-zimmer-wohnung-mit-wintergarten-und-terasse",
+    "https://www.mueller-merkle.de/angebote/::4|90.8|2115|13055",
+    "https://www.mueller-merkle.de/angebote/::3|74.0|1870|13055",
+    "https://www.mueller-merkle.de/angebote/::2|51.8|1355|13055",
+    "https://www.mueller-merkle.de/angebote/::4|98.6|2210|13055",
+    "https://www.mueller-merkle.de/angebote/::2|53.9|1280|13055",
+    "https://www.mueller-merkle.de/angebote/::1|32.6|850|13055",
+    "https://www.mueller-merkle.de/angebote/::1.5|39.8|985|13055",
+    "https://www.mueller-merkle.de/angebote/::3|65.7|1530|13055",
+    "https://www.mueller-merkle.de/angebote/::2|57.5|1335|13055"
   ],
   "https://www.allod.de/angebote": [
     "https://www.allod.de/angebote::u:2|59.6|14480",

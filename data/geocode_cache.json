@@ -1375,5 +1375,15 @@
   "Strausberger Straße 9, Berlin, Germany": [
     52.5403628,
     13.4907322
+  ],
+  "George-Stephenson-StraØe 10, 10557, Berlin, Germany": {
+    "miss_at": "2026-12-31T10:54:43.835206+00:00"
+  },
+  "HeidestraØe 39, 10557, Berlin, Germany": {
+    "miss_at": "2026-12-31T10:54:45.150570+00:00"
+  },
+  "Wandlitzstraße 22, 10318, Berlin, Germany": [
+    52.4824011,
+    13.5206518
   ]
 }

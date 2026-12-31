@@ -1391,5 +1391,9 @@
   },
   "George-Stephenson-StraØe 20, 10557, Berlin, Germany": {
     "miss_at": "2026-12-31T15:09:34.331611+00:00"
-  }
+  },
+  "Berlin-Köpenick, 12559, Berlin, Germany": [
+    52.4584038,
+    13.5814834
+  ]
 }

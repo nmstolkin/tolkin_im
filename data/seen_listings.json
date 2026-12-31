@@ -1,7 +1,5 @@
 {
   "https://www.kip.net/berlin/mieten/wohnungen/1": [
-    "https://www.kip.net/berlin/mieten/wohnungen/1::5|123|1850|12683",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|51|1836|12163",
     "https://www.kip.net/berlin/mieten/wohnungen/1::3|71|550|12557",
     "https://www.kip.net/berlin/mieten/wohnungen/1::1|49|880|13359",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|56|1100|12527",
@@ -399,11 +397,11 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7606955",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7610401",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7609953",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7610509"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7610509",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7610223",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7609651"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|82|1990|10707",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|56|1375|13187",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::6|204|2690|10318",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|101|2190|10179",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|65|1350|13585",
@@ -801,7 +799,9 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7609481",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7610337",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7609673",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7609883"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7609883",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7438755",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7437283"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -867,7 +867,6 @@
     "https://www.core-berlin.de/vermietung::https://www.core-berlin.de/candidates/public/expose/c06f0044-dbd2-4a0a-81c9-cc32231ec2f8"
   ],
   "https://inberlinwohnen.de/wohnungsfinder/": [
-    "https://inberlinwohnen.de/wohnungsfinder/::4|82.3|570.0|13053",
     "https://inberlinwohnen.de/wohnungsfinder/::1|43|645|13055",
     "https://inberlinwohnen.de/wohnungsfinder/::3|69.0|480.2|10315",
     "https://inberlinwohnen.de/wohnungsfinder/::4|83.8|1381.9|13587",
@@ -1266,7 +1265,8 @@
     "https://inberlinwohnen.de/wohnungsfinder/::3|75.8|871.2|10825",
     "https://inberlinwohnen.de/wohnungsfinder/::2|51.5|476.4|12051",
     "https://inberlinwohnen.de/wohnungsfinder/::3|71.5|1324.2|12587",
-    "https://inberlinwohnen.de/wohnungsfinder/::2|51.7|424.5|13055"
+    "https://inberlinwohnen.de/wohnungsfinder/::2|51.7|424.5|13055",
+    "https://inberlinwohnen.de/wohnungsfinder/::3|74|525.4|13055"
   ],
   "https://www.wbm.de/wohnungen-berlin/angebote/": [
     "https://www.wbm.de/wohnungen-berlin/angebote/::4|99.0||10179",
@@ -1605,7 +1605,14 @@
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/spring-tower-exklusives-3-zimmer-penthouse-mit-zwei-loggien-und-luxus-feeling",
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/own-your-style-stylisches-1-zimmer-apartment-mit-loggia-im-herzen-berlins",
     "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/3-zimmer-wohnung-in-mitte-zwei-baeder-loggia-und-ein-hauch-luxus-im-herzen-berlins-2",
-    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/exklusives-3-zimmer-apartment-ueber-den-daechern-von-berlin"
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/exklusives-3-zimmer-apartment-ueber-den-daechern-von-berlin",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/live-the-crown-experience-modernes-3-zimmer-apartment-mit-loggia-und-balkon",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/central-living-in-berlin-europacity-exklusives-2-zimmer-apartment-mit-balkon-und-einbaukueche-2",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/modern-living-at-the-colonnades-luxury-3-room-flat-with-two-loggias-and-a-fitted-kitchen",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/elegance-meets-space-grosszuegiges-3-zimmer-apartment-mit-balkon-und-loggia-2",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/your-urban-oasis-grosszuegiges-3-zimmer-apartment-im-crown-ii-2-2",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/modern-and-central-3-room-apartment-with-two-loggias",
+    "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/live-modern-live-central-stilvolles-2-raum-apartment-mit-loggia-im-ikonischen-spring-tower"
   ],
   "https://www.mueller-merkle.de/projekte/wasserstadt-berlin-mitte/": [],
   "https://carat24-immobilien.de/zur-miete/": [],
@@ -2051,7 +2058,8 @@
     "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/schoen-hier-zu-wohnen-82-1179200010",
     "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/schoen-hier-zu-wohnen-82-0421990019",
     "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/schoene-wohnung-individuelles-1-zimmer-single-appartment-82-1016280002",
-    "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/moderne-grosszuegige-3-zi-wohnung-82-1016430007"
+    "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/moderne-grosszuegige-3-zi-wohnung-82-1016430007",
+    "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/schoen-hier-zu-wohnen-82-1151710064"
   ],
   "https://progenea-berlin.de/immobilien-mieten/": [],
   "https://www.livinginberlin.de/angebote/mieten": [
@@ -3627,7 +3635,8 @@
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10238-47.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1771-10560-47.html",
     "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::/immobiliensuche/wohnungssuche/detail/1770-20543-207.html",
-    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::2|52|1145.5|13055"
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::2|52|1145.5|13055",
+    "https://www.howoge.de/?type=999&tx_howsite_json_list[action]=immoList::3|74|842.2|13055"
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/58427637": [
     "https://portal.immobilienscout24.de/ergebnisliste/58427637::2|106|1500|hermsdorf",
@@ -3637,8 +3646,6 @@
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/25476741": [],
   "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/": [
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1.5|40.8||13088",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|50|1500|12105",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|60|1533|10407",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1|35||10551",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|65|1350|13585",
@@ -4036,7 +4043,9 @@
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/285nv4",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/495422",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/361338",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/299112"
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/299112",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/6yq2jc",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/204763"
   ],
   "https://www.flatbee.de/wohnung-mieten-berlin": [
     "https://www.flatbee.de/wohnung-mieten-berlin::2||552|10967",
@@ -4928,7 +4937,10 @@
     "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml?f[20999-27]=0&s[20999-39]=1&s[20999-37]=1&s[20999-49]=1&id[obj0]=10387",
     "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml?f[20999-27]=0&s[20999-39]=1&s[20999-37]=1&s[20999-49]=1&id[obj0]=10371",
     "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml?f[20999-27]=0&s[20999-39]=1&s[20999-37]=1&s[20999-49]=1&id[obj0]=10289",
-    "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml?f[20999-27]=0&s[20999-39]=1&s[20999-37]=1&s[20999-49]=1&id[obj0]=10163"
+    "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml?f[20999-27]=0&s[20999-39]=1&s[20999-37]=1&s[20999-49]=1&id[obj0]=10163",
+    "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml?f[20999-27]=0&s[20999-39]=1&s[20999-37]=1&s[20999-49]=1&id[obj0]=9603",
+    "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml?f[20999-27]=0&s[20999-39]=1&s[20999-37]=1&s[20999-49]=1&id[obj0]=10319",
+    "https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml::https://smartsite2.myonoffice.de/kunden/agasimmobilien/17/immobilien-makler-berlin-agas.xhtml?f[20999-27]=0&s[20999-39]=1&s[20999-37]=1&s[20999-49]=1&id[obj0]=10317"
   ],
   "https://cap-con.de/immobilien-berlin/": [
     "https://cap-con.de/immobilien-berlin/::4|121|1160|spandau",
@@ -5351,7 +5363,8 @@
     "https://www.trad-immobilien.de/wohnung/?type=rent::https://www.trad-immobilien.de/wohnung/6408546",
     "https://www.trad-immobilien.de/wohnung/?type=rent::https://www.trad-immobilien.de/wohnung/6374047",
     "https://www.trad-immobilien.de/wohnung/?type=rent::https://www.trad-immobilien.de/wohnung/6997206",
-    "https://www.trad-immobilien.de/wohnung/?type=rent::https://www.trad-immobilien.de/wohnung/6997199"
+    "https://www.trad-immobilien.de/wohnung/?type=rent::https://www.trad-immobilien.de/wohnung/6997199",
+    "https://www.trad-immobilien.de/wohnung/?type=rent::https://www.trad-immobilien.de/wohnung/7116844"
   ],
   "https://www.georgimmobilien.com/immobilien-verkauf-vermietung-berlin": [],
   "https://kensington-international.com/de/de/kaufen-mieten/immobilie-mieten": [
@@ -6087,7 +6100,10 @@
     "https://www.mueller-merkle.de/angebote/::1|32.6|850|13055",
     "https://www.mueller-merkle.de/angebote/::1.5|39.8|985|13055",
     "https://www.mueller-merkle.de/angebote/::3|65.7|1530|13055",
-    "https://www.mueller-merkle.de/angebote/::2|57.5|1335|13055"
+    "https://www.mueller-merkle.de/angebote/::2|57.5|1335|13055",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/live-the-crown-experience-modernes-3-zimmer-apartment-mit-loggia-und-balkon",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/central-living-in-berlin-europacity-exklusives-2-zimmer-apartment-mit-balkon-und-einbaukueche-2",
+    "https://www.mueller-merkle.de/angebote/::https://www.mueller-merkle.de/angebote/modern-living-at-the-colonnades-luxury-3-room-flat-with-two-loggias-and-a-fitted-kitchen"
   ],
   "https://www.allod.de/angebote": [
     "https://www.allod.de/angebote::u:2|59.6|14480",

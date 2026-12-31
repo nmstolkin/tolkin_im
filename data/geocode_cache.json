@@ -1385,5 +1385,11 @@
   "Wandlitzstraße 22, 10318, Berlin, Germany": [
     52.4824011,
     13.5206518
-  ]
+  ],
+  "Clara-Mleineck-Straße 4, 10557, Berlin, Germany": {
+    "miss_at": "2026-12-31T15:09:32.921123+00:00"
+  },
+  "George-Stephenson-StraØe 20, 10557, Berlin, Germany": {
+    "miss_at": "2026-12-31T15:09:34.331611+00:00"
+  }
 }

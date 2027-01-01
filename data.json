@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:20:30.465931+00:00",
+  "generated_at": "2027-01-01T22:52:33.904930+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -1375,6 +1375,22 @@
     }
   ],
   "near_misses": [
+    {
+      "key": "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7610801",
+      "title": "Großzügige 4-Zimmer-Altbauwohnung mit Loggia und Aufzug in Berlin-Moabit",
+      "rooms": 4,
+      "size_qm": 126,
+      "rent": 1900,
+      "price_per_sqm": 15.1,
+      "district": "Moabit",
+      "plz": "10555",
+      "street": null,
+      "url": "https://www.kip.net/berlin/mieten/Wohnung_W7610801",
+      "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
+      "source_name": "kip.net",
+      "found_at": "2027-01-01T22:51:27.789284+00:00",
+      "miss_reason": "lage_unklar"
+    },
     {
       "key": "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/gut-geschnittene-familienwohnung-in-tegel-sued",
       "title": "Gut geschnittene Familienwohnung in Tegel- Süd",

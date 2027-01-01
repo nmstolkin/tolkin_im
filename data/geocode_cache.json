@@ -1386,5 +1386,9 @@
   },
   "Heidestrae 39, 10557, Berlin, Germany": {
     "miss_at": "2027-01-01T15:58:59.232936+00:00"
-  }
+  },
+  "Berlin, Berlin, Germany": [
+    52.503379,
+    13.3386522
+  ]
 }

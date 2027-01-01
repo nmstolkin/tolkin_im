@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:04:31.062683+00:00",
+  "generated_at": "2027-01-01T16:20:30.465931+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -1376,6 +1376,23 @@
   ],
   "near_misses": [
     {
+      "key": "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/gut-geschnittene-familienwohnung-in-tegel-sued",
+      "title": "Gut geschnittene Familienwohnung in Tegel- Süd",
+      "rooms": 3,
+      "size_qm": 75.4,
+      "rent": 1049,
+      "price_per_sqm": 13.9,
+      "district": "Tegel-Süd",
+      "plz": null,
+      "street": "Berlin",
+      "url": "https://immonexxt.com/immobilie/gut-geschnittene-familienwohnung-in-tegel-sued",
+      "site_url": "https://immonexxt.com/de/mietangebote-wohnen",
+      "source_name": "immonexxt.com",
+      "found_at": "2027-01-01T16:14:56.286615+00:00",
+      "miss_reason": "groesse",
+      "still_listed": true
+    },
+    {
       "key": "https://www.mueller-merkle.de/projekte/europacity-ensembles/::3|109.2|2190|10557",
       "title": "Your Urban Oasis – Grozügiges 3-Zimmer-Apartment im Crown II",
       "rooms": 3,
@@ -1984,10 +2001,11 @@
       "source_name": "kip.net",
       "found_at": "2026-12-23T09:00:22.949760+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true,
+      "still_listed": false,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3.5|99|1432|14059"
-      ]
+      ],
+      "gone_since": "2027-01-01T16:20:30.463074+00:00"
     },
     {
       "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::u:3|91|10623",

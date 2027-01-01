@@ -1676,5 +1676,17 @@
         "Barrierefrei wohnen am Kollwitzplatz !"
       ]
     }
+  },
+  "immonexxt.com": {
+    "url": "https://immonexxt.com/de/mietangebote-wohnen",
+    "wohnungen": {
+      "gut geschnittene familienwohnung in tege|75|3": [
+        3,
+        75.4,
+        1049,
+        "2027-01-01",
+        "Gut geschnittene Familienwohnung in Tegel- Süd"
+      ]
+    }
   }
 }

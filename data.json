@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:47:38.330480+00:00",
+  "generated_at": "2027-01-01T16:01:13.421948+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -428,7 +428,8 @@
       "site_url": "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html",
       "source_name": "plaza-immobilien.de",
       "found_at": "2026-12-02T05:10:25.904917+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2027-01-01T16:01:13.418253+00:00"
     },
     {
       "key": "https://www.adler-group.com/suche/wohnung::3|92.5|1276|10559",
@@ -683,8 +684,7 @@
       "site_url": "https://www.plaza-immobilien.de/Mietwohnungen-Berlin.html",
       "source_name": "plaza-immobilien.de",
       "found_at": "2026-11-18T13:36:39.322375+00:00",
-      "still_listed": false,
-      "gone_since": "2026-12-31T10:57:54.508504+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.habitare-immobilien.de/angebote::3|88.5|1699|10178",
@@ -1376,6 +1376,24 @@
   ],
   "near_misses": [
     {
+      "key": "https://www.mueller-merkle.de/projekte/europacity-ensembles/::3|109.2|2190|10557",
+      "title": "Your Urban Oasis – Grozügiges 3-Zimmer-Apartment im Crown II",
+      "rooms": 3,
+      "size_qm": 109.19,
+      "rent": 2190,
+      "price_per_sqm": 20.1,
+      "district": "Europacity",
+      "plz": "10557",
+      "street": "George-Stephenson-Strae 20",
+      "url": "https://www.mueller-merkle.de/projekte/europacity-ensembles/",
+      "site_url": "https://www.mueller-merkle.de/projekte/europacity-ensembles/",
+      "source_name": "mueller-merkle.de",
+      "found_at": "2027-01-01T15:58:56.582028+00:00",
+      "frei_ab": "ab sofort",
+      "miss_reason": "lage_unklar",
+      "still_listed": true
+    },
+    {
       "key": "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/modern-and-central-3-room-apartment-with-two-loggias",
       "title": "Modern and Central - 3-Room-Apartment with two Loggias",
       "rooms": 3,
@@ -1409,7 +1427,8 @@
       "found_at": "2026-12-31T15:09:34.332444+00:00",
       "frei_ab": "ab sofort",
       "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2027-01-01T16:01:13.418467+00:00"
     },
     {
       "key": "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/live-the-crown-experience-modernes-3-zimmer-apartment-mit-loggia-und-balkon",
@@ -1965,11 +1984,10 @@
       "source_name": "kip.net",
       "found_at": "2026-12-23T09:00:22.949760+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
+      "still_listed": true,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3.5|99|1432|14059"
-      ],
-      "gone_since": "2026-12-31T15:11:23.366224+00:00"
+      ]
     },
     {
       "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::u:3|91|10623",
@@ -2111,26 +2129,6 @@
       ]
     },
     {
-      "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3.5|99.2||14059",
-      "title": "Dreieinhalb Zimmer Altbauwohnung mit Balkon in Charlottenburg",
-      "rooms": 3.5,
-      "size_qm": 99.16,
-      "rent": null,
-      "price_per_sqm": 12.8,
-      "district": "Charlottenburg",
-      "plz": "14059",
-      "street": null,
-      "url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
-      "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
-      "source_name": "ohne-makler.net",
-      "found_at": "2026-12-16T10:58:09.590161+00:00",
-      "rent_warm": 1566,
-      "rent_kalt_geschaetzt": 1269,
-      "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-18T13:20:05.105568+00:00"
-    },
-    {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7598621",
       "title": "Dreieinhalb Zimmer Altbauwohnung mit Balkon in Charlottenburg",
       "rooms": 4,
@@ -2145,31 +2143,12 @@
       "source_name": "kip.net",
       "found_at": "2026-12-16T03:19:09.326752+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
+      "still_listed": true,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::4|99|1432|14059",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7598621",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|99|1432|14059"
-      ],
-      "gone_since": "2026-12-31T15:11:23.366224+00:00"
-    },
-    {
-      "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::4|114.6||10117",
-      "title": "4-Zimmer Wohnung am Spittelmarkt",
-      "rooms": 4,
-      "size_qm": 114.6,
-      "rent": null,
-      "price_per_sqm": null,
-      "district": "Mitte",
-      "plz": "10117",
-      "street": null,
-      "url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
-      "site_url": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/",
-      "source_name": "ohne-makler.net",
-      "found_at": "2026-12-10T20:18:02.557804+00:00",
-      "miss_reason": "miete_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-18T13:20:05.105568+00:00"
+      ]
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::3|83|2150|10117",

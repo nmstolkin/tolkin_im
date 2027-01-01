@@ -402,8 +402,6 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::7|188|2750|12305"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|101|2190|10179",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|65|1350|13585",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|100|1950|14195",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|52|1050|12487",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|52||12279",
@@ -801,7 +799,9 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7609883",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7438755",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7437283",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7435049"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7435049",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7609651",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7609819"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -2059,7 +2059,9 @@
     "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/schoen-hier-zu-wohnen-82-0421990019",
     "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/schoene-wohnung-individuelles-1-zimmer-single-appartment-82-1016280002",
     "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/moderne-grosszuegige-3-zi-wohnung-82-1016430007",
-    "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/schoen-hier-zu-wohnen-82-1151710064"
+    "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/schoen-hier-zu-wohnen-82-1151710064",
+    "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/schoen-hier-zu-wohnen-82-0803690004",
+    "https://www.vonovia.de/zuhause-finden/immobilien?rentType=miete&city=Berlin&immoType=wohnung::https://www.vonovia.de/zuhause-finden/immobilien/lust-auf-veraenderung-ansprechendes-1-zi-single-appartment-82-0968340017"
   ],
   "https://progenea-berlin.de/immobilien-mieten/": [],
   "https://www.livinginberlin.de/angebote/mieten": [
@@ -2411,7 +2413,9 @@
   ],
   "https://blp-management.com/immobilien-vermarktungsart/miete/": [],
   "https://www.city-concept.de/wohnungen/mieten": [],
-  "https://tag-wohnen.de/immosuche?filters%5Bproperty_city%5D%5B%5D=Berlin&rooms%5Bmin%5D=2&size=10&view=LIST": [],
+  "https://tag-wohnen.de/immosuche?filters%5Bproperty_city%5D%5B%5D=Berlin&rooms%5Bmin%5D=2&size=10&view=LIST": [
+    "https://tag-wohnen.de/immosuche?filters%5Bproperty_city%5D%5B%5D=Berlin&rooms%5Bmin%5D=2&size=10&view=LIST::https://tag-wohnen.de/immosuche/expose?object_id=1021/50631/1003"
+  ],
   "https://deinhart-immobilien.de/immobilien-fenster/": [
     "https://deinhart-immobilien.de/immobilien-fenster/::||60|14542",
     "https://deinhart-immobilien.de/immobilien-fenster/::2|51|985|14469",
@@ -2865,7 +2869,8 @@
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01929-0501-0171",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::2|59.6||13599",
     "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01032-1001-0254",
-    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01032-1001-0246"
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-01032-1001-0246",
+    "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02571-0206-0575"
   ],
   "https://www.wegner-immoconsult.de/vermietung": [],
   "https://ar-immobilien.de/immobilienangebote.html": [],
@@ -3182,7 +3187,24 @@
     "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/suesse-singlewohnung-mit-duschbad-wartet-auf-sie",
     "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/ihr-gemuetlicher-rueckzugsort-1-zimmer-wohnung-mit-charme",
     "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/familienglueck-auf-vier-zimmern-viel-raum-fuer-leben-und-entfaltung",
-    "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/sanierte-25-zimmer-wohnung-mit-saniertem-bad-nahe-suedpark"
+    "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/sanierte-25-zimmer-wohnung-mit-saniertem-bad-nahe-suedpark",
+    "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/wohnen-leicht-gemacht-charmantes-apartment-mit-grosser-kueche-und-balkon",
+    "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/ankommen-und-wohlfuehlen-2-zimmer-mit-balkon",
+    "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/modernes-wohnen-2-zimmer-mit-schoenem-balkon",
+    "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/wohntraum-mit-balkon-und-neuem-bad-platz-fuer-ihre-wohnideen",
+    "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/gemuetliches-apartment-fuer-singles-und-berufstaetige",
+    "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/ihr-neues-zuhause-kompakt-modern-und-gemuetlich",
+    "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/wohnen-mit-komfort-schoenes-1-zimmer-apartment-mit-balkon",
+    "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/paerchenwohnung-sucht-neue-mieter",
+    "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/gut-geschnittene-wohnung-im-herzen-von-charlottenburg",
+    "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/nur-mit-wbs-100-140-fuer-3-raeume-ihr-neues-zuhause-mit-balkon",
+    "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/gut-geschnitten-und-frisch-saniert-in-helle-mitte",
+    "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/sanierte-singlewohnung-in-helle-mitte",
+    "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/familien-apartment-mit-balkon-wannenbad-und-aufzug",
+    "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/grosszuegige-paerchenwohnung-mit-aufzug-und-balkon",
+    "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/schnuckelige-wohnung-fuer-eine-person",
+    "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/ein-bisschen-himmel-inklusive-dachgeschosswohnung-in-tegel",
+    "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/gut-geschnittene-familienwohnung-in-tegel-sued"
   ],
   "http://www.esta-haus.de/index.php?option=com_estateagent&act=cat&task=showCE&id=1": [
     "http://www.esta-haus.de/index.php?option=com_estateagent&act=cat&task=showCE&id=1::3||405|letter",
@@ -3646,7 +3668,6 @@
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/25476741": [],
   "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/": [
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|60|1533|10407",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1|35||10551",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|65|1350|13585",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|61|1525|13187",
@@ -4045,7 +4066,8 @@
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/361338",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/299112",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/6yq2jc",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/204763"
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/204763",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/s5hd8k"
   ],
   "https://www.flatbee.de/wohnung-mieten-berlin": [
     "https://www.flatbee.de/wohnung-mieten-berlin::2||552|10967",
@@ -4325,7 +4347,9 @@
     "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/miet-mich-89-1697260001",
     "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/nachmieter-gesucht-89-1697560009",
     "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/saniert-und-renoviert-89-1697410023",
-    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/schoen-hier-zu-wohnen-89-1469800014"
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/schoen-hier-zu-wohnen-89-1469800014",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/schoen-hier-zu-wohnen-89-1461770002",
+    "https://www.deutsche-wohnen.com/mieten/mietangebote?rentType=miete&city=Berlin&immoType=wohnung::https://www.deutsche-wohnen.com/mieten/mietangebote/schoen-hier-zu-wohnen-89-1649190046"
   ],
   "https://heimstaden.de/": [],
   "https://www.covivio.immo/wohnen/immobilie-finden/": [
@@ -5445,7 +5469,8 @@
     "https://kensington-international.com/de/de/kaufen-mieten/immobilie-mieten::u:|140|",
     "https://kensington-international.com/de/de/kaufen-mieten/immobilie-mieten::u:|90|",
     "https://kensington-international.com/de/de/kaufen-mieten/immobilie-mieten::u:|20|",
-    "https://kensington-international.com/de/de/kaufen-mieten/immobilie-mieten::u:|109|"
+    "https://kensington-international.com/de/de/kaufen-mieten/immobilie-mieten::u:|109|",
+    "https://kensington-international.com/de/de/kaufen-mieten/immobilie-mieten::u:|75|"
   ],
   "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote": [
     "https://charlotte1907.de/wohnungsangebote/woechentliche-angebote::2|58.0||14197",
@@ -5998,7 +6023,9 @@
     "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten::https://www.immobilie1.de/10115-berlin-wohnung-moderne-3-zimmer-wohnung-mit-offenem-wohnbereich-balkon-tageslichtbad-und-tg-stellplatz-33082111",
     "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten::https://www.immobilie1.de/10117-berlin-deutschland-berlin-mitte-mitte-wohnung-luxuriose-exklusive-3-zimmer-wohnung-im-regierungsviertel-von-berlin-32610741",
     "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten::https://www.immobilie1.de/13357-berlin-wedding-ortsteil-wohnung-frisch-renovierte-2-zimmer-in-wedding-32684715",
-    "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten::https://www.immobilie1.de/10243-berlin-friedrichshain-friedrichshain-ortsteil-wohnung-erstbezug-mit-spreeblick-2-zimmer-neubau-mit-einbaukuche-und-balkon-in-berlin-friedrichshain-32978007"
+    "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten::https://www.immobilie1.de/10243-berlin-friedrichshain-friedrichshain-ortsteil-wohnung-erstbezug-mit-spreeblick-2-zimmer-neubau-mit-einbaukuche-und-balkon-in-berlin-friedrichshain-32978007",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten::https://www.immobilie1.de/13189-berlin-pankow-wohnung-barrierefreies-4-zimmer-penthouse-nahe-des-prenzlauer-berg-mit-balkon-dachterrasse-sudblick-33055631",
+    "https://www.immobilie1.de/immobilien/berlin/berlin-prenzlauer-berg/wohnung/mieten::https://www.immobilie1.de/10557-berlin-wohnung-furnished-cosy-2-room-apartmentriverviewterraceliftgaragemax-2-years-33001007"
   ],
   "https://www.core-berlin.de/de/component/jea/?format=feed&type=rss": [],
   "https://vineta98.de/wohnungen/feed/": [],

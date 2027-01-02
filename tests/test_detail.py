@@ -44,3 +44,19 @@ def test_ohne_miete_und_mit_unklarer_lage_bleibt_sichtbar():
 def test_kalt_und_warm_werden_nicht_vertauscht(text):
     m = detail.extraktion.mieten_aus_text(text)
     assert (m.get("rent"), m.get("rent_warm")) == (2232, 2781)
+
+
+def test_bekannter_treffer_unter_knapp_kommt_zurueck(monkeypatch):
+    import scrape
+    from collections import Counter
+    gespeichert = []
+    monkeypatch.setattr(scrape, "update_app_data", gespeichert.extend)
+    monkeypatch.setattr(scrape.kriterien, "matches_criteria", lambda l: (True, []))
+    site = "https://x.de/"
+    listing = {"title": "Penthouse", "url": "https://x.de/1", "rent": 2232}
+    key = scrape.listing_key(listing, site)
+    scrape.S.update(seen={}, seen_keys=set(), listings_seen=0, rejected={}, near=[], treffer=[],
+                    umzug={}, zaehler=Counter(), gemeldet={key: "2026-10-27T00:00:00"}, near_keys={key})
+    scrape.pruefe_inserate(site, [listing])
+    (rec,) = gespeichert
+    assert rec["key"] == key and rec["found_at"] == "2026-10-27T00:00:00"

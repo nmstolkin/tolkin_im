@@ -535,6 +535,12 @@ def _inserate_lesen(r, mit_cache, batch_erlaubt):
     text = extraktion.extract_text(r["html"])
     r["text"], r["hash"] = text, extraktion.text_hash(text)
 
+    # vor dem Cache: der merkt sich die Uebersicht, die hier nichts aussagt
+    if r["site"] in detail.QUELLEN:
+        r.update(listings=detail.inserate(r["site"], r["html"], r["page_url"]),
+                 quelle="detailseiten")
+        return r
+
     c = S["cache"].get(r["site"]) or {}
     if mit_cache and S["ki_cache"] and c.get("hash") == r["hash"] \
             and c.get("page_url") == r["page_url"] and isinstance(c.get("inserate"), list):
@@ -544,11 +550,6 @@ def _inserate_lesen(r, mit_cache, batch_erlaubt):
                      aus_cache=True, strategie=c.get("strategie", r["strategie"]),
                      ziel_url=c.get("ziel_url"))
             return r
-
-    if r["site"] in detail.QUELLEN:
-        r.update(listings=detail.inserate(r["site"], r["html"], r["page_url"]),
-                 quelle="detailseiten")
-        return r
 
     if extraktion.sieht_leer_aus(text):
         r.update(listings=[], quelle="vorfilter")
@@ -848,6 +849,12 @@ def pruefe_inserate(site, listings):
                 continue
             print(f"     TREFFER: {listing.get('title')}")
             neu_hier.append(rec)
+        elif key in S.get("near_keys", ()):
+            # Schon einmal gemeldet, steht aber noch unter "knapp verfehlt"
+            # (z. B. Miete erst jetzt bekannt): zurueck zu den Treffern
+            rec = build_match_record(key, listing, site)
+            rec["found_at"] = S["gemeldet"][key] or rec["found_at"]
+            update_app_data([rec])
 
     S["seen"][site] = bekannt_liste[-MAX_SEEN_PER_SITE:]
 
@@ -1006,6 +1013,7 @@ def _run():
     kriterien.load_geocode_cache()
     _lade_config()
     app = load_json(APP_DATA_FILE, None)
+    S["near_keys"] = {m.get("key") for m in (app or {}).get("near_misses", [])}
     if app:
         save_json(APP_DATA_FILE, migriere_app_daten(app, S["gemeldet"]))
     print(f"Bereits gemeldete Inserate: {len(S['gemeldet'])}")

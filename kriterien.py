@@ -331,8 +331,16 @@ _ADRESSE = re.compile(
     re.IGNORECASE)
 
 
+_STRASSE_KAPUTT = re.compile(r"(stra)[^a-zäöüß\s\-,.0-9]{0,2}(e)(?![a-zäöüß])", re.IGNORECASE)
+
+
+def repariere_strasse(s):
+    """Manche Seiten liefern "StraØe" oder "Strae" statt "Straße"."""
+    return _STRASSE_KAPUTT.sub("\\1ß\\2", str(s or ""))
+
+
 def geocode_query(listing):
-    street = (listing.get("street") or "").strip()
+    street = repariere_strasse(listing.get("street")).strip()
     if not street:
         m = _ADRESSE.search(listing.get("title") or "")
         street = m.group(0) if m else ""
@@ -409,8 +417,8 @@ _COMMERCIAL = re.compile(
     r"duplex[- ]?stellplatz|tiefgaragenstellplatz|garagenstellplatz|"
     r"pkw[- ]?stellplatz)\b"
 )
-_FURNISHED = re.compile(r"\b(m(ö|oe)bliert|vollm(ö|oe)bliert|teilm(ö|oe)bliert|furnished|"
-                        r"all[- ]inclusive|serviced apartment)\b")
+_FURNISHED = re.compile(r"\b((voll|teil)?m(ö|oe)bliert\w{0,2}(?!\w|\s+(einbau)?k(ü|ue)che)|furnished\b|"
+                        r"all[- ]inclusive\b|serviced apartment\b)")
 # "befristet" nur mit Wortgrenze davor - sonst matcht "UNbefristet".
 _TEMPORARY = re.compile(r"(wohnen auf zeit|auf zeit\b|zwischenmiete|zwischenvermietung|"
                         r"\bbefristet|\bzeitmietvertrag|max\.? \d+ monate|"
@@ -556,7 +564,7 @@ _UMLAND = re.compile(
     r"\b(?:falkensee|finkenkrug|dallgow|d\u00f6beritz|schönwalde|hennigsdorf|velten|oranienburg|"
     r"hohen neuendorf|birkenwerder|glienicke/nordbahn|mühlenbeck|wandlitz|bernau|panketal|zepernick|"
     r"ahrensfelde|werneuchen|hoppegarten|neuenhagen|fredersdorf|strausberg|petershagen|"
-    r"schöneiche|woltersdorf|erkner|königs wusterhausen|wildau|zeuthen|eichwalde|schulzendorf|"
+    r"schöneiche|rüdersdorf|vogelsdorf|blankenfelde-mahlow|woltersdorf|erkner|königs wusterhausen|wildau|zeuthen|eichwalde|schulzendorf|"
     r"schönefeld|mahlow|rangsdorf|zossen|ludwigsfelde|großbeeren|teltow|stahnsdorf|kleinmachnow|"
     r"michendorf|werder|nauen|brieselang)\b")
 

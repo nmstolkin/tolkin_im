@@ -24,7 +24,7 @@ abrufe = 0
 
 
 def lese(url):
-    """{rent, rent_warm, size_qm, rooms} der Detailseite (leer, wenn nichts da).
+    """{rent, rent_warm, size_qm, rooms, plz, street, moebliert} der Detailseite (leer, wenn nichts da).
     Ein alter Stand ueberbrueckt Abruffehler und das Abruflimit."""
     global abrufe
     cache = util.load_json(DATEI, {})
@@ -49,9 +49,56 @@ def lese(url):
     out = {k: werte[k] for k in ("size_qm", "rooms") if werte.get(k)}
     if not mieten.get("rent_unmarkiert"):      # nur beschriftete Betraege
         out.update({k: mieten[k] for k in ("rent", "rent_warm") if k in mieten})
+    out.update(_adresse(text))
+    if _moebliert(text):
+        out["moebliert"] = True
     cache[url] = {"ts": jetzt.isoformat(), "werte": out}
     util.save_json(DATEI, cache)
     return out
+
+
+_PLZ = re.compile(r"\b(1[0-4]\d{3})\s+Berlin\b")
+_STRASSE_NR = re.compile(
+    r"([A-ZÄÖÜ][\wäöüß.\-]*(?:[ \-][A-ZÄÖÜ]?[\wäöüß.\-]+){0,2}?[ \-]?"
+    r"(?:[Ss]tra(?:ß|ss)e|[Ss]tr\.|[Aa]llee|[Pp]latz|[Dd]amm|[Uu]fer|[Ww]eg)\s*\d{1,3}\s?[a-z]?),?\s*$")
+_ANBIETER = re.compile(r"gmbh|impressum|telefon|\btel\b|e-?mail|kontakt|büro|ansprechpartner", re.I)
+_MOEBEL = re.compile(r"\b(?:voll|teil)[\s\-]?m(?:ö|oe)bliert|\bm(?:ö|oe)bliert\w{0,2}\s+(?:wohnung|apartment)|"
+                     r"\bm(?:ö|oe)blierung:?\s*(?:voll|ja)\b", re.I)
+
+
+def _adresse(text):
+    """PLZ (und Strasse davor), wenn die Seite genau eine Berliner PLZ nennt,
+    die nicht erkennbar zur Anschrift des Anbieters gehoert."""
+    funde = [m for m in _PLZ.finditer(text)
+             if not _ANBIETER.search(text[max(0, m.start() - 100):m.end() + 60])]
+    if len({m.group(1) for m in funde}) != 1:
+        return {}
+    out = {"plz": funde[0].group(1)}
+    davor = _STRASSE_NR.search(text[max(0, funde[0].start() - 60):funde[0].start()])
+    if davor:
+        out["street"] = davor.group(1).strip()
+    return out
+
+
+def _moebliert(text):
+    return any(not re.search(r"(nicht|un|optional|wahlweise|auf wunsch)\W*$",
+                             text[max(0, m.start() - 20):m.start()], re.I)
+               for m in _MOEBEL.finditer(text))
+
+
+def ergaenze(listing, url):
+    """Fuellt fehlende Angaben aus der Detailseite. True, wenn sich etwas aendert."""
+    werte = lese(url)
+    neu = False
+    if not listing.get("rent") and not listing.get("rent_warm"):
+        neu = ergaenze_miete(listing, url)
+    for feld in ("plz", "street", "moebliert"):
+        # eine fremde PLZ nie mit der vorhandenen Strasse mischen
+        if werte.get(feld) and not listing.get(feld) \
+                and not (feld == "street" and listing.get("plz") not in (None, "", werte.get("plz"))):
+            listing[feld] = werte[feld]
+            neu = True
+    return neu
 
 
 def ergaenze_miete(listing, url):

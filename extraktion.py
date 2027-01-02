@@ -13,6 +13,8 @@ import hashlib
 import json
 import os
 import re
+
+import kriterien
 import time
 from urllib.parse import urljoin, urlparse
 
@@ -214,6 +216,8 @@ def normalisiere_inserat(listing):
     for k in ("title", "district", "street", "url", "frei_ab", "status"):
         v = out.get(k)
         out[k] = re.sub(r"\s+", " ", v).strip() if isinstance(v, str) and v.strip() else None
+    if out.get("street"):
+        out["street"] = kriterien.repariere_strasse(out["street"])
     plz = str(out.get("plz") or "")
     m = _PLZ_BERLIN.search(plz) or _PLZ_BERLIN.search(
         f"{out.get('street') or ''} {out.get('title') or ''} {out.get('district') or ''}")

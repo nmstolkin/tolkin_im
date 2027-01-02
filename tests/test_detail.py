@@ -60,3 +60,43 @@ def test_bekannter_treffer_unter_knapp_kommt_zurueck(monkeypatch):
     scrape.pruefe_inserate(site, [listing])
     (rec,) = gespeichert
     assert rec["key"] == key and rec["found_at"] == "2026-10-27T00:00:00"
+
+
+@pytest.mark.parametrize("roh", ["HeidestraØe 39", "Heidestrae 39", "Heidestra\x9fe 39", "Heidestraße 39"])
+def test_strasse_reparieren(roh):
+    assert k.repariere_strasse(roh) == "Heidestraße 39"
+
+
+def test_strasse_strasse_bleibt():
+    assert k.repariere_strasse("Torstrasse 1") == "Torstrasse 1"
+
+
+def test_umland_und_moebliert():
+    assert k.pruefe_lage({"district": "Rüdersdorf bei Berlin"}) == "lage"
+    assert k.looks_furnished({"title": "Vollmöbliertes Penthouse"})
+    assert not k.looks_furnished({"title": "Unmöblierte Wohnung mit möblierter Küche"})
+    assert detail._moebliert("Die Wohnung ist voll möbliert.")
+    assert not detail._moebliert("Die Wohnung wird nicht voll möbliert vermietet.")
+
+
+def test_adresse_von_der_detailseite():
+    assert detail._adresse("Lage: Greifswalder Straße 148, 10409 Berlin") == \
+        {"plz": "10409", "street": "Greifswalder Straße 148"}
+    assert detail._adresse("Muster GmbH, Torstraße 1, 10119 Berlin") == {}
+    assert detail._adresse("10119 Berlin oder 10115 Berlin") == {}
+
+
+def test_dubletten_trotz_fehlender_kaltmiete():
+    import scrape
+    a = {"street": "Greifswalder Str. 148", "plz": "10409", "size_qm": 86.68, "rooms": 4}
+    b = dict(a, street="Greifswalder Straße 148", rent=781.86)
+    assert scrape.adress_signatur(a) == scrape.adress_signatur(b) is not None
+
+
+def test_bestand_wird_markiert(monkeypatch):
+    import scrape
+    monkeypatch.setitem(k.CRITERIA, "max_rent", 2500)
+    alt = {"title": "Wohnung", "rooms": 4, "size_qm": 100, "rent": 3238, "plz": "10439"}
+    gut = dict(alt, rent=2000, passt_nicht=["miete"])
+    scrape.pruefe_bestand([alt, gut])
+    assert alt["passt_nicht"] == ["miete"] and "passt_nicht" not in gut

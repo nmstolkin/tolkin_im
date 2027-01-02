@@ -243,6 +243,33 @@ def duplicate_signature(m):
     return f"{round(rent / 25) * 25}|{round(size / 5) * 5}|{plz}"
 
 
+def adress_signatur(m):
+    """Strasse mit Hausnummer, Flaeche und Zimmer: greift auch, wenn eine
+    Quelle nur die Warmmiete nennt oder die Strasse abkuerzt."""
+    strasse = kriterien.repariere_strasse(m.get("street")).split(",")[0].lower()
+    strasse = re.sub(r"str(\.|a(ß|ss)e)", "str", strasse)
+    strasse = re.sub(r"[\s.\-]", "", strasse)
+    size, plz = m.get("size_qm"), str(m.get("plz") or "").strip()
+    if not re.search(r"\d", strasse) or not isinstance(size, (int, float)) or not plz:
+        return None
+    return f"{strasse}|{plz}|{round(size, 1)}|{m.get('rooms')}"
+
+
+UNSICHER = {"miete_unklar", "lage_unklar", "lage_ungeprueft", "keine_daten"}
+
+
+def pruefe_bestand(matches):
+    """Gespeicherte Treffer gegen die aktuellen Kriterien pruefen. Unpassende
+    werden nur markiert (die App blendet sie aus), nicht geloescht."""
+    for m in matches:
+        _, gruende = kriterien.matches_criteria(m)
+        hart = [g for g in gruende if g not in UNSICHER]
+        if hart:
+            m["passt_nicht"] = hart
+        else:
+            m.pop("passt_nicht", None)
+
+
 def _alle_keys(m):
     return [m.get("key")] + list(m.get("alias_keys") or [])
 
@@ -339,9 +366,14 @@ def update_app_data(new_matches, seen_keys_this_run=None, near_misses=None):
     # Wechsel immer wieder als "neu" gepusht.
     by_sig, deduped = {}, []
     for m in sorted(matches, key=lambda x: x.get("found_at", ""), reverse=True):
-        sig = duplicate_signature(m)
-        if sig and sig in by_sig:
-            p = by_sig[sig]
+        sigs = [s for s in (duplicate_signature(m), adress_signatur(m)) if s]
+        p = next((by_sig[s] for s in sigs if s in by_sig), None)
+        if p:
+            for feld in ("rent", "rent_warm", "price_per_sqm"):
+                if p.get(feld) is None and m.get(feld) is not None:
+                    p[feld] = m[feld]
+            if p.get("rent"):
+                p.pop("rent_kalt_geschaetzt", None)
             name = m.get("source_name")
             if name and name != p.get("source_name") and name not in p.setdefault("also_on", []):
                 p["also_on"].append(name)
@@ -352,9 +384,10 @@ def update_app_data(new_matches, seen_keys_this_run=None, near_misses=None):
                 p["still_listed"] = True
                 p.pop("gone_since", None)
             continue
-        if sig:
-            by_sig[sig] = m
+        for s in sigs:
+            by_sig[s] = m
         deduped.append(m)
+    pruefe_bestand(deduped)
 
     near = existing.get("near_misses", [])
     if near_misses is not None or seen_keys_this_run:
@@ -823,12 +856,13 @@ def pruefe_inserate(site, listings):
         # Kriterien auf JEDES Inserat (nicht nur neue) - sonst greift eine
         # Lockerung der Kriterien nie fuer laengst bekannte Wohnungen.
         passt, gruende = kriterien.matches_criteria(listing)
-        # Fehlt nur die Miete (oder Miete und Lage), auf der Detailseite nachsehen
-        if gruende in (["miete_unklar"], ["miete_unklar", "lage_unklar"]):
+        # Fehlt eine Angabe, oder ist es ein neuer Treffer (moebliert?)
+        unklar = gruende in (["miete_unklar"], ["lage_unklar"], ["miete_unklar", "lage_unklar"])
+        if unklar or (passt and key not in S["gemeldet"]):
             url = urljoin(site, listing.get("url") or "")
             eigene = url != site and not listing.get("url_uebersicht") and sum(
                 urljoin(site, l.get("url") or "") == url for l in listings) == 1
-            if eigene and not budget_exceeded() and detail.ergaenze_miete(listing, url):
+            if eigene and not budget_exceeded() and detail.ergaenze(listing, url):
                 passt, gruende = kriterien.matches_criteria(listing)
         if not passt:
             for g in gruende:

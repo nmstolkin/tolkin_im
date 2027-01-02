@@ -451,7 +451,8 @@ async function loadAll(){
   try{
     const res = await fetch('data.json?t=' + Date.now());
     const data = await res.json();
-    allMatches = data.matches || [];
+    // Passt nicht (mehr) zu den Kriterien: ausblenden, Gemerkte bleiben
+    allMatches = (data.matches || []).filter(m => !m.passt_nicht || has(favorites, m));
     allNearMisses = data.near_misses || [];
     timeOnline = data.time_online || {};
     renderHeader(data);

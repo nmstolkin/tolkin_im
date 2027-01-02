@@ -19,7 +19,7 @@
       "title": "Greifswalder Str. 148, 10409 Berlin/Pankow",
       "rooms": 4,
       "size_qm": 86.68,
-      "rent": null,
+      "rent": 781.86,
       "price_per_sqm": 10.2,
       "district": "Prenzlauer Berg",
       "plz": "10409",
@@ -29,27 +29,14 @@
       "source_name": "gewobag.de",
       "found_at": "2027-01-02T08:13:44.166465+00:00",
       "rent_warm": 1141.86,
-      "rent_kalt_geschaetzt": 882,
       "frei_ab": "01.12.2026",
-      "still_listed": true
-    },
-    {
-      "key": "https://inberlinwohnen.de/wohnungsfinder/::4|86.7|781.9|10409",
-      "title": "Greifswalder Straße 148, 10409 Pankow",
-      "rooms": 4,
-      "size_qm": 86.68,
-      "rent": 781.86,
-      "price_per_sqm": 9.0,
-      "district": "Pankow",
-      "plz": "10409",
-      "street": "Greifswalder Straße 148",
-      "url": "https://inberlinwohnen.de/wohnungsfinder/",
-      "site_url": "https://inberlinwohnen.de/wohnungsfinder/",
-      "source_name": "inberlinwohnen.de",
-      "found_at": "2027-01-02T08:11:19.845629+00:00",
-      "rent_warm": 1141.86,
-      "frei_ab": "01.12.2026",
-      "still_listed": true
+      "still_listed": true,
+      "also_on": [
+        "inberlinwohnen.de"
+      ],
+      "alias_keys": [
+        "https://inberlinwohnen.de/wohnungsfinder/::4|86.7|781.9|10409"
+      ]
     },
     {
       "key": "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/platz-fuer-die-ganze-familie/2716",
@@ -122,7 +109,10 @@
       "site_url": "https://www.berlinhaus.com/mietangebote/",
       "source_name": "berlinhaus.com",
       "found_at": "2026-12-27T17:50:04.008166+00:00",
-      "still_listed": true
+      "still_listed": true,
+      "passt_nicht": [
+        "miete"
+      ]
     },
     {
       "key": "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/9ddd0de7-zimmerstra-e-96-berlin-10117",
@@ -161,7 +151,10 @@
       ],
       "rent_warm": 2980,
       "rent_kalt_geschaetzt": 2533,
-      "still_listed": true
+      "still_listed": true,
+      "passt_nicht": [
+        "miete"
+      ]
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::https://www.engelvoelkers.com/de/de/exposes/ae1d0d17-7883-51b5-9e43-2a24f2db1042",
@@ -180,7 +173,10 @@
       "rent_warm": 3300,
       "rent_kalt_geschaetzt": 2901,
       "still_listed": false,
-      "gone_since": "2026-12-28T18:21:13.093302+00:00"
+      "gone_since": "2026-12-28T18:21:13.093302+00:00",
+      "passt_nicht": [
+        "miete"
+      ]
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/charlottenburg::https://www.engelvoelkers.com/de/de/exposes/3fed4ef5-0b10-5eea-9da7-7b170e9ee2a5",
@@ -298,30 +294,14 @@
       "rent_warm": 2028.8,
       "frei_ab": "01.12.2026",
       "still_listed": false,
-      "gone_since": "2026-12-18T14:33:44.457288+00:00"
-    },
-    {
-      "key": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02533-0101-0036",
-      "title": "Schönhauser Allee 102",
-      "rooms": 3,
-      "size_qm": 89.13,
-      "rent": null,
-      "price_per_sqm": 19.8,
-      "district": "Prenzlauer Berg",
-      "plz": "10439",
-      "street": "Schönhauser Allee 102",
-      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02533-0101-0036",
-      "site_url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung",
-      "source_name": "gewobag.de",
-      "found_at": "2026-12-17T19:52:11.284864+00:00",
-      "rent_warm": 2028.8,
-      "rent_kalt_geschaetzt": 1761,
-      "frei_ab": "01.12.2026",
-      "still_listed": false,
-      "alias_keys": [
-        "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|89.1||10439"
+      "gone_since": "2026-12-18T14:33:44.457288+00:00",
+      "also_on": [
+        "gewobag.de"
       ],
-      "gone_since": "2026-12-28T15:43:36.458192+00:00"
+      "alias_keys": [
+        "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/0100-02533-0101-0036",
+        "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::3|89.1||10439"
+      ]
     },
     {
       "key": "https://lanzundmelzer.de/immobilienangebote#filter=.objektkategorie-vermarktungsart-miete::3||2011|10115",
@@ -936,7 +916,10 @@
       "source_name": "core-berlin.de",
       "found_at": "2026-11-09T11:37:07.832762+00:00",
       "still_listed": false,
-      "gone_since": "2026-11-18T17:04:53.395028+00:00"
+      "gone_since": "2026-11-18T17:04:53.395028+00:00",
+      "passt_nicht": [
+        "moebliert"
+      ]
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::4|180||mitte",
@@ -1333,6 +1316,9 @@
       "still_listed": true,
       "alias_keys": [
         "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::6|563||prenzlauer berg"
+      ],
+      "passt_nicht": [
+        "moebliert"
       ]
     },
     {
@@ -2539,10 +2525,6 @@
     "inberlinwohnen.de": {
       "median_hours": 16.2,
       "samples": 4
-    },
-    "gewobag.de": {
-      "median_hours": 130.7,
-      "samples": 2
     },
     "kip.net": {
       "median_hours": 199.7,

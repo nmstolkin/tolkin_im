@@ -1396,5 +1396,29 @@
   },
   "Moderlieschenstr. 32, 13599 Berlin/Spandau, 13599, Berlin, Germany": {
     "miss_at": "2027-01-01T22:50:44.286001+00:00"
-  }
+  },
+  "Oberspreestraße 57F, 12439, Berlin, Germany": [
+    52.4505981,
+    13.5435769
+  ],
+  "Marzahner Chaussee 5, Berlin, Germany": [
+    52.510612,
+    13.5214526
+  ],
+  "Walkürenstr. 9, 10318, Berlin, Germany": [
+    52.4899145,
+    13.512627
+  ],
+  "Gneisenaustr., 10961, Berlin, Germany": [
+    52.4912895,
+    13.3958247
+  ],
+  "Binger Str. 12, 14197, Berlin, Germany": [
+    52.4753143,
+    13.3094088
+  ],
+  "Weißenburger Str. 57 a, 13595, Berlin, Germany": [
+    52.5234811,
+    13.1938161
+  ]
 }

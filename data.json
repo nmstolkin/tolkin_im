@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T22:52:33.904930+00:00",
+  "generated_at": "2027-01-02T08:19:27.584797+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
-    "min_rent": 1000,
+    "min_rent": 500,
     "max_rent": 2500,
     "areas": [
       "mitte",
@@ -14,6 +14,43 @@
     ]
   },
   "matches": [
+    {
+      "key": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::4|86.7||10409",
+      "title": "Greifswalder Str. 148, 10409 Berlin/Pankow",
+      "rooms": 4,
+      "size_qm": 86.68,
+      "rent": null,
+      "price_per_sqm": 10.2,
+      "district": "Prenzlauer Berg",
+      "plz": "10409",
+      "street": "Greifswalder Str. 148",
+      "url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung",
+      "site_url": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung",
+      "source_name": "gewobag.de",
+      "found_at": "2027-01-02T08:13:44.166465+00:00",
+      "rent_warm": 1141.86,
+      "rent_kalt_geschaetzt": 882,
+      "frei_ab": "01.12.2026",
+      "still_listed": true
+    },
+    {
+      "key": "https://inberlinwohnen.de/wohnungsfinder/::4|86.7|781.9|10409",
+      "title": "Greifswalder Straße 148, 10409 Pankow",
+      "rooms": 4,
+      "size_qm": 86.68,
+      "rent": 781.86,
+      "price_per_sqm": 9.0,
+      "district": "Pankow",
+      "plz": "10409",
+      "street": "Greifswalder Straße 148",
+      "url": "https://inberlinwohnen.de/wohnungsfinder/",
+      "site_url": "https://inberlinwohnen.de/wohnungsfinder/",
+      "source_name": "inberlinwohnen.de",
+      "found_at": "2027-01-02T08:11:19.845629+00:00",
+      "rent_warm": 1141.86,
+      "frei_ab": "01.12.2026",
+      "still_listed": true
+    },
     {
       "key": "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/platz-fuer-die-ganze-familie/2716",
       "title": "Platz für die ganze Familie!",
@@ -1376,6 +1413,23 @@
   ],
   "near_misses": [
     {
+      "key": "https://www.grandcityproperty.de/wohnung-berlin::https://www.grandcityproperty.de/mieten/wohnungssuche/rudersdorf-bei-berlin/neue-vogelsdorfer-strasse-7/5052_00702_034_0389",
+      "title": "Familien aufgepasst - 4-Zimmer-Wohnung mit Balk...",
+      "rooms": 4,
+      "size_qm": 85,
+      "rent": 944,
+      "price_per_sqm": 11.1,
+      "district": "Rüdersdorf bei Berlin",
+      "plz": null,
+      "street": "Neue Vogelsdorfer Straße 7",
+      "url": "https://www.grandcityproperty.de/mieten/wohnungssuche/rudersdorf-bei-berlin/neue-vogelsdorfer-strasse-7/5052_00702_034_0389",
+      "site_url": "https://www.grandcityproperty.de/wohnung-berlin",
+      "source_name": "grandcityproperty.de",
+      "found_at": "2027-01-02T08:11:49.777289+00:00",
+      "miss_reason": "lage_unklar",
+      "still_listed": true
+    },
+    {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7610801",
       "title": "Großzügige 4-Zimmer-Altbauwohnung mit Loggia und Aufzug in Berlin-Moabit",
       "rooms": 4,
@@ -1389,7 +1443,9 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2027-01-01T22:51:27.789284+00:00",
-      "miss_reason": "lage_unklar"
+      "miss_reason": "lage_unklar",
+      "still_listed": false,
+      "gone_since": "2027-01-02T08:19:27.580492+00:00"
     },
     {
       "key": "https://immonexxt.com/de/mietangebote-wohnen::https://immonexxt.com/immobilie/gut-geschnittene-familienwohnung-in-tegel-sued",
@@ -2177,12 +2233,13 @@
       "source_name": "kip.net",
       "found_at": "2026-12-16T03:19:09.326752+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true,
+      "still_listed": false,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::4|99|1432|14059",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7598621",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|99|1432|14059"
-      ]
+      ],
+      "gone_since": "2027-01-02T08:19:27.580492+00:00"
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::3|83|2150|10117",

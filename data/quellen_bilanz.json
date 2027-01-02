@@ -1137,6 +1137,13 @@
         1110,
         "2026-12-28",
         "Pappelallee 86, 10437 Pankow"
+      ],
+      "greifswalder straße 148 10409 pankow|87|4": [
+        4,
+        86.68,
+        782,
+        "2027-01-02",
+        "Greifswalder Straße 148, 10409 Pankow"
       ]
     }
   },
@@ -1443,6 +1450,13 @@
         1242,
         "2026-12-28",
         "3 Zimmer in zentraler Lage"
+      ],
+      "greifswalder str 148 10409 berlin pankow|87|4": [
+        4,
+        86.68,
+        882,
+        "2027-01-02",
+        "Greifswalder Str. 148, 10409 Berlin/Pankow"
       ]
     }
   },

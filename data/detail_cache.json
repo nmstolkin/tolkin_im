@@ -136,5 +136,213 @@
       "rent_warm": 2499.0,
       "plz": "14160"
     }
+  },
+  "https://www.livinginberlin.de/angebote/angebot/mieten/platz-fuer-die-ganze-familie/2716": {
+    "ts": "2027-01-02T14:42:50.424952+00:00",
+    "werte": {
+      "size_qm": 114.02,
+      "rent": 1881.0,
+      "rent_warm": 2218.0,
+      "flaechen": [
+        114.02
+      ],
+      "betraege": [
+        1881.0,
+        2218.0
+      ]
+    }
+  },
+  "https://www.flatbee.de/properties/property_detail/e8067bd3-Zimmerstra-e-93-Berlin-10117": {
+    "ts": "2027-01-02T14:43:23.141119+00:00",
+    "werte": {
+      "size_qm": 89.0,
+      "rooms": 3.0,
+      "rent": 2450.0,
+      "rent_warm": 2980.0,
+      "flaechen": [
+        89.0
+      ],
+      "betraege": [
+        165.0,
+        365.0,
+        398.0,
+        530.0,
+        1350.0,
+        1700.0,
+        2450.0,
+        2980.0,
+        7605.0
+      ]
+    }
+  },
+  "https://www.flatbee.de/properties/property_detail/71a86925-Zimmerstra-e-94-Berlin-10117": {
+    "ts": "2027-01-02T14:43:26.254166+00:00",
+    "werte": {
+      "size_qm": 90.0,
+      "rooms": 3.0,
+      "rent": 2340.0,
+      "rent_warm": 2790.0,
+      "flaechen": [
+        89.0,
+        90.0
+      ],
+      "betraege": [
+        365.0,
+        398.0,
+        450.0,
+        1350.0,
+        1700.0,
+        2340.0,
+        2790.0,
+        7020.0
+      ]
+    }
+  },
+  "https://www.immobilie1.de/10117-berlin-mitte-ortsteil-wohnung-grosszugige-4-zimmer-wohnung-mit-ca-87m2-ebk-und-balkon-in-berlin-mitte-30860385": {
+    "ts": "2027-01-02T14:43:42.135929+00:00",
+    "werte": {
+      "size_qm": 87.0,
+      "rooms": 4.0,
+      "rent": 2500.0,
+      "rent_warm": 2945.0,
+      "plz": "10178",
+      "street": "Gewerbe - Karl-Marx-Allee 31",
+      "frei_ab": "01.03.2024",
+      "flaechen": [
+        87.0,
+        87.6
+      ],
+      "betraege": [
+        445.0,
+        2500.0,
+        2945.0,
+        7500.0
+      ]
+    }
+  },
+  "https://www.engelvoelkers.com/de/de/exposes/3fed4ef5-0b10-5eea-9da7-7b170e9ee2a5": {
+    "ts": "2027-01-02T14:44:19.115080+00:00",
+    "werte": {
+      "size_qm": 107.0,
+      "rooms": 3.0,
+      "rent_warm": 2750.0,
+      "moebliert": true,
+      "frei_ab": "Januar 2027",
+      "flaechen": [
+        61.0,
+        64.0,
+        65.0,
+        88.0,
+        99.0,
+        106.0,
+        107.0,
+        113.0,
+        114.0,
+        131.0,
+        135.0,
+        153.0,
+        200.0,
+        545.0
+      ],
+      "betraege": [
+        175.0,
+        2750.0,
+        2850.0,
+        2889.0,
+        2984.0,
+        2987.0,
+        2996.0,
+        3000.0,
+        3017.0,
+        3045.0,
+        3188.0,
+        3190.0,
+        3245.0,
+        3260.0
+      ]
+    }
+  },
+  "https://www.engelvoelkers.com/de/de/exposes/a79f4499-3de2-52e6-b92a-4918df83b081": {
+    "ts": "2027-01-02T14:44:22.526299+00:00",
+    "werte": {
+      "size_qm": 86.0,
+      "rooms": 4.0,
+      "rent_warm": 2450.0,
+      "flaechen": [
+        61.0,
+        86.0,
+        88.0,
+        105.0,
+        107.0,
+        108.0,
+        113.0,
+        131.0
+      ],
+      "betraege": [
+        2450.0,
+        2497.0,
+        2525.0,
+        2550.0,
+        2584.0,
+        2610.0,
+        2750.0,
+        2767.0,
+        2780.0,
+        2782.0,
+        2800.0,
+        2850.0,
+        2889.0
+      ]
+    }
+  },
+  "https://www.klingerimmobilien.de/expose/attraktive-loft-wohnung-mit-balkon-in-begehrter-lage-freut-sich-ueber-neue-mieter/": {
+    "ts": "2027-01-02T14:45:02.872645+00:00",
+    "werte": {
+      "size_qm": 99.0,
+      "plz": "10405",
+      "flaechen": [
+        99.0
+      ],
+      "betraege": []
+    }
+  },
+  "https://www.klingerimmobilien.de/expose/moderne-3-zimmer-dachgeschosswohnung-mit-dachterrasse-im-begehrten-kollwitzkiez/": {
+    "ts": "2027-01-02T14:45:04.700155+00:00",
+    "werte": {
+      "size_qm": 102.0,
+      "rooms": 3.0,
+      "plz": "10405",
+      "flaechen": [
+        15.0,
+        101.89,
+        102.0
+      ],
+      "betraege": []
+    }
+  },
+  "https://www.klingerimmobilien.de/expose/bezugsfreie-loft-wohnung-mit-balkon-in-begehrter-prenzlauer-berg-lage/": {
+    "ts": "2027-01-02T14:45:06.042198+00:00",
+    "werte": {
+      "size_qm": 99.0,
+      "plz": "10405",
+      "flaechen": [
+        99.0
+      ],
+      "betraege": []
+    }
+  },
+  "https://www.klingerimmobilien.de/expose/3-zimmer-und-2-terrassen-in-zentraler-lage-mitten-im-herzen-von-charlottenburg/": {
+    "ts": "2027-01-02T14:45:07.395329+00:00",
+    "werte": {
+      "size_qm": 91.0,
+      "rooms": 3.0,
+      "plz": "10623",
+      "flaechen": [
+        15.0,
+        30.0,
+        91.0
+      ],
+      "betraege": []
+    }
   }
 }

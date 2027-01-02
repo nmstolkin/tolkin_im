@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:13:59.595393+00:00",
+  "generated_at": "2027-01-02T14:45:09.146388+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -14,6 +14,60 @@
     ]
   },
   "matches": [
+    {
+      "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::https://www.klingerimmobilien.de/expose/bezugsfreie-loft-wohnung-mit-balkon-in-begehrter-prenzlauer-berg-lage/",
+      "title": "++ Bezugsfreie Loft-Wohnung mit Balkon in begehrter Prenzlauer Berg Lage ++",
+      "rooms": 3,
+      "size_qm": 99,
+      "rent": 2150,
+      "price_per_sqm": 21.7,
+      "district": "Berlin",
+      "plz": "10405",
+      "street": null,
+      "url": "https://www.klingerimmobilien.de/expose/bezugsfreie-loft-wohnung-mit-balkon-in-begehrter-prenzlauer-berg-lage/",
+      "site_url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
+      "source_name": "klingerimmobilien.de",
+      "found_at": "2027-01-02T14:45:07.394760+00:00"
+    },
+    {
+      "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::https://www.klingerimmobilien.de/expose/moderne-3-zimmer-dachgeschosswohnung-mit-dachterrasse-im-begehrten-kollwitzkiez/",
+      "title": "+++ Moderne 3 Zimmer Dachgeschosswohnung mit Dachterrasse im begehrten Kollwitzkiez +++",
+      "rooms": 3,
+      "size_qm": 101.89,
+      "rent": 1681.2,
+      "price_per_sqm": 16.5,
+      "district": "Berlin",
+      "plz": "10405",
+      "street": null,
+      "url": "https://www.klingerimmobilien.de/expose/moderne-3-zimmer-dachgeschosswohnung-mit-dachterrasse-im-begehrten-kollwitzkiez/",
+      "site_url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
+      "source_name": "klingerimmobilien.de",
+      "found_at": "2027-01-02T14:45:06.041270+00:00",
+      "alias_keys": [
+        "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::u:3|101.9|10405",
+        "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/"
+      ],
+      "still_listed": true
+    },
+    {
+      "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::https://www.klingerimmobilien.de/expose/attraktive-loft-wohnung-mit-balkon-in-begehrter-lage-freut-sich-ueber-neue-mieter/",
+      "title": "++ Attraktive Loft-Wohnung mit Balkon in begehrter Lage freut sich über neue Mieter ++",
+      "rooms": 3,
+      "size_qm": 99,
+      "rent": 2376,
+      "price_per_sqm": 24.0,
+      "district": "Berlin",
+      "plz": "10405",
+      "street": null,
+      "url": "https://www.klingerimmobilien.de/expose/attraktive-loft-wohnung-mit-balkon-in-begehrter-lage-freut-sich-ueber-neue-mieter/",
+      "site_url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
+      "source_name": "klingerimmobilien.de",
+      "found_at": "2027-01-02T14:45:04.699638+00:00",
+      "alias_keys": [
+        "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::u:3|99|10405"
+      ],
+      "still_listed": true
+    },
     {
       "key": "https://www.gewobag.de/fuer-mietinteressentinnen/mietangebote/?objekttyp%5B%5D=wohnung::4|86.7||10409",
       "title": "Greifswalder Str. 148, 10409 Berlin/Pankow",
@@ -882,49 +936,6 @@
       "gone_since": "2026-11-09T15:55:11.683038+00:00"
     },
     {
-      "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::u:3|101.9|10405",
-      "title": "+++ Moderne 3 Zimmer Dachgeschosswohnung mit Dachterrasse im begehrten Kollwitzkiez +++",
-      "rooms": 3.0,
-      "size_qm": 101.89,
-      "rent": 1681.2,
-      "price_per_sqm": 16.5,
-      "district": "Berlin",
-      "plz": "10405",
-      "street": null,
-      "url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
-      "site_url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
-      "source_name": "klingerimmobilien.de",
-      "found_at": "2026-11-09T11:39:55.603465+00:00",
-      "still_listed": true,
-      "alias_keys": [
-        "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/"
-      ],
-      "status": "vermietet",
-      "passt_nicht": [
-        "referenzobjekt"
-      ]
-    },
-    {
-      "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::u:3|99|10405",
-      "title": "++ Attraktive Loft-Wohnung mit Balkon in begehrter Lage freut sich über neue Mieter ++",
-      "rooms": 3,
-      "size_qm": 99,
-      "rent": 2376,
-      "price_per_sqm": 24.0,
-      "district": "Berlin",
-      "plz": "10405",
-      "street": null,
-      "url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
-      "site_url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
-      "source_name": "klingerimmobilien.de",
-      "found_at": "2026-11-09T11:39:55.603465+00:00",
-      "still_listed": true,
-      "status": "vermietet",
-      "passt_nicht": [
-        "referenzobjekt"
-      ]
-    },
-    {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|99.1||10179",
       "title": "Exklusive 4-Zimmer-Wohnung mit Dachterrasse in Mitte",
       "rooms": 4,
@@ -1458,6 +1469,22 @@
     }
   ],
   "near_misses": [
+    {
+      "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::https://www.klingerimmobilien.de/expose/3-zimmer-und-2-terrassen-in-zentraler-lage-mitten-im-herzen-von-charlottenburg/",
+      "title": "+++ 3 Zimmer und 2 Terrassen in zentraler Lage – mitten im Herzen von Charlottenburg +++",
+      "rooms": 3,
+      "size_qm": 91,
+      "rent": 1300,
+      "price_per_sqm": 14.3,
+      "district": "Berlin",
+      "plz": "10623",
+      "street": null,
+      "url": "https://www.klingerimmobilien.de/expose/3-zimmer-und-2-terrassen-in-zentraler-lage-mitten-im-herzen-von-charlottenburg/",
+      "site_url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
+      "source_name": "klingerimmobilien.de",
+      "found_at": "2027-01-02T14:45:08.758552+00:00",
+      "miss_reason": "lage_unklar"
+    },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7610801",
       "title": "Großzügige 4-Zimmer-Altbauwohnung mit Loggia und Aufzug in Berlin-Moabit",

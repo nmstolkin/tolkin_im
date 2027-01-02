@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:48:18.009925+00:00",
+  "generated_at": "2027-01-02T13:13:59.595393+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -128,7 +128,8 @@
       "site_url": "https://www.flatbee.de/wohnung-mieten-berlin",
       "source_name": "flatbee.de",
       "found_at": "2026-12-27T17:49:09.537588+00:00",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2027-01-02T13:13:59.590231+00:00"
     },
     {
       "key": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::https://www.immobilie1.de/10117-berlin-deutschland-berlin-mitte-mitte-wohnung-luxuriose-exklusive-3-zimmer-wohnung-im-regierungsviertel-von-berlin-32610741",
@@ -233,7 +234,8 @@
         "flatbee.de"
       ],
       "alias_keys": [
-        "https://www.flatbee.de/wohnung-mieten-berlin::3|90|2340|10117"
+        "https://www.flatbee.de/wohnung-mieten-berlin::3|90|2340|10117",
+        "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/71a86925-zimmerstra-e-94-berlin-10117"
       ],
       "still_listed": true
     },
@@ -645,7 +647,8 @@
         "https://www.kip.net/berlin/mieten/wohnungen/1::3|82|1990|10707",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|82|1990|10707"
       ],
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2027-01-02T13:13:59.590231+00:00"
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7557975",
@@ -885,6 +888,22 @@
       ]
     },
     {
+      "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::u:3|99|10405",
+      "title": "++ Attraktive Loft-Wohnung mit Balkon in begehrter Lage freut sich über neue Mieter ++",
+      "rooms": 3,
+      "size_qm": 99,
+      "rent": 2376,
+      "price_per_sqm": 24.0,
+      "district": "Berlin",
+      "plz": "10405",
+      "street": null,
+      "url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
+      "site_url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
+      "source_name": "klingerimmobilien.de",
+      "found_at": "2026-11-09T11:39:55.603465+00:00",
+      "still_listed": true
+    },
+    {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|99.1||10179",
       "title": "Exklusive 4-Zimmer-Wohnung mit Dachterrasse in Mitte",
       "rooms": 4,
@@ -1106,11 +1125,12 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-11-06T16:08:11.487455+00:00",
-      "still_listed": true,
+      "still_listed": false,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::5|151|2490|10119",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7568931"
-      ]
+      ],
+      "gone_since": "2027-01-02T13:13:59.590231+00:00"
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|120.7||10179",
@@ -1356,6 +1376,23 @@
       "gone_since": "2026-11-09T15:55:11.683038+00:00"
     },
     {
+      "key": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1353",
+      "title": "Penthouse mit besten Aussichten! Schnittstelle Prenzlauer Berg-Mitte: 2 Terrasse ...",
+      "rooms": 4,
+      "size_qm": 147,
+      "rent": 2232,
+      "price_per_sqm": 15.2,
+      "district": "Prenzlauer Berg-Mitte",
+      "plz": "10435",
+      "street": null,
+      "url": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1353",
+      "site_url": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml",
+      "source_name": "smartsite2.myonoffice.de",
+      "found_at": "2026-10-27T15:24:59.084624+00:00",
+      "rent_warm": 2781,
+      "still_listed": true
+    },
+    {
       "key": "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::3|94.3|2260|10407",
       "title": "3 Zimmer Wohnung",
       "rooms": 3.0,
@@ -1410,23 +1447,6 @@
       "site_url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
       "source_name": "klingerimmobilien.de",
       "found_at": "2027-01-02T08:45:54.022616+00:00",
-      "miss_reason": "lage_unklar",
-      "still_listed": true
-    },
-    {
-      "key": "https://www.grandcityproperty.de/wohnung-berlin::https://www.grandcityproperty.de/mieten/wohnungssuche/rudersdorf-bei-berlin/neue-vogelsdorfer-strasse-7/5052_00702_034_0389",
-      "title": "Familien aufgepasst - 4-Zimmer-Wohnung mit Balk...",
-      "rooms": 4,
-      "size_qm": 85,
-      "rent": 944,
-      "price_per_sqm": 11.1,
-      "district": "Rüdersdorf bei Berlin",
-      "plz": null,
-      "street": "Neue Vogelsdorfer Straße 7",
-      "url": "https://www.grandcityproperty.de/mieten/wohnungssuche/rudersdorf-bei-berlin/neue-vogelsdorfer-strasse-7/5052_00702_034_0389",
-      "site_url": "https://www.grandcityproperty.de/wohnung-berlin",
-      "source_name": "grandcityproperty.de",
-      "found_at": "2027-01-02T08:44:37.534794+00:00",
       "miss_reason": "lage_unklar",
       "still_listed": true
     },
@@ -2296,10 +2316,11 @@
       "source_name": "flatbee.de",
       "found_at": "2026-11-26T09:51:33.768828+00:00",
       "miss_reason": "miete",
-      "still_listed": true,
+      "still_listed": false,
       "alias_keys": [
         "https://www.flatbee.de/wohnung-mieten-berlin::3|83|2150|10117"
-      ]
+      ],
+      "gone_since": "2027-01-02T13:13:59.592518+00:00"
     },
     {
       "key": "https://www.flatbee.de/wohnung-mieten-berlin::https://www.flatbee.de/properties/property_detail/71a86925-zimmerstra-e-94-berlin-10117",
@@ -2339,26 +2360,6 @@
       "still_listed": true,
       "alias_keys": [
         "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/prenzlauer-berg::5|550||friedrichshain"
-      ]
-    },
-    {
-      "key": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1353",
-      "title": "Penthouse mit besten Aussichten! Schnittstelle Prenzlauer Berg-Mitte: 2 Terrasse ...",
-      "rooms": 4,
-      "size_qm": 147,
-      "rent": null,
-      "price_per_sqm": null,
-      "district": "Prenzlauer Berg-Mitte",
-      "plz": "10435",
-      "street": null,
-      "url": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1353",
-      "site_url": "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml",
-      "source_name": "smartsite2.myonoffice.de",
-      "found_at": "2026-11-22T18:29:41.377440+00:00",
-      "miss_reason": "miete_unklar",
-      "still_listed": true,
-      "alias_keys": [
-        "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml::4|147||10435"
       ]
     },
     {
@@ -2527,8 +2528,8 @@
       "samples": 4
     },
     "kip.net": {
-      "median_hours": 199.7,
-      "samples": 6
+      "median_hours": 520.5,
+      "samples": 8
     },
     "ohne-makler.net": {
       "median_hours": 152.8,

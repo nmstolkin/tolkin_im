@@ -34,5 +34,107 @@
       "size_qm": 718.0,
       "rooms": 12.0
     }
+  },
+  "https://www.hausverwaltung-bauriedel.de/de/wohnungen/neue-kant-strasse-25/Aufgang-1-EG-3-Zimmer.php": {
+    "ts": "2027-01-02T13:08:13.754533+00:00",
+    "werte": {
+      "rooms": 3.0,
+      "rent": 990.0
+    }
+  },
+  "https://www.hausverwaltung-bauriedel.de/de/wohnungen/karl-marx-platz-3/vorderhaus-rechts-6-zimmer-2-OG.php": {
+    "ts": "2027-01-02T13:08:15.535989+00:00",
+    "werte": {
+      "size_qm": 140.7,
+      "rooms": 6.0,
+      "rent": 1450.0
+    }
+  },
+  "https://www.hausverwaltung-bauriedel.de/de/wohnungen/hultschiner-damm-14/1-5-zimmer-A-2-links.php": {
+    "ts": "2027-01-02T13:08:16.753581+00:00",
+    "werte": {
+      "size_qm": 987.0,
+      "rooms": 1.5,
+      "rent": 565.0
+    }
+  },
+  "https://www.hausverwaltung-bauriedel.de/de/wohnungen/hadlichstrasse-30/vorderhaus-links-4-zimmer.php": {
+    "ts": "2027-01-02T13:08:17.974837+00:00",
+    "werte": {
+      "size_qm": 105.88,
+      "rooms": 4.0,
+      "rent": 1450.0
+    }
+  },
+  "https://www.hausverwaltung-bauriedel.de/de/wohnungen/cotheniusstrasse-6/HH-rechts-2-zimmer-cotheniusstrasse-6.php": {
+    "ts": "2027-01-02T13:08:19.186072+00:00",
+    "werte": {
+      "rooms": 3.0,
+      "rent": 750.0
+    }
+  },
+  "https://www.kip.net/berlin/mieten/Wohnung_W7601267": {
+    "ts": "2027-01-02T13:09:06.800492+00:00",
+    "werte": {
+      "size_qm": 82.37,
+      "rooms": 3.0,
+      "rent": 1310.0,
+      "plz": "14059"
+    }
+  },
+  "https://www.ohne-makler.net/immobilie/6yq2jc": {
+    "ts": "2027-01-02T13:12:04.314618+00:00",
+    "werte": {
+      "size_qm": 125.93,
+      "rooms": 4.0,
+      "rent": 1900.0,
+      "plz": "10555"
+    }
+  },
+  "https://www.mueller-merkle.de/angebote/live-the-crown-experience-modernes-3-zimmer-apartment-mit-loggia-und-balkon": {
+    "ts": "2027-01-02T13:12:16.050391+00:00",
+    "werte": {
+      "size_qm": 89.03,
+      "rooms": 3.0,
+      "rent": 2063.0,
+      "rent_warm": 2499.0,
+      "plz": "10557",
+      "street": "Balkon Clara-Mleineck-Straße 4"
+    }
+  },
+  "https://www.engelvoelkers.com/de/de/exposes/da043af4-6bd8-55cf-8a2d-b0b6b627ec47": {
+    "ts": "2027-01-02T13:12:18.915666+00:00",
+    "werte": {
+      "size_qm": 108.0,
+      "rooms": 4.0,
+      "rent_warm": 2782.0,
+      "moebliert": true
+    }
+  },
+  "https://www.engelvoelkers.com/de/de/exposes/54ad0cdf-d402-5a0b-ab49-1e708d5d736c": {
+    "ts": "2027-01-02T13:12:20.567266+00:00",
+    "werte": {
+      "size_qm": 84.0,
+      "rooms": 3.0,
+      "rent_warm": 2395.0
+    }
+  },
+  "https://www.engelvoelkers.com/de/de/exposes/2fbb1eef-a45f-55cb-b9a4-65821373e0aa": {
+    "ts": "2027-01-02T13:12:22.148578+00:00",
+    "werte": {
+      "size_qm": 83.0,
+      "rooms": 3.0,
+      "rent_warm": 2132.0
+    }
+  },
+  "https://www.immobilie1.de/10555-berlin-mitte-wohnung-moderne-wohnung-mit-eigenem-garten-im-beliebten-hansaviertel-zwischen-spree-und-tiergarten-32952653": {
+    "ts": "2027-01-02T13:13:47.299661+00:00",
+    "werte": {
+      "size_qm": 87.0,
+      "rooms": 3.0,
+      "rent": 1830.0,
+      "rent_warm": 2499.0,
+      "plz": "14160"
+    }
   }
 }

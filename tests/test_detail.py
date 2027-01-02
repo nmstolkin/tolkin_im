@@ -119,3 +119,26 @@ def test_jsonld_liste_mit_direktlink_und_ohne_kaufobjekte():
             % (eintrag("https://x.de/a", 2000), eintrag("https://x.de/b", 399000)))
     (l,) = detail.extraktion.extract_jsonld_listings(BeautifulSoup(html, "html.parser"), "https://x.de/")
     assert l["url"] == "https://x.de/a"
+
+
+def test_alte_und_gefoerderte_angebote():
+    assert detail._bezug("Verfügbarkeit ab 01.03.2024") == "01.03.2024"
+    assert detail._bezug("kann ab Februar 2023 neu bezogen werden") == "Februar 2023"
+    assert detail._bezug("Baujahr 2019, Energieausweis gültig bis 07.04.2029") is None
+    assert k.matches_criteria({"frei_ab": "Februar 2023"}) == (False, ["veraltet"])
+    assert not k.ist_veraltet({"frei_ab": "sofort"}) and not k.ist_veraltet({"frei_ab": "01.12.2099"})
+    assert detail._GEFOERDERT.search("über 140% der Bundeseinkommensgrenze")
+
+
+def test_fremde_seite_wird_nicht_uebernommen():
+    werte = detail._zahlen("135 m² Pauschalmiete 4.000 € Nebenkosten 600 €")
+    assert not detail.passt_zur_seite({"size_qm": 135, "rent_warm": 1831}, werte)
+    assert detail.passt_zur_seite({"size_qm": 135, "rent_warm": 4000}, werte)
+    assert detail.passt_zur_seite({"size_qm": 135, "rent": 1830.97}, detail._zahlen("135 qm, EUR 1.830,97"))
+
+
+def test_umzug_nicht_nur_wegen_gleicher_flaeche():
+    import scrape
+    alt = {"key": "a", "title": "Altbau Olivaer Platz", "size_qm": 135, "rent_warm": 1831}
+    scrape.ziehe_um([alt], {"a": ("b", "https://x.de/b", "Kurfürstendamm", 135, {4000})})
+    assert alt["key"] == "a"

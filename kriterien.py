@@ -8,6 +8,7 @@ Alle Werte hier sind Vorgaben. config.json (auch aus der App änderbar)
 import math
 import re
 import time
+from datetime import date
 
 import requests
 
@@ -425,7 +426,7 @@ _TEMPORARY = re.compile(r"(wohnen auf zeit|auf zeit\b|zwischenmiete|zwischenverm
                         r"f(ü|ue)r \d+ monate\b|temporary rental|short[- ]?term)")
 _SHARED = re.compile(r"\b(wg[- ]zimmer|wg zimmer|zimmer in (einer |der )?wg|"
                      r"shared (apartment|flat)|wohngemeinschaft|room in)\b")
-_WBS = re.compile(r"\b(wbs|wohnberechtigungsschein)\b")
+_WBS = re.compile(r"\b(wbs|wohnberechtigungsschein|(bundes)?einkommensgrenzen?)\b")
 _WBS_VERNEINT = re.compile(r"(kein|keine|ohne|nicht)[\s\-]*(\w+[\s\-]+)?$")
 
 
@@ -494,6 +495,30 @@ def looks_temporary(listing):
 
 def looks_shared(listing):
     return listing.get("wg") is True or bool(_SHARED.search(_hay(listing)))
+
+
+VERALTET_TAGE = 180
+MONATE = ("januar februar märz april mai juni juli august september oktober "
+          "november dezember").split()
+_DATUM = re.compile(r"\b(?:(\d{1,2})\.\s?(\d{1,2})\.\s?(20\d\d)|(%s)\s+(20\d\d))" % "|".join(MONATE), re.I)
+
+
+def bezugsdatum(text):
+    m = _DATUM.search(str(text or ""))
+    if not m:
+        return None
+    try:
+        if m.group(1):
+            return date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+        return date(int(m.group(5)), MONATE.index(m.group(4).lower()) + 1, 1)
+    except ValueError:
+        return None
+
+
+def ist_veraltet(listing):
+    """Bezugstermin liegt so lange zurueck, dass das Angebot liegengeblieben ist."""
+    d = bezugsdatum(listing.get("frei_ab"))
+    return listing.get("veraltet") is True or bool(d and (date.today() - d).days > VERALTET_TAGE)
 
 
 def needs_wbs(listing):
@@ -653,6 +678,10 @@ def pruefe_lage(listing):
 
 def matches_criteria(listing):
     """(passt, gruende). Alle verletzten Kriterien werden gesammelt."""
+    if listing.get("falscher_link") is True:
+        return False, ["falscher_link"]
+    if ist_veraltet(listing):
+        return False, ["veraltet"]
     if looks_like_reference(listing):
         return False, ["referenzobjekt"]
     if looks_for_sale(listing):

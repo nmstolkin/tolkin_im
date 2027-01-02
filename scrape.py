@@ -155,8 +155,10 @@ def ziehe_um(eintraege, umzug):
         ziel = umzug.get(m.get("key"))
         if not ziel:
             continue
-        neu, url, titel, qm = ziel
-        if m.get("title") == titel or (qm and m.get("size_qm") == qm):
+        neu, url, titel, qm, mieten = ziel
+        miete_passt = any(abs(a - b) <= 0.02 * a for a in mieten
+                          for b in (m.get("rent"), m.get("rent_warm")) if b)
+        if m.get("title") == titel or (qm and m.get("size_qm") == qm and miete_passt):
             m.setdefault("alias_keys", []).append(m["key"])
             m["key"], m["url"] = neu, url
 
@@ -360,9 +362,12 @@ def update_app_data(new_matches, seen_keys_this_run=None, near_misses=None):
         _markiere_gelistet(matches, seen_keys_this_run)
     matches = fasse_gleiche_links_zusammen(matches)
     weg = S.get("vergeben", set())
+    befunde = S.get("befund", {})
     for m in matches:
         if weg.intersection(_alle_keys(m)):
             m["status"] = "vermietet"
+        for k in _alle_keys(m):
+            m.update(befunde.get(k, {}))
 
     # Dubletten: Schluessel des Duplikats als alias_keys am Haupteintrag
     # merken. Frueher fiel das Duplikat ganz heraus - sein Schluessel galt
@@ -399,7 +404,7 @@ def update_app_data(new_matches, seen_keys_this_run=None, near_misses=None):
     # Was schon Treffer ist, braucht nicht zusaetzlich unter "knapp" zu stehen
     treffer_sigs = {link_signatur(m) for m in deduped} - {None}
     near = [m for m in near if link_signatur(m) not in treffer_sigs
-            and not weg.intersection(_alle_keys(m))]
+            and not (weg | set(befunde)).intersection(_alle_keys(m))]
 
     quellen.speichern(deduped + near)
 
@@ -851,7 +856,8 @@ def pruefe_inserate(site, listings):
         if alte:
             url = urljoin(site, listing["url"])
             for alt in alte:
-                S["umzug"][alt] = (key, url, listing.get("title"), listing.get("size_qm"))
+                S["umzug"][alt] = (key, url, listing.get("title"), listing.get("size_qm"),
+                                   {listing.get("rent"), listing.get("rent_warm")} - {None})
             gemeldet = [S["gemeldet"][k] for k in [key, *alte] if k in S["gemeldet"]]
             if gemeldet:
                 # auch den Uebersichtsschluessel merken, falls der Link einmal fehlt
@@ -863,7 +869,7 @@ def pruefe_inserate(site, listings):
         passt, gruende = kriterien.matches_criteria(listing)
         # Fehlt eine Angabe, oder ist es ein neuer Treffer (moebliert?)
         unklar = gruende in (["miete_unklar"], ["lage_unklar"], ["miete_unklar", "lage_unklar"])
-        if unklar or (passt and key not in S["gemeldet"]):
+        if unklar or passt:
             url = urljoin(site, listing.get("url") or "")
             eigene = url != site and not listing.get("url_uebersicht") and sum(
                 urljoin(site, l.get("url") or "") == url for l in listings) == 1
@@ -875,6 +881,10 @@ def pruefe_inserate(site, listings):
                 listing["status"] = "vermietet"
                 S.setdefault("vergeben", set()).add(key)
                 passt, gruende = kriterien.matches_criteria(listing)
+        befund = {"veraltet": True} if "veraltet" in gruende else \
+            {"wbs": True} if "wbs" in gruende else {}
+        if befund:
+            S.setdefault("befund", {})[key] = befund
         if not passt:
             for g in gruende:
                 if g != "lage_ungeprueft":

@@ -9,6 +9,7 @@ from bs4 import BeautifulSoup
 
 import abruf
 import extraktion
+import kriterien
 import util
 
 DATEI = "data/detail_cache.json"
@@ -67,6 +68,12 @@ def lese(url, status_element=None):
         el = BeautifulSoup(html, "html.parser").select_one(status_element)
         if el and re.match(r"(Vermietet|Verkauft|Reserviert)\b", el.get_text(" ", strip=True), re.I):
             out["vergeben"] = True
+    alt_datum = _bezug(text)
+    if alt_datum:
+        out["frei_ab"] = alt_datum
+    if _GEFOERDERT.search(text):
+        out["wbs"] = True
+    out.update(_zahlen(text))
     cache[url] = {"ts": jetzt.isoformat(), "werte": out}
     util.save_json(DATEI, cache)
     return out
@@ -106,10 +113,54 @@ def vergeben(site, url):
     return bool(lese(url, STATUS_SEITEN[site]).get("vergeben"))
 
 
+_BEZUG = re.compile(
+    r"(?:verfügbar\w*|frei|bezugsfrei|bezugsfertig|mietbeginn|bezugstermin)\W{0,4}(?:ab\W{1,3})?"
+    r"((?:\d{1,2}\.\s?\d{1,2}\.\s?|(?:%(m)s)\s+)20\d\d)"
+    r"|\bab\s+((?:\d{1,2}\.\s?\d{1,2}\.\s?|(?:%(m)s)\s+)20\d\d)\s+(?:neu\s+)?"
+    r"(?:bezogen|beziehbar|bezugsfrei|verfügbar|frei)" % {"m": "|".join(kriterien.MONATE)}, re.I)
+_GEFOERDERT = re.compile(r"bundeseinkommensgrenze|einkommensgrenzen? beachten|"
+                         r"(?:wbs|wohnberechtigungsschein)[\s\-]*(?:ist )?erforderlich", re.I)
+
+
+def _bezug(text):
+    m = _BEZUG.search(text)
+    return (m.group(1) or m.group(2)) if m else None
+
+
+def _zahlen(text):
+    """Alle Flaechen und Eurobetraege der Seite, fuer den Abgleich mit dem Inserat."""
+    def werte(muster):
+        treffer = re.findall(muster, text)
+        return sorted({float((a or b).replace(".", "").replace(",", "."))
+                       for a, b in treffer if (a or b).strip(".,")})[:60]
+    zahl = r"(\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?)"
+    return {"flaechen": werte(zahl + r"\s*(?:m²|qm)()"),
+            "betraege": werte(zahl + r"(?:,-)?\s*(?:€|EUR)|(?:€|EUR)\s*" + zahl)}
+
+
+def passt_zur_seite(listing, werte):
+    """False, wenn die verlinkte Seite offensichtlich eine andere Wohnung zeigt."""
+    def fehlt(gesucht, vorhanden, spanne):
+        gesucht = [g for g in gesucht if isinstance(g, (int, float))]
+        return bool(gesucht and vorhanden) and not any(
+            abs(g - v) <= spanne for g in gesucht for v in vorhanden)
+    return not (fehlt([listing.get("size_qm")], werte.get("flaechen"), 1.5)
+                or fehlt([listing.get("rent"), listing.get("rent_warm")], werte.get("betraege"), 1.5))
+
+
 def ergaenze(listing, url):
     """Fuellt fehlende Angaben aus der Detailseite. True, wenn sich etwas aendert."""
     werte = lese(url)
+    if not passt_zur_seite(listing, werte):
+        # nichts von der fremden Seite uebernehmen, Link auf die Uebersicht
+        listing.update(url=None, url_uebersicht=False)
+        return True
     neu = False
+    for feld in ("frei_ab", "wbs"):
+        if werte.get(feld) and (feld == "frei_ab" and not listing.get(feld)
+                                or feld == "wbs" and not listing.get(feld)):
+            listing[feld] = werte[feld]
+            neu = True
     if not listing.get("rent") and not listing.get("rent_warm"):
         neu = ergaenze_miete(listing, url)
     for feld in ("plz", "street", "moebliert"):

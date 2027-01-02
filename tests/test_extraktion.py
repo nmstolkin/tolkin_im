@@ -297,7 +297,7 @@ def test_direktlink_meldet_nichts_erneut():
     l.update(url_vorher=_SEITE, url=_SEITE + "objekt/1")
     assert vorher in scrape.fruehere_schluessel(l, _SEITE)
     eintrag = {"key": vorher, "title": "A", "url": _SEITE}
-    scrape.ziehe_um([eintrag], {vorher: (scrape.listing_key(l, _SEITE), l["url"], "A", 90)})
+    scrape.ziehe_um([eintrag], {vorher: (scrape.listing_key(l, _SEITE), l["url"], "A", 90, {l.get("rent")} - {None})})
     assert eintrag["url"].endswith("objekt/1") and eintrag["alias_keys"] == [vorher]
 
 

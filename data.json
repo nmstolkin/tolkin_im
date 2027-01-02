@@ -36,6 +36,10 @@
       ],
       "alias_keys": [
         "https://inberlinwohnen.de/wohnungsfinder/::4|86.7|781.9|10409"
+      ],
+      "wbs": true,
+      "passt_nicht": [
+        "wbs"
       ]
     },
     {
@@ -93,7 +97,12 @@
         "https://www.immobilie1.de/immobilien/berlin/berlin-tiergarten/wohnung/mieten::https://www.immobilie1.de/10117-berlin-mitte-ortsteil-wohnung-grosszugige-4-zimmer-wohnung-mit-ca-87m2-ebk-und-balkon-in-berlin-mitte-30860385"
       ],
       "rent_warm": 2500,
-      "rent_kalt_geschaetzt": 2236
+      "rent_kalt_geschaetzt": 2236,
+      "veraltet": true,
+      "frei_ab": "01.03.2024",
+      "passt_nicht": [
+        "veraltet"
+      ]
     },
     {
       "key": "https://www.berlinhaus.com/mietangebote/::https://www.berlinhaus.com/immobilien/perfekter-grundriss-perfekte-lage-4021f37b",
@@ -732,7 +741,7 @@
       "district": null,
       "plz": "10707",
       "street": "Olivaer Platz",
-      "url": "https://www.immobilie1.de/10707-berlin-wohnung-kurfurstendammbalconylift3-bathroomsparking-lot-opt-32521023",
+      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten",
       "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten",
       "source_name": "immobilie1.de",
       "found_at": "2026-11-15T21:38:41.009628+00:00",
@@ -741,6 +750,10 @@
       "still_listed": true,
       "alias_keys": [
         "https://www.immobilie1.de/immobilien/berlin/berlin-charlottenburg/wohnung/mieten::4|135||10707"
+      ],
+      "falscher_link": true,
+      "passt_nicht": [
+        "falscher_link"
       ]
     },
     {
@@ -1398,7 +1411,11 @@
       "source_name": "smartsite2.myonoffice.de",
       "found_at": "2026-10-27T15:24:59.084624+00:00",
       "rent_warm": 2781,
-      "still_listed": true
+      "still_listed": true,
+      "veraltet": true,
+      "passt_nicht": [
+        "veraltet"
+      ]
     },
     {
       "key": "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::3|94.3|2260|10407",

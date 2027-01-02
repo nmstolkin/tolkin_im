@@ -96,7 +96,7 @@ Felder je Inserat (nicht angegeben -> null):
 - street: Straße und Hausnummer
 - url: Direktlink zum Inserat (so wie er auf der Seite steht)
 - status: "verfuegbar", "vermietet" oder "unklar"
-- wbs: true, wenn ein Wohnberechtigungsschein nötig ist; false, wenn ausdrücklich nicht
+- wbs: true, wenn ein Wohnberechtigungsschein nötig ist oder eine Einkommensgrenze gilt (geförderte Wohnung); false, wenn ausdrücklich nicht
 - moebliert: true bei möblierter Vermietung
 - befristet: true bei Zeitmiete/befristetem Vertrag/Wohnen auf Zeit
 - wg: true bei WG-Zimmer

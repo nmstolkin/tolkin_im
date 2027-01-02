@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T14:45:09.146388+00:00",
+  "generated_at": "2027-01-02T14:58:42.458171+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -27,7 +27,8 @@
       "url": "https://www.klingerimmobilien.de/expose/bezugsfreie-loft-wohnung-mit-balkon-in-begehrter-prenzlauer-berg-lage/",
       "site_url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
       "source_name": "klingerimmobilien.de",
-      "found_at": "2027-01-02T14:45:07.394760+00:00"
+      "found_at": "2027-01-02T14:45:07.394760+00:00",
+      "still_listed": true
     },
     {
       "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::https://www.klingerimmobilien.de/expose/moderne-3-zimmer-dachgeschosswohnung-mit-dachterrasse-im-begehrten-kollwitzkiez/",
@@ -1483,7 +1484,8 @@
       "site_url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
       "source_name": "klingerimmobilien.de",
       "found_at": "2027-01-02T14:45:08.758552+00:00",
-      "miss_reason": "lage_unklar"
+      "miss_reason": "lage_unklar",
+      "still_listed": true
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7610801",
@@ -2192,12 +2194,13 @@
       "source_name": "kip.net",
       "found_at": "2026-12-19T13:42:22.222868+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": true,
+      "still_listed": false,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::3|82|1310|14059",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7601267",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|82|1310|14059"
-      ]
+      ],
+      "gone_since": "2027-01-02T14:58:42.454642+00:00"
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|82.4|1310|14059",
@@ -2216,24 +2219,6 @@
       "miss_reason": "lage_unklar",
       "still_listed": false,
       "gone_since": "2026-12-19T18:01:12.373387+00:00"
-    },
-    {
-      "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|81|1288|14059",
-      "title": "3-Zimmer Dachgeschosswohnung in Charlottenburg",
-      "rooms": 3,
-      "size_qm": 81,
-      "rent": 1288,
-      "price_per_sqm": 15.9,
-      "district": "Charlottenburg",
-      "plz": "14059",
-      "street": null,
-      "url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
-      "site_url": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen",
-      "source_name": "kip.net",
-      "found_at": "2026-12-16T18:33:38.055469+00:00",
-      "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-19T13:49:17.981151+00:00"
     },
     {
       "key": "https://www.berlinhaus.com/mietangebote/::https://www.berlinhaus.com/immobilien/erstbezug-in-eines-der-exklusivsten-dachgeschosse-am-kurfuerstendamm-5e005f55",
@@ -2278,24 +2263,6 @@
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|99|1432|14059"
       ],
       "gone_since": "2027-01-02T08:19:27.580492+00:00"
-    },
-    {
-      "key": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten::3|83|2150|10117",
-      "title": "Großer Sonnen-Balkon! Gut geschnittene 3 Zimmer Wohnung mit ca. 82m² und EBK in Mitte!",
-      "rooms": 3,
-      "size_qm": 83,
-      "rent": 2150,
-      "price_per_sqm": 25.9,
-      "district": "Mitte",
-      "plz": "10117",
-      "street": null,
-      "url": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten",
-      "site_url": "https://www.immobilie1.de/immobilien/berlin/berlin-mitte/wohnung/mieten",
-      "source_name": "immobilie1.de",
-      "found_at": "2026-12-08T19:42:24.753812+00:00",
-      "miss_reason": "miete",
-      "still_listed": false,
-      "gone_since": "2026-12-19T13:49:17.981151+00:00"
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::https://www.engelvoelkers.com/de/de/exposes/2fbb1eef-a45f-55cb-b9a4-65821373e0aa",

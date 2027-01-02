@@ -142,3 +142,17 @@ def test_umzug_nicht_nur_wegen_gleicher_flaeche():
     alt = {"key": "a", "title": "Altbau Olivaer Platz", "size_qm": 135, "rent_warm": 1831}
     scrape.ziehe_um([alt], {"a": ("b", "https://x.de/b", "Kurfürstendamm", 135, {4000})})
     assert alt["key"] == "a"
+
+
+def test_covivio_schnittstelle(monkeypatch):
+    import json
+    o = {"title": "Altbau", "ort": "Berlin", "objektart": "wohnung", "plz": "10115", "strasse": "Linienstraße",
+         "hausnummer": "1", "anzahl_zimmer": "4", "wohnflaeche": "167.22", "kaltmiete": "2.943,00",
+         "warmmiete": "3.400,00", "url": "https://x.de/o"}
+    antwort = json.dumps({"success": True, "data": json.dumps({"objects": [o, dict(o, ort="Essen")]})})
+    monkeypatch.setattr(detail.abruf, "fetch", lambda u: (antwort, None))
+    site = next(iter(detail.SCHNITTSTELLEN))
+    (l,) = detail.aus_schnittstelle(site)
+    assert (l["rooms"], l["size_qm"], l["rent"], l["street"]) == (4, 167.22, 2943, "Linienstraße 1")
+    monkeypatch.setattr(detail.abruf, "fetch", lambda u: (None, "403"))
+    assert detail.aus_schnittstelle(site) is None

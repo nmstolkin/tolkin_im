@@ -562,6 +562,12 @@ def auswerten(r, mit_cache=True, batch_erlaubt=False):
 
 def _inserate_lesen(r, mit_cache, batch_erlaubt):
     """Eine Seite auswerten: strukturiert -> Feed -> Cache -> Vorfilter -> KI."""
+    if r["site"] in detail.SCHNITTSTELLEN:
+        liste = detail.aus_schnittstelle(r["site"])
+        if liste is not None:
+            r.update(listings=liste, quelle="schnittstelle")
+            return r
+
     gefunden, art = extraktion.strukturierte_inserate(r["html"], r["page_url"], r["xhr"])
     if gefunden:
         r.update(listings=gefunden, quelle=art)
@@ -751,7 +757,8 @@ def links_nachtragen(r):
 
 def folgeseiten(r):
     """'Weiter'-Links verfolgen (nur bei normal abgerufenen HTML-Seiten)."""
-    if not r["listings"] or r.get("aus_cache") or r["quelle"] == "feed" or r["gerendert"]:
+    if not r["listings"] or r.get("aus_cache") or r["quelle"] in ("feed", "schnittstelle") \
+            or r["gerendert"]:
         return r
     listings = list(r["listings"])
     gesehen = {r["site"], r["page_url"]}

@@ -1,5 +1,6 @@
 """Detailseiten: fehlende Mieten nachlesen und Quellen auswerten, deren
 Uebersicht weder Preis noch Flaeche nennt. Alles per Regex, ohne KI."""
+import json
 import re
 import time
 from datetime import datetime, timedelta, timezone
@@ -29,6 +30,12 @@ STATUS_SEITEN = {
     "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/": ".wlac-shortexpose",
 }
 GILT_STATUS_TAGE = 1
+
+# Quellen mit eigener Datenschnittstelle; die Seite selbst enthaelt keine Inserate
+SCHNITTSTELLEN = {
+    "https://www.covivio.immo/wohnen/immobilie-finden/":
+        "https://www.covivio.immo/wp/wp-admin/admin-ajax.php?action=search_object_list",
+}
 
 abrufe = 0
 
@@ -184,6 +191,34 @@ def ergaenze_miete(listing, url):
             listing["rent_quelle"] = "detailseite"
             fund = True
     return fund
+
+
+def _zahl(s, deutsch=True):
+    s = str(s or "").strip()
+    if deutsch:
+        s = s.replace(".", "").replace(",", ".")
+    try:
+        return float(s) or None
+    except ValueError:
+        return None
+
+
+def aus_schnittstelle(site):
+    """Berliner Wohnungen aus der Schnittstelle, None wenn sie nicht antwortet."""
+    antwort, fehler = abruf.fetch(SCHNITTSTELLEN[site])
+    try:
+        objekte = json.loads(json.loads(antwort)["data"])["objects"]
+        return [{
+            "title": o.get("title"), "url": o.get("url"), "plz": o.get("plz"),
+            "street": f"{o.get('strasse') or ''} {o.get('hausnummer') or ''}".strip() or None,
+            "district": o.get("regionaler_zusatz") or o.get("ort"),
+            "rooms": _zahl(o.get("anzahl_zimmer"), deutsch=False),
+            "size_qm": _zahl(o.get("wohnflaeche"), deutsch=False),
+            "rent": _zahl(o.get("kaltmiete")), "rent_warm": _zahl(o.get("warmmiete")),
+        } for o in objekte if o.get("ort") == "Berlin" and o.get("objektart") == "wohnung"]
+    except Exception as e:
+        print(f"     Schnittstelle unbrauchbar: {str(fehler or e)[:100]}")
+        return None
 
 
 def inserate(site, html, page_url):

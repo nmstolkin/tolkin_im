@@ -359,6 +359,10 @@ def update_app_data(new_matches, seen_keys_this_run=None, near_misses=None):
     if seen_keys_this_run:
         _markiere_gelistet(matches, seen_keys_this_run)
     matches = fasse_gleiche_links_zusammen(matches)
+    weg = S.get("vergeben", set())
+    for m in matches:
+        if weg.intersection(_alle_keys(m)):
+            m["status"] = "vermietet"
 
     # Dubletten: Schluessel des Duplikats als alias_keys am Haupteintrag
     # merken. Frueher fiel das Duplikat ganz heraus - sein Schluessel galt
@@ -394,7 +398,8 @@ def update_app_data(new_matches, seen_keys_this_run=None, near_misses=None):
         near = merge_near_misses(near, near_misses or [], seen_keys_this_run)
     # Was schon Treffer ist, braucht nicht zusaetzlich unter "knapp" zu stehen
     treffer_sigs = {link_signatur(m) for m in deduped} - {None}
-    near = [m for m in near if link_signatur(m) not in treffer_sigs]
+    near = [m for m in near if link_signatur(m) not in treffer_sigs
+            and not weg.intersection(_alle_keys(m))]
 
     quellen.speichern(deduped + near)
 
@@ -863,6 +868,12 @@ def pruefe_inserate(site, listings):
             eigene = url != site and not listing.get("url_uebersicht") and sum(
                 urljoin(site, l.get("url") or "") == url for l in listings) == 1
             if eigene and not budget_exceeded() and detail.ergaenze(listing, url):
+                passt, gruende = kriterien.matches_criteria(listing)
+        if site in detail.STATUS_SEITEN and (passt or kriterien.is_near_miss(listing, gruende)):
+            url = urljoin(site, listing.get("url") or "")
+            if url != site and not budget_exceeded() and detail.vergeben(site, url):
+                listing["status"] = "vermietet"
+                S.setdefault("vergeben", set()).add(key)
                 passt, gruende = kriterien.matches_criteria(listing)
         if not passt:
             for g in gruende:

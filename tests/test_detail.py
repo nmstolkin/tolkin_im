@@ -100,3 +100,22 @@ def test_bestand_wird_markiert(monkeypatch):
     gut = dict(alt, rent=2000, passt_nicht=["miete"])
     scrape.pruefe_bestand([alt, gut])
     assert alt["passt_nicht"] == ["miete"] and "passt_nicht" not in gut
+
+
+def test_vermietet_auf_der_detailseite(monkeypatch):
+    site = next(iter(detail.STATUS_SEITEN))
+    for status, erwartet in (("Vermietet", True), ("Verkauft", True), ("Eckdaten", False)):
+        seite = f'<div class="wlac-main wlac-shortexpose"> <p>{status}</p> Vermietet Nein</div>'
+        monkeypatch.setattr(detail.abruf, "fetch", lambda u: (seite, 200))
+        assert detail.vergeben(site, f"https://x.de/{status}") is erwartet
+
+
+def test_jsonld_liste_mit_direktlink_und_ohne_kaufobjekte():
+    from bs4 import BeautifulSoup
+    def eintrag(url, preis):
+        return ('{"@type":"ListItem","url":"%s","item":{"@type":"Apartment","name":"Wohnung",'
+                '"numberOfRooms":3,"floorSize":"90","offers":{"price":%s}}}' % (url, preis))
+    html = ('<script type="application/ld+json">{"@type":"ItemList","itemListElement":[%s,%s]}</script>'
+            % (eintrag("https://x.de/a", 2000), eintrag("https://x.de/b", 399000)))
+    (l,) = detail.extraktion.extract_jsonld_listings(BeautifulSoup(html, "html.parser"), "https://x.de/")
+    assert l["url"] == "https://x.de/a"

@@ -5,6 +5,8 @@ import time
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urljoin
 
+from bs4 import BeautifulSoup
+
 import abruf
 import extraktion
 import util
@@ -20,10 +22,17 @@ QUELLEN = {
         r"wohnungen/[^\"'#?]+/[^\"'#?]+\.php",
 }
 
+# Quellen, deren Uebersicht auch Vermietetes als verfuegbar auszeichnet:
+# Element der Detailseite, das den Status traegt
+STATUS_SEITEN = {
+    "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/": ".wlac-shortexpose",
+}
+GILT_STATUS_TAGE = 1
+
 abrufe = 0
 
 
-def lese(url):
+def lese(url, status_element=None):
     """{rent, rent_warm, size_qm, rooms, plz, street, moebliert} der Detailseite (leer, wenn nichts da).
     Ein alter Stand ueberbrueckt Abruffehler und das Abruflimit."""
     global abrufe
@@ -32,6 +41,8 @@ def lese(url):
     jetzt = datetime.now(timezone.utc)
     if alt:
         tage = GILT_TAGE if alt["werte"] else GILT_LEER_TAGE
+        if status_element:
+            tage = GILT_STATUS_TAGE
         if jetzt - datetime.fromisoformat(alt["ts"]) < timedelta(days=tage):
             return alt["werte"]
     if abrufe >= MAX_ABRUFE:
@@ -52,6 +63,10 @@ def lese(url):
     out.update(_adresse(text))
     if _moebliert(text):
         out["moebliert"] = True
+    if status_element:
+        el = BeautifulSoup(html, "html.parser").select_one(status_element)
+        if el and re.match(r"(Vermietet|Verkauft|Reserviert)\b", el.get_text(" ", strip=True), re.I):
+            out["vergeben"] = True
     cache[url] = {"ts": jetzt.isoformat(), "werte": out}
     util.save_json(DATEI, cache)
     return out
@@ -84,6 +99,11 @@ def _moebliert(text):
     return any(not re.search(r"(nicht|un|optional|wahlweise|auf wunsch)\W*$",
                              text[max(0, m.start() - 20):m.start()], re.I)
                for m in _MOEBEL.finditer(text))
+
+
+def vergeben(site, url):
+    """True, wenn die Detailseite das Objekt als vermietet o. ae. ausweist."""
+    return bool(lese(url, STATUS_SEITEN[site]).get("vergeben"))
 
 
 def ergaenze(listing, url):

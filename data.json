@@ -885,6 +885,10 @@
       "still_listed": true,
       "alias_keys": [
         "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/"
+      ],
+      "status": "vermietet",
+      "passt_nicht": [
+        "referenzobjekt"
       ]
     },
     {
@@ -901,7 +905,11 @@
       "site_url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
       "source_name": "klingerimmobilien.de",
       "found_at": "2026-11-09T11:39:55.603465+00:00",
-      "still_listed": true
+      "still_listed": true,
+      "status": "vermietet",
+      "passt_nicht": [
+        "referenzobjekt"
+      ]
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|99.1||10179",
@@ -1433,23 +1441,6 @@
     }
   ],
   "near_misses": [
-    {
-      "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::u:4|116.4|10777",
-      "title": "Repräsentatives Altbau-Juwel im beliebten Winterfeldtkiez: Großzügige 4-Zimmer-Wohnung mit Balkon",
-      "rooms": 4,
-      "size_qm": 116.4,
-      "rent": null,
-      "price_per_sqm": null,
-      "district": "Berlin",
-      "plz": "10777",
-      "street": null,
-      "url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
-      "site_url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
-      "source_name": "klingerimmobilien.de",
-      "found_at": "2027-01-02T08:45:54.022616+00:00",
-      "miss_reason": "lage_unklar",
-      "still_listed": true
-    },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7610801",
       "title": "Großzügige 4-Zimmer-Altbauwohnung mit Loggia und Aufzug in Berlin-Moabit",
@@ -2101,23 +2092,6 @@
       "gone_since": "2027-01-01T16:20:30.463074+00:00"
     },
     {
-      "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::u:3|91|10623",
-      "title": "+++ 3 Zimmer und 2 Terrassen in zentraler Lage – mitten im Herzen von Charlottenburg +++",
-      "rooms": 3,
-      "size_qm": 91,
-      "rent": 1300,
-      "price_per_sqm": 14.3,
-      "district": "Berlin",
-      "plz": "10623",
-      "street": null,
-      "url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
-      "site_url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
-      "source_name": "klingerimmobilien.de",
-      "found_at": "2026-12-23T08:59:06.889819+00:00",
-      "miss_reason": "lage_unklar",
-      "still_listed": true
-    },
-    {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/301794",
       "title": "Kastanienallee 32 - Komplette 4. Etage - 217 qm - Wohnzimmer 50 qm - von privat - Preissenkung!",
       "rooms": 6,
@@ -2488,26 +2462,6 @@
         "https://imw-wus.de/::https://imw-wus.de/"
       ],
       "gone_since": "2026-12-23T09:05:18.850196+00:00"
-    },
-    {
-      "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::u:3|99|10405",
-      "title": "++ Bezugsfreie Loft-Wohnung mit Balkon in begehrter Prenzlauer Berg Lage ++",
-      "rooms": 3.0,
-      "size_qm": 99.0,
-      "rent": 2150.0,
-      "price_per_sqm": 21.7,
-      "district": "Berlin",
-      "plz": "10405",
-      "street": null,
-      "url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
-      "site_url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
-      "source_name": "klingerimmobilien.de",
-      "found_at": "2026-11-09T11:40:01.657266+00:00",
-      "miss_reason": "miete",
-      "still_listed": true,
-      "alias_keys": [
-        "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/"
-      ]
     }
   ],
   "time_online": {

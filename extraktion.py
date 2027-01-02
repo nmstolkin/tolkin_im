@@ -646,6 +646,10 @@ def _schema_org_eintrag(d, basis_url):
     if not isinstance(adresse, dict):
         adresse = {}
 
+    # Fuenfstellige Preise sind Kaufpreise, keine Mieten
+    if (_wert_zahl(angebot.get("price")) or _wert_zahl(d.get("price")) or 0) >= 20000:
+        return None
+
     aus_text = _werte_aus_freitext(freitext)
     eintrag = {
         "title": name,
@@ -666,11 +670,26 @@ def _schema_org_eintrag(d, basis_url):
     return None
 
 
+def _vererbe_listen_url(d):
+    """In ItemList steht der Direktlink am ListItem, nicht am Inserat selbst."""
+    if isinstance(d, list):
+        for x in d:
+            _vererbe_listen_url(x)
+    elif isinstance(d, dict):
+        item = d.get("item")
+        if isinstance(item, dict) and isinstance(d.get("url"), str):
+            item.setdefault("url", d["url"])
+        for x in d.values():
+            _vererbe_listen_url(x)
+
+
 def extract_jsonld_listings(soup, basis_url):
     kandidaten = []
     for tag in soup.find_all("script", attrs={"type": "application/ld+json"}):
         try:
-            kandidaten.extend(_ld_objekte(json.loads(tag.string or tag.get_text() or "")))
+            daten = json.loads(tag.string or tag.get_text() or "")
+            _vererbe_listen_url(daten)
+            kandidaten.extend(_ld_objekte(daten))
         except Exception:
             continue
     return [e for e in (_schema_org_eintrag(d, basis_url) for d in kandidaten) if e]

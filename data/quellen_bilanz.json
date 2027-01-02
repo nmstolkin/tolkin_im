@@ -1306,6 +1306,13 @@
         2901,
         "2026-12-26",
         "Luxus Dachgeschoss mit Deckenkühlung, Luft-Wärmepumpe und 360° Aufdachterrasse"
+      ],
+      "modernes wohnen in der euopacity 3 zimme|84|3": [
+        3,
+        84,
+        2143,
+        "2027-01-02",
+        "Modernes Wohnen in der Euopacity: 3-Zimmer-Apartment mit Wasserblick"
       ]
     }
   },
@@ -1707,6 +1714,18 @@
         1049,
         "2027-01-01",
         "Gut geschnittene Familienwohnung in Tegel- Süd"
+      ]
+    }
+  },
+  "allod.de": {
+    "url": "https://www.allod.de/angebote",
+    "wohnungen": {
+      "2 20121 1 1007|136|3": [
+        3,
+        136.16,
+        null,
+        "2027-01-02",
+        "2.20121.1.1007"
       ]
     }
   }

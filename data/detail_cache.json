@@ -344,5 +344,43 @@
       ],
       "betraege": []
     }
+  },
+  "https://www.kip.net/berlin/mieten/Wohnung_W7610801": {
+    "ts": "2027-01-02T16:26:06.845170+00:00",
+    "werte": {
+      "size_qm": 125.93,
+      "rooms": 4.0,
+      "rent": 1900.0,
+      "plz": "10555",
+      "frei_ab": "01.04.2027",
+      "flaechen": [
+        0.99,
+        1.07,
+        3.3,
+        4.94,
+        11.31,
+        28.77,
+        125.93
+      ],
+      "betraege": [
+        120.0,
+        1900.0,
+        5700.0
+      ]
+    }
+  },
+  "https://www.berlinhaus.com/immobilien/beeindruckende-loftflaeche-188-m2-nahe-potsdamer-platz-72a0ad6b": {
+    "ts": "2027-01-02T16:36:03.755963+00:00",
+    "werte": {
+      "size_qm": 188.0,
+      "flaechen": [
+        28.5,
+        63.84,
+        162.8,
+        188.0,
+        220.0
+      ],
+      "betraege": []
+    }
   }
 }

@@ -402,10 +402,6 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7609883"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|35||10963",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::6|185|2500|12207",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|52|1275|13585",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|46|1500|10627",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|118|1890|10551",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|110||12207",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|10||12209",
@@ -801,7 +797,11 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7610333",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7611165",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7610097",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7611397"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7611397",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7611495",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7609953",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7610801",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7611371"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -1432,7 +1432,8 @@
     "https://www.habitare-immobilien.de/angebote::kfz-stellplätze in der neltestraße - provisionsfrei!",
     "https://www.habitare-immobilien.de/angebote::nie wieder parkplatzsuche! kfz-stellplatz in der buhrowstraße zu vermieten",
     "https://www.habitare-immobilien.de/angebote::u:klingsorstraße: nie wieder parkplatzsuche! tiefgaragenstellplatz",
-    "https://www.habitare-immobilien.de/angebote::u:klingsorstraße: nie wieder parkplatzsuche! tiefgaragenstellplatz ab sofort zu vermieten!"
+    "https://www.habitare-immobilien.de/angebote::u:klingsorstraße: nie wieder parkplatzsuche! tiefgaragenstellplatz ab sofort zu vermieten!",
+    "https://www.habitare-immobilien.de/angebote::u:tiefgaragenstellplatz klingsorstraße"
   ],
   "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00": [
     "https://pandion-service.de/immobilien/?post_type=immomakler_object&vermarktungsart=miete&nutzungsart&typ&ort=berlin&collapse=out&von-qm=0.00&bis-qm=115.00&von-zimmer=0.00&bis-zimmer=4.00&von-kaltmiete=0.00&bis-kaltmiete=6000.00&von-kaufpreis=0.00&bis-kaufpreis=1000000.00::2|52.6|1400|10407",
@@ -1774,7 +1775,8 @@
     "https://www.woelki-pm.de/#nean::2|||grunewald",
     "https://www.woelki-pm.de/#nean::2|78|630|spandau",
     "https://www.woelki-pm.de/#nean::https://www.woelki-pm.de/property/rent-spandau",
-    "https://www.woelki-pm.de/#nean::https://www.woelki-pm.de/property/willkommen in der landshuter str. 4"
+    "https://www.woelki-pm.de/#nean::https://www.woelki-pm.de/property/willkommen in der landshuter str. 4",
+    "https://www.woelki-pm.de/#nean::https://www.woelki-pm.de/property/rent-kurfurstendamm-193-haus-cumberland"
   ],
   "https://www.grandcityproperty.de/wohnung-berlin": [
     "https://www.grandcityproperty.de/wohnung-berlin::3|59|595|rüdersdorf bei berlin",
@@ -3702,7 +3704,6 @@
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/25476741": [],
   "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/": [
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|156||10249",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::7|114||12305",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::5.5|200||12205",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|50||12105",
@@ -4101,7 +4102,8 @@
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/s4h7rb",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/bw427j",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/xm9f7a",
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/4355q8"
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/4355q8",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/j728jq"
   ],
   "https://www.flatbee.de/wohnung-mieten-berlin": [
     "https://www.flatbee.de/wohnung-mieten-berlin::2||552|10967",

@@ -446,6 +446,10 @@ _PRO_QM_KALT = (4.0, 60.0)
 _PRO_QM_WARM = (5.0, 75.0)
 
 
+_NAECHSTER = re.compile(r"\s*(?::|(?:ca\.?\s*)?(?:(?:€|EUR)\s*\d|\d[\d.,]{2,}\s*(?:€|EUR)))",
+                        re.IGNORECASE)
+
+
 def _geld_kandidaten(text):
     """Alle Betraege mit Waehrungszeichen, als (Wert, Anfang, Ende)."""
     for m in _RE_GELD.finditer(text):
@@ -463,7 +467,9 @@ def _label_abstand(text, start, ende, muster):
     vor = text[max(0, start - _LABEL_FENSTER):start]
     nach = text[ende:ende + _LABEL_FENSTER]
     abstaende = [len(vor) - t.end() for t in muster.finditer(vor)]
-    abstaende += [t.start() for t in muster.finditer(nach)]
+    # "2.232 € Warmmiete: 2.781 €": das Label dahinter gehoert zum naechsten Betrag
+    abstaende += [t.start() for t in muster.finditer(nach)
+                  if not _NAECHSTER.match(text, ende + t.end())]
     return min(abstaende) if abstaende else None
 
 

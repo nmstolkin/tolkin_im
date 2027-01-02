@@ -709,4 +709,6 @@ def _ist_knapp(listing, grund):
 
 def is_near_miss(listing, gruende):
     """Genau EIN Kriterium knapp verfehlt - oder Lage nicht pruefbar."""
+    if gruende == ["miete_unklar", "lage_unklar"]:
+        return True
     return len(gruende) == 1 and _ist_knapp(listing, gruende[0])

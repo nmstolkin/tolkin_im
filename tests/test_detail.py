@@ -1,0 +1,46 @@
+import pytest
+
+import detail
+import kriterien as k
+
+SEITE = ("<html><body><h1>4-Zimmerwohnung</h1><p>Größe 105,88 m²</p>"
+         "<p>Miete (kalt) 1450 € / Monat</p><p>Nebenkosten ca. 255 € / Monat</p></body></html>")
+UEBERSICHT = next(iter(detail.QUELLEN))
+
+
+@pytest.fixture(autouse=True)
+def ohne_netz(monkeypatch, tmp_path):
+    monkeypatch.setattr(detail, "DATEI", str(tmp_path / "c.json"))
+    monkeypatch.setattr(detail, "abrufe", 0)
+    monkeypatch.setattr(detail.time, "sleep", lambda s: None)
+    monkeypatch.setattr(detail.abruf, "fetch", lambda u: (SEITE, 200))
+
+
+def test_inserate_aus_detailseiten():
+    html = '<a href="wohnungen/hadlichstrasse-30/vorderhaus-links-4-zimmer.php">Pankow</a><a href="kontakt.php">x</a>'
+    (l,) = detail.inserate(UEBERSICHT, html, UEBERSICHT)
+    assert (l["rooms"], l["size_qm"], l["rent"], l["street"]) == (4, 105.88, 1450, "Hadlichstrasse 30")
+    assert l["title"] == "4-Zimmer-Wohnung Hadlichstrasse 30"
+
+
+def test_fehlende_miete_wird_ergaenzt_und_gemerkt(monkeypatch):
+    listing = {"size_qm": 105}
+    assert detail.ergaenze_miete(listing, "https://x.de/1") and listing["rent"] == 1450
+    monkeypatch.setattr(detail.abruf, "fetch", lambda u: pytest.fail("steht im Cache"))
+    assert detail.ergaenze_miete({"size_qm": 105}, "https://x.de/1")
+
+
+def test_ohne_miete_und_mit_unklarer_lage_bleibt_sichtbar():
+    assert k.is_near_miss({}, ["miete_unklar", "lage_unklar"])
+    assert not k.is_near_miss({}, ["miete_unklar", "lage"])
+
+
+@pytest.mark.parametrize("text", [
+    "Netto Kaltmiete: 2.232 € Warmmiete: 2.781 €",
+    "Netto Kaltmiete 2.232 €\nWarmmiete 2.781 € Nebenkosten: 549 €",
+    "Kaltmiete: 2.232,00 EUR\nNebenkosten: 549 EUR\nWarmmiete: 2.781 EUR",
+    "2.232 € kalt, 2.781 € warm",
+])
+def test_kalt_und_warm_werden_nicht_vertauscht(text):
+    m = detail.extraktion.mieten_aus_text(text)
+    assert (m.get("rent"), m.get("rent_warm")) == (2232, 2781)

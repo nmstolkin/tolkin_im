@@ -29,6 +29,7 @@ from datetime import datetime
 import requests
 
 import abruf
+import detail
 import extraktion
 import kriterien
 import quellen
@@ -544,6 +545,11 @@ def _inserate_lesen(r, mit_cache, batch_erlaubt):
                      ziel_url=c.get("ziel_url"))
             return r
 
+    if r["site"] in detail.QUELLEN:
+        r.update(listings=detail.inserate(r["site"], r["html"], r["page_url"]),
+                 quelle="detailseiten")
+        return r
+
     if extraktion.sieht_leer_aus(text):
         r.update(listings=[], quelle="vorfilter")
         return r
@@ -816,13 +822,20 @@ def pruefe_inserate(site, listings):
         # Kriterien auf JEDES Inserat (nicht nur neue) - sonst greift eine
         # Lockerung der Kriterien nie fuer laengst bekannte Wohnungen.
         passt, gruende = kriterien.matches_criteria(listing)
+        # Fehlt nur die Miete (oder Miete und Lage), auf der Detailseite nachsehen
+        if gruende in (["miete_unklar"], ["miete_unklar", "lage_unklar"]):
+            url = urljoin(site, listing.get("url") or "")
+            eigene = url != site and not listing.get("url_uebersicht") and sum(
+                urljoin(site, l.get("url") or "") == url for l in listings) == 1
+            if eigene and not budget_exceeded() and detail.ergaenze_miete(listing, url):
+                passt, gruende = kriterien.matches_criteria(listing)
         if not passt:
             for g in gruende:
                 if g != "lage_ungeprueft":
                     S["rejected"][g] = S["rejected"].get(g, 0) + 1
             if kriterien.is_near_miss(listing, gruende):
                 rec = build_match_record(key, listing, site)
-                rec["miss_reason"] = gruende[0]
+                rec["miss_reason"] = "lage_unklar" if "lage_unklar" in gruende else gruende[0]
                 S["near"].append(rec)
             continue
         if key not in S["gemeldet"]:

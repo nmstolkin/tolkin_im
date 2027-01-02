@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:19:27.584797+00:00",
+  "generated_at": "2027-01-02T08:48:18.009925+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -665,8 +665,7 @@
         "https://www.kip.net/berlin/mieten/wohnungen/1::3|82|1990|10707",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|82|1990|10707"
       ],
-      "still_listed": false,
-      "gone_since": "2026-12-31T15:11:23.366006+00:00"
+      "still_listed": true
     },
     {
       "key": "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7557975",
@@ -1124,12 +1123,11 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-11-06T16:08:11.487455+00:00",
-      "still_listed": false,
+      "still_listed": true,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::5|151|2490|10119",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7568931"
-      ],
-      "gone_since": "2026-12-31T15:11:23.366006+00:00"
+      ]
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|120.7||10179",
@@ -1413,6 +1411,23 @@
   ],
   "near_misses": [
     {
+      "key": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/::u:4|116.4|10777",
+      "title": "Repräsentatives Altbau-Juwel im beliebten Winterfeldtkiez: Großzügige 4-Zimmer-Wohnung mit Balkon",
+      "rooms": 4,
+      "size_qm": 116.4,
+      "rent": null,
+      "price_per_sqm": null,
+      "district": "Berlin",
+      "plz": "10777",
+      "street": null,
+      "url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
+      "site_url": "https://www.klingerimmobilien.de/immobilienangebote/mietobjekte/",
+      "source_name": "klingerimmobilien.de",
+      "found_at": "2027-01-02T08:45:54.022616+00:00",
+      "miss_reason": "lage_unklar",
+      "still_listed": true
+    },
+    {
       "key": "https://www.grandcityproperty.de/wohnung-berlin::https://www.grandcityproperty.de/mieten/wohnungssuche/rudersdorf-bei-berlin/neue-vogelsdorfer-strasse-7/5052_00702_034_0389",
       "title": "Familien aufgepasst - 4-Zimmer-Wohnung mit Balk...",
       "rooms": 4,
@@ -1425,7 +1440,7 @@
       "url": "https://www.grandcityproperty.de/mieten/wohnungssuche/rudersdorf-bei-berlin/neue-vogelsdorfer-strasse-7/5052_00702_034_0389",
       "site_url": "https://www.grandcityproperty.de/wohnung-berlin",
       "source_name": "grandcityproperty.de",
-      "found_at": "2027-01-02T08:11:49.777289+00:00",
+      "found_at": "2027-01-02T08:44:37.534794+00:00",
       "miss_reason": "lage_unklar",
       "still_listed": true
     },
@@ -2153,13 +2168,12 @@
       "source_name": "kip.net",
       "found_at": "2026-12-19T13:42:22.222868+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
+      "still_listed": true,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::3|82|1310|14059",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7601267",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3|82|1310|14059"
-      ],
-      "gone_since": "2026-12-29T16:20:20.682631+00:00"
+      ]
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::3|82.4|1310|14059",
@@ -2462,8 +2476,10 @@
       "source_name": "guthmann.estate",
       "found_at": "2026-11-09T15:37:54.104882+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2026-12-23T09:05:18.850196+00:00"
+      "still_listed": true,
+      "alias_keys": [
+        "https://guthmann.estate/de/immobilien/::u:|124|"
+      ]
     },
     {
       "key": "https://imw-wus.de/::u:4|121|10707",
@@ -2529,8 +2545,8 @@
       "samples": 2
     },
     "kip.net": {
-      "median_hours": 520.5,
-      "samples": 8
+      "median_hours": 199.7,
+      "samples": 6
     },
     "ohne-makler.net": {
       "median_hours": 152.8,

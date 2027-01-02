@@ -1,0 +1,38 @@
+{
+  "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1361": {
+    "ts": "2027-01-02T08:46:49.328509+00:00",
+    "werte": {
+      "size_qm": 81.0,
+      "rooms": 3.0,
+      "rent": 1295.0
+    }
+  },
+  "https://smartsite2.myonoffice.de/kunden/meine-maklerde/2/objektdarstellung.xhtml?id[obj0]=1353": {
+    "ts": "2027-01-02T08:46:51.017124+00:00",
+    "werte": {
+      "size_qm": 147.0,
+      "rooms": 4.0,
+      "rent": 2232.0,
+      "rent_warm": 2781.0
+    }
+  },
+  "https://www.berlinhaus.com/immobilien/erstbezug-in-eines-der-exklusivsten-dachgeschosse-am-kurfuerstendamm-5e005f55": {
+    "ts": "2027-01-02T08:47:37.053803+00:00",
+    "werte": {
+      "size_qm": 700.0
+    }
+  },
+  "https://www.berlinhaus.com/immobilien/altbau-charme-trifft-kiezgefuehl-e0c61e5c": {
+    "ts": "2027-01-02T08:47:38.261116+00:00",
+    "werte": {
+      "size_qm": 110.66
+    }
+  },
+  "https://www.engelvoelkers.com/de/de/exposes/ec0883d0-9b3a-5402-b1e9-8640b3c5e4eb": {
+    "ts": "2027-01-02T08:47:39.792404+00:00",
+    "werte": {
+      "size_qm": 718.0,
+      "rooms": 12.0
+    }
+  }
+}

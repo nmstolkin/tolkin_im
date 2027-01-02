@@ -1,7 +1,5 @@
 {
   "https://www.kip.net/berlin/mieten/wohnungen/1": [
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|65|1590|12169",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::2|60|1109|12555",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|43|829|12105",
     "https://www.kip.net/berlin/mieten/wohnungen/1::1|31|630|13403",
     "https://www.kip.net/berlin/mieten/wohnungen/1::2|64|1500|10555",
@@ -399,9 +397,13 @@
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7611381",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7611059",
     "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7611397",
-    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7609883"
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7609883",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7611147",
+    "https://www.kip.net/berlin/mieten/wohnungen/1::https://www.kip.net/berlin/mieten/wohnung_w7610893"
   ],
   "https://www.kip.net/berlin/mieten/wohnungen#wohnungen": [
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|52|1275|13585",
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::2|46|1500|10627",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|118|1890|10551",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|110||12207",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::1|10||12209",
@@ -798,10 +800,8 @@
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7611165",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7610097",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7611397",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7611495",
     "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7609953",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7610801",
-    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7611371"
+    "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7609827"
   ],
   "https://www.core-berlin.de/vermietung": [
     "https://www.core-berlin.de/vermietung::4|93.9||10709",
@@ -3704,7 +3704,6 @@
   ],
   "https://portal.immobilienscout24.de/ergebnisliste/25476741": [],
   "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/": [
-    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::7|114||12305",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::5.5|200||12205",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::2|50||12105",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::1|35.6||10551",
@@ -4103,6 +4102,7 @@
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/bw427j",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/xm9f7a",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/4355q8",
+    "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/367601",
     "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/j728jq"
   ],
   "https://www.flatbee.de/wohnung-mieten-berlin": [

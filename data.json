@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T16:39:34.315309+00:00",
+  "generated_at": "2027-01-02T16:54:39.568698+00:00",
   "criteria": {
     "min_rooms": 3,
     "min_size_qm": 80,
@@ -114,7 +114,7 @@
       "passt_nicht": [
         "wbs"
       ],
-      "gone_since": "2027-01-02T16:39:34.309063+00:00"
+      "gone_since": "2027-01-02T16:54:39.562608+00:00"
     },
     {
       "key": "https://www.livinginberlin.de/angebote/mieten::https://www.livinginberlin.de/angebote/angebot/mieten/platz-fuer-die-ganze-familie/2716",
@@ -786,7 +786,7 @@
       "source_name": "plaza-immobilien.de",
       "found_at": "2026-11-18T13:36:39.322375+00:00",
       "still_listed": false,
-      "gone_since": "2027-01-02T16:39:34.309063+00:00"
+      "gone_since": "2027-01-02T16:54:39.562608+00:00"
     },
     {
       "key": "https://www.habitare-immobilien.de/angebote::3|88.5|1699|10178",
@@ -1177,12 +1177,11 @@
       "site_url": "https://www.kip.net/berlin/mieten/wohnungen/1",
       "source_name": "kip.net",
       "found_at": "2026-11-06T16:08:11.487455+00:00",
-      "still_listed": false,
+      "still_listed": true,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::5|151|2490|10119",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7568931"
-      ],
-      "gone_since": "2027-01-02T13:13:59.590231+00:00"
+      ]
     },
     {
       "key": "https://www.wbm.de/wohnungen-berlin/angebote/::4|120.7||10179",
@@ -1502,7 +1501,7 @@
       "url": "https://www.allod.de/angebote",
       "site_url": "https://www.allod.de/angebote",
       "source_name": "allod.de",
-      "found_at": "2027-01-02T16:32:52.855087+00:00",
+      "found_at": "2027-01-02T16:50:04.779713+00:00",
       "miss_reason": "miete_unklar",
       "still_listed": true
     },
@@ -1559,25 +1558,8 @@
       "source_name": "immonexxt.com",
       "found_at": "2027-01-01T16:14:56.286615+00:00",
       "miss_reason": "groesse",
-      "still_listed": true
-    },
-    {
-      "key": "https://www.mueller-merkle.de/projekte/europacity-ensembles/::3|109.2|2190|10557",
-      "title": "Your Urban Oasis – Grozügiges 3-Zimmer-Apartment im Crown II",
-      "rooms": 3,
-      "size_qm": 109.19,
-      "rent": 2190,
-      "price_per_sqm": 20.1,
-      "district": "Europacity",
-      "plz": "10557",
-      "street": "George-Stephenson-Strae 20",
-      "url": "https://www.mueller-merkle.de/projekte/europacity-ensembles/",
-      "site_url": "https://www.mueller-merkle.de/projekte/europacity-ensembles/",
-      "source_name": "mueller-merkle.de",
-      "found_at": "2027-01-01T15:58:56.582028+00:00",
-      "frei_ab": "ab sofort",
-      "miss_reason": "lage_unklar",
-      "still_listed": true
+      "still_listed": false,
+      "gone_since": "2027-01-02T16:54:39.565520+00:00"
     },
     {
       "key": "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/modern-and-central-3-room-apartment-with-two-loggias",
@@ -1613,8 +1595,10 @@
       "found_at": "2026-12-31T15:09:34.332444+00:00",
       "frei_ab": "ab sofort",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
-      "gone_since": "2027-01-01T16:01:13.418467+00:00"
+      "still_listed": true,
+      "alias_keys": [
+        "https://www.mueller-merkle.de/projekte/europacity-ensembles/::3|109.2|2190|10557"
+      ]
     },
     {
       "key": "https://www.mueller-merkle.de/projekte/europacity-ensembles/::https://www.mueller-merkle.de/angebote/live-the-crown-experience-modernes-3-zimmer-apartment-mit-loggia-und-balkon",
@@ -2147,11 +2131,10 @@
       "source_name": "kip.net",
       "found_at": "2026-12-23T09:00:22.949760+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
+      "still_listed": true,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::3.5|99|1432|14059"
-      ],
-      "gone_since": "2027-01-01T16:20:30.463074+00:00"
+      ]
     },
     {
       "key": "https://www.ohne-makler.net/immobilien/wohnung-immobilien/berlin/berlin/::https://www.ohne-makler.net/immobilie/301794",
@@ -2272,13 +2255,12 @@
       "source_name": "kip.net",
       "found_at": "2026-12-16T03:19:09.326752+00:00",
       "miss_reason": "lage_unklar",
-      "still_listed": false,
+      "still_listed": true,
       "alias_keys": [
         "https://www.kip.net/berlin/mieten/wohnungen/1::4|99|1432|14059",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::https://www.kip.net/berlin/mieten/wohnung_w7598621",
         "https://www.kip.net/berlin/mieten/wohnungen#wohnungen::4|99|1432|14059"
-      ],
-      "gone_since": "2027-01-02T08:19:27.580492+00:00"
+      ]
     },
     {
       "key": "https://www.engelvoelkers.com/de/de/immobilien/res/mieten/wohnung/berlin/berlin/bezirk-mitte::https://www.engelvoelkers.com/de/de/exposes/2fbb1eef-a45f-55cb-b9a4-65821373e0aa",
@@ -2494,7 +2476,7 @@
   ],
   "time_online": {
     "gewobag.de": {
-      "median_hours": 5.0,
+      "median_hours": 5.1,
       "samples": 2
     },
     "engelvoelkers.com": {
@@ -2514,8 +2496,8 @@
       "samples": 4
     },
     "kip.net": {
-      "median_hours": 520.5,
-      "samples": 8
+      "median_hours": 213.6,
+      "samples": 7
     },
     "ohne-makler.net": {
       "median_hours": 152.8,

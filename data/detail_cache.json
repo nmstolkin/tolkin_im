@@ -345,32 +345,44 @@
       "betraege": []
     }
   },
-  "https://www.kip.net/berlin/mieten/Wohnung_W7610801": {
-    "ts": "2027-01-02T16:26:06.845170+00:00",
+  "https://www.kip.net/berlin/mieten/Wohnung_W7598621": {
+    "ts": "2027-01-02T16:47:07.861213+00:00",
     "werte": {
-      "size_qm": 125.93,
-      "rooms": 4.0,
-      "rent": 1900.0,
-      "plz": "10555",
-      "frei_ab": "01.04.2027",
+      "size_qm": 99.16,
+      "rooms": 1.0,
+      "rent": 1432.0,
+      "plz": "14059",
+      "frei_ab": "01.03.2027",
       "flaechen": [
-        0.99,
-        1.07,
-        3.3,
-        4.94,
-        11.31,
-        28.77,
-        125.93
+        99.16
       ],
       "betraege": [
-        120.0,
-        1900.0,
-        5700.0
+        190.0,
+        1432.0,
+        4296.0
+      ]
+    }
+  },
+  "https://www.kip.net/berlin/mieten/Wohnung_W7568931": {
+    "ts": "2027-01-02T16:47:10.186289+00:00",
+    "werte": {
+      "size_qm": 151.1,
+      "rooms": 5.0,
+      "rent": 2490.0,
+      "plz": "10119",
+      "flaechen": [
+        15.0,
+        151.1
+      ],
+      "betraege": [
+        440.0,
+        2490.0,
+        7470.0
       ]
     }
   },
   "https://www.berlinhaus.com/immobilien/beeindruckende-loftflaeche-188-m2-nahe-potsdamer-platz-72a0ad6b": {
-    "ts": "2027-01-02T16:36:03.755963+00:00",
+    "ts": "2027-01-02T16:51:13.454787+00:00",
     "werte": {
       "size_qm": 188.0,
       "flaechen": [
